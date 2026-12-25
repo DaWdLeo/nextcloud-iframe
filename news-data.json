@@ -1,19 +1,702 @@
 {
-  "updated_at": "2026-12-25T03:13:34Z",
+  "updated_at": "2026-12-25T10:50:37Z",
   "articles": [
     {
-      "id": "9af08651d9365779c3722144",
-      "title": "Internationale Raumstation: ISS Astronauten verbringen Heiligabend mit Außenreparatur",
-      "url": "https://www.zeit.de/wissenschaft/2026-12/iss-ausseneinsatz-anil-menon-joshua-kutryk-nasa-reparatur",
+      "id": "8b117516af337a83c44c6311",
+      "title": "Papst Leo: Papst Leo XIV. warnt in Weihnachtspredigt vor Gefahren der KI",
+      "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/papst-leo-ki-weihnachtspredigt-petersdom-gxe",
       "description": "",
       "publisher": "DIE ZEIT",
       "source_url": "https://www.zeit.de",
+      "topic": "Technologie",
+      "topics": [
+        "Technologie"
+      ],
+      "published": "2026-12-25T10:09:16Z",
+      "google_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS3FpVlVBWS1DdXYzYzhkVGhkY0Rlam82RG1zMTFCaTNibTZTeEExM09CbExGRHRudnIwN09BN0VnR3kzenhxRERjLWppSmg0NUU5YVVZVGJTejU3NE14SkF4SUU0bkl3aF9iMzlhLWFzNWFVdmd2X2tpeVBTb1RGYnJxNFNMa3JjZVVlb0Y0WHhDak9qVEdPTkFBdEMzWGpl?oc=5"
+    },
+    {
+      "id": "5878250f269b9086cc369666",
+      "title": "Zverev fehlt: Sophia Thomalla teilt Weihnachtsfoto mit Mutter Simone und Freund",
+      "url": "https://www.t-online.de/unterhaltung/stars/id_101592218/sophia-thomalla-teilt-weihnachtsfoto-mit-mutter-simone-und-deren-freund.html",
+      "description": "",
+      "publisher": "T-Online",
+      "source_url": "https://www.t-online.de",
       "topic": "Top-News",
       "topics": [
         "Top-News"
       ],
-      "published": "2026-12-25T02:42:01Z",
-      "google_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObHNtOXduSUNBRFI1REVKYldILWpFNTVaSFFtV25VODBxZzBRaUdBd3JadVl3Q0p5RktLUDU5blQwZXJRd21BUWw4SXhPdGFOMkV3bnZPcUY0d05rdnRSc0U2cUNzREFPUmlTZl9PdWNCNFVYZnJRaXNzcWFBU0JrWG53ZEdEVlBmMEJlOVBwUlhtbEVVeU1Wakg4THEzMUU?oc=5"
+      "published": "2026-12-25T09:50:29Z",
+      "google_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVU5Ca0NpMVhsNGJaWGhzMzhwU3RiWVV6UWJwSENrRmFtUkZCZE01T2JPb3c0RlVZYXZhcVpHRXJJT2lINXY4SHRib2hYVEstcU5nY2dyQlJXRk13NGwwRXpwelBmMmxYQ1lIbTB0SVU2b1hmUFhPUENRdmhuc2JjbVZZSWJUTHFQZzFaNEd5ZWQ1SG5UaVZTNTg2c2MzNGF5NmJWTkMxMEFCYUJCUW9US2xSdW12dVNTWUVwN2NBM3ZhbU5DMlVvbnpPNWY?oc=5"
+    },
+    {
+      "id": "ac3c76718ab3b5d78e461707",
+      "title": "NFL: Amon-Ra St. Brown plant Einsatz mit gebrochener Rippe",
+      "url": "https://www.spiegel.de/sport/american-football/nfl-amon-ra-st-brown-plant-einsatz-mit-gebrochener-rippe-a-ed05c9c3-81a2-4925-9565-dab4c9f38624",
+      "description": "",
+      "publisher": "Spiegel",
+      "source_url": "https://www.spiegel.de",
+      "topic": "Top-News",
+      "topics": [
+        "Top-News"
+      ],
+      "published": "2026-12-25T09:42:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUFNETW53NnFWejU0emtTMThoMG05UW50clZINUFGSXJNYnlDSW8ySlg0UEhEVnd5V3NFX3JpUlNiTldXS2lGQlpEbUxaNThad0t5eVpiLU43ZWdNXzZwZmlCby0xRzJPdFZYME1oQ0tXdEpNT2UtSnJHR0luSlFHdWtJa0xtQTRISC0wc2ZFWkloQWVXc1dlZjV1Y3dyd2JMU1JTN2hlSmtuektoVG5WdDNmYkdteWNmQ21salVhZUNzSmFYX3hpQncxNnpMUV9uTWF3bFlEY2NNUQ?oc=5"
+    },
+    {
+      "id": "3c5f655a937da8a1015ef72d",
+      "title": "„Du darfst nicht lügen“: Wie bringen wir der KI bei, was gut und was böse ist?",
+      "url": "https://t3n.de/news/du-darfst-nicht-luegen-wie-bringen-wir-der-ki-bei-was-gut-und-was-boese-ist-1779603/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "description": "Große KI-Entwickler treiben viel Aufwand, damit ihre Modelle nicht Amok laufen. Trotzdem hacken ihre Agenten fremde Systeme, sabotieren ihre mögliche Abschaltunweiterlesen auf t3n.de",
+      "publisher": "t3n",
+      "source_url": "",
+      "topic": "Technologie",
+      "topics": [
+        "Technologie"
+      ],
+      "published": "2026-12-25T09:30:55Z"
+    },
+    {
+      "id": "fcfe4ceb1c2f8581a370bae5",
+      "title": ".NET 11.0: Microsoft gewährt 24 Monate Support bis November 2028",
+      "url": "https://borncity.com/news/net-11-0-microsoft-gewaehrt-24-monate-support-bis-november-2028/",
+      "description": "",
+      "publisher": "BornCity",
+      "source_url": "https://borncity.com",
+      "topic": "Top-News",
+      "topics": [
+        "Top-News"
+      ],
+      "published": "2026-12-25T09:28:08Z",
+      "google_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX0RyYWpEUVVnNnd3WVU0NDVGQ011OE5jV2lnYVFRd0dEZmtwTEhUSGsyTmJEVGhyZFZrOTRWTlZ3OVFITTFCOG9YeWhlMnhMb0tVOTJMT3FfV2RWdkUzM1c0OTF6dWdCVHdhVFJhYUtBbDN3eDRjaEhpd1pGZHF0aEJ4c2FNaVpWOGZwWEVEcmROV0Zr?oc=5"
+    },
+    {
+      "id": "b46826bead860ee8c9d968c3",
+      "title": "Zur Überwachung von KI: OpenAI-CEO Sam Altman schlägt neue Bundesbehörde vor",
+      "url": "https://t3n.de/news/zur-ueberwachung-von-ki-openai-ceo-sam-altman-schlaegt-neue-bundesbehoerde-vor-1779983/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "description": "Lange hat sich OpenAI gegen eine staatliche Regulierung der KI-Entwicklung gesträubt. Das hat sich inzwischen geändert. Aber wie ernst meint der ChatGPT-Anbieter seine Sicherheitsbestrebungen wirklich? weiterlesen auf t3n.de",
+      "publisher": "t3n",
+      "source_url": "",
+      "topic": "Technologie",
+      "topics": [
+        "Technologie"
+      ],
+      "published": "2026-12-25T09:12:43Z"
+    },
+    {
+      "id": "84af6162ad3872559ed740d5",
+      "title": "Zur Überwachung von KI: OpenAI-CEO Sam Altman schlägt neue Bundesbehörde vor",
+      "url": "https://t3n.de/news/zur-ueberwachung-von-ki-openai-ceo-sam-altman-schlaegt-neue-bundesbehoerde-vor-1779983",
+      "description": "Lange hat sich OpenAI gegen eine staatliche Regulierung der KI-Entwicklung gesträubt. Das hat sich inzwischen geändert. Aber wie ernst meint der ChatGPT-Anbieter seine Sicherheitsbestrebungen wirklich?",
+      "publisher": "t3n",
+      "source_url": "",
+      "topic": "KI",
+      "topics": [
+        "KI"
+      ],
+      "published": "2026-12-25T09:12:43Z"
+    },
+    {
+      "id": "863b6f68d1dcacf22cc473c0",
+      "title": "Zur Überwachung von KI: OpenAI-CEO Sam Altman schlägt neue Bundesbehörde vor",
+      "url": "https://t3n.de/news/zur-ueberwachung-von-ki-openai-ceo-sam-altman-schlaegt-neue-bundesbehoerde-vor-1779983/",
+      "description": "",
+      "publisher": "t3n",
+      "source_url": "https://t3n.de",
+      "topic": "KI",
+      "topics": [
+        "KI"
+      ],
+      "published": "2026-12-25T09:12:43Z",
+      "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdklpMExEenE4Mzh6N01sQjV0Z2xKS1NMT1lsT0lESzQ4QlRTc0I5SEtBb0xaSmpLOFhZUk5JbF82WXhFbV83QTNBOGlfSS1QWmlfY3NaSXI0a3pwNUpnMExHaFdCZW9uWHZhV2ZRV2hVMnk0YndmdHJfQTE0WnNhd3ZVRzRPNlRmR3lyMW96V1RJc1MyRkxBM0FtdXJTSVIybTBWT3pBVkdMTm8?oc=5"
+    },
+    {
+      "id": "8b2ed3db18c20dcecff356d0",
+      "title": "Trump legt Grundstein für legales Wählerbestechungssystem",
+      "url": "https://www.n-tv.de/politik/Musk-gibt-Millionen-SpaceX-Aktien-Trump-legt-Grundstein-legalen-Waehlerbestechungssystems-id31669988.html",
+      "description": "",
+      "publisher": "n-tv.de",
+      "source_url": "https://www.n-tv.de",
+      "topic": "Wirtschaft",
+      "topics": [
+        "Wirtschaft"
+      ],
+      "published": "2026-12-25T09:07:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOU214dFRkZHQ3OUtGNVAyZ0JKa2xqTXdDazIxbVZfVmRFbVpscXU4RmtVSTRoTW81R3VSMFFhaFF1Z25wRnI1VU5yTU1qOGdrd1lLV0pPQmNYajRvNVR0V3R6OHMtTjd4Wkg1Ykk3TW05bXVNbGN3SVhwS2pnYkVmeFpBX1pmbUpMckMwVFY3WU5fdkY0ZnNSMElDNTI5ZVhJbzBzS0gzSmNtR2lnTnhYeFliZFZjVUx1UzZhZ000X3NBc3o1SXdmRmRaM2ZLUQ?oc=5"
+    },
+    {
+      "id": "952c55119f9e738dc3d4e889",
+      "title": "Passagier weigert sich, sein Handy in den Flugmodus zu schalten – Flug fast 21 Stunden verspätet",
+      "url": "https://www.focus.de/panorama/welt/passagier-weigert-sich-sein-handy-in-den-flugmodus-zu-schalten-flug-fast-21-stunden-verspaetet_7fbbd691-4fb2-46c1-b733-18ec8374caba.html",
+      "description": "",
+      "publisher": "FOCUS online",
+      "source_url": "https://www.focus.de",
+      "topic": "Technologie",
+      "topics": [
+        "Technologie"
+      ],
+      "published": "2026-12-25T09:06:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPR3ZOSTdpU1ZFdmxydG5QSHFrbHIxYWRBUlBxQlpVQ1pFN3ZRZHB2ZkV4VWtjaS1xaGtNaFBwQmpnQm13R2I3azc0ZHRTMkNfc0o2NTJlTGI1Zm1DdFlOU2hmeURBYTd1bDFJeDJ2Y1BHZ2c4bkRkTjQ5V2F1LWhxQ29DQjNfaXlySzcxOVpDczNWSkRyYVM5Y3hOdVBVNHFUZ0MwTVA1TFVFWkpydnNGNnliY083dFdCaXo1Y1R5MldjWnUwdkZjbjY3RUN4V2VPRHNmekN3bUJvTnY1QVN3dnpjdlhaMGxJLV9rQlVuM0V4RXJtLUZZb3JEYnZSMk10?oc=5"
+    },
+    {
+      "id": "1954f3f3beb842e9602ae902",
+      "title": "Vier Leistungsträger vor dem Abgang? BVB droht offenbar Umbruch",
+      "url": "https://www.t-online.de/sport/fussball/bundesliga/id_101592186/borussia-dortmund-trainer-kovac-drohen-im-sommer-wohl-vier-top-abgaenge.html",
+      "description": "",
+      "publisher": "T-Online",
+      "source_url": "https://www.t-online.de",
+      "topic": "Top-News",
+      "topics": [
+        "Top-News"
+      ],
+      "published": "2026-12-25T09:04:24Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX0lIUTZycVNsOHp6V21KUFRzUzF0REp1aGkyLTVoOC1lTzZFYzBaNTZDS1ZmeFpic2Q4WVdiN21Xa2FiLUhtTFpTWmpZSDVsa3d0UUtESFRWMUtTRVZxRHpwOEZ1NkhYRW5DR1ZRRV9KblpWWWZNMEhjc0U5dERMb18zeFRuTHBCTEUwanhfdlhZSEFrMWhsZTFfR2tQTFEwampFV2hHLUZqdFdWb0gzZk82QmVoX3pWMkxMZDhqcHAxaVh4cGF3LWQ2WExLUFBuaE1ZeERR?oc=5"
+    },
+    {
+      "id": "6850de8a049016fdc230c631",
+      "title": "Ein neues iPhone unterm Weihnachtsbaum? Einstieg leichtgemacht",
+      "url": "https://www.iphone-ticker.de/ein-neues-iphone-unterm-weihnachtsbaum-einstieg-leichtgemacht-293500/",
+      "description": "",
+      "publisher": "iPhone-Ticker.de",
+      "source_url": "https://www.iphone-ticker.de",
+      "topic": "Top-News",
+      "topics": [
+        "Top-News"
+      ],
+      "published": "2026-12-25T09:01:53Z",
+      "google_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNekVjVDJXaFprUVl6eHl6NnJWNEY1cFRPeTZhXzlBOXE3UzVPOEpUM3o0Q0ZSSTNhVktZV0Z3bjEtM2F6bzZxSG0tdHBCa0oyMl9Zdk5Eb19XaU92RmNSSWZjM3U0enFkV0xHSkpmckVrUk9xVktLSlFKaTdfQWQybTgyQ0RqLVV6SFRTb3BUQWE1cmx1N0pVMjRLNU9GTDQ?oc=5"
+    },
+    {
+      "id": "0f822280a27bcd7440d4cb75",
+      "title": "FreeKiosk: Version 2.2.0 bringt feste Lautstärke und größere Buttons",
+      "url": "https://stadt-bremerhaven.de/freekiosk-version-2-2-0-bringt-feste-lautstaerke-und-groessere-buttons/",
+      "description": "",
+      "publisher": "Caschys Blog",
+      "source_url": "https://stadt-bremerhaven.de",
+      "topic": "Technologie",
+      "topics": [
+        "Technologie"
+      ],
+      "published": "2026-12-25T09:00:18Z",
+      "google_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTjJCWFVmMnoxN1lnLUhrbjVhYVJudWlrVGFKNU1TU1ZfQlk3M3d0dkFZWWUzU1k0RVhNMURIMXQyUDlUOUFBWW1rclEyMGJUWUVYcG5PVV9idTN2d29DZ0ZlLU1xVktyRWJ5dW91VW9NMUlNdHB4aDE3Wm1HUFRPV2hnZ1pkb0RVZGQ2UDVyQTI2enh4R3RhMlNIand3dm03ZHc?oc=5"
+    },
+    {
+      "id": "593d5361b19eccb7d0223239",
+      "title": "Steam Machine im Test: Valves Steam Machine überzeugt vor allem als Linux-PC",
+      "url": "https://www.golem.de/news/steam-machine-im-test-valves-steam-machine-ueberzeugt-vor-allem-als-linux-pc-2612-216665.html",
+      "description": "",
+      "publisher": "Golem.de",
+      "source_url": "https://www.golem.de",
+      "topic": "Top-News",
+      "topics": [
+        "Top-News",
+        "Technologie"
+      ],
+      "published": "2026-12-25T09:00:02Z",
+      "google_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaVZqRmVHc1RMb0FhcTBxTzh5QjhzX0RCZmlNR0hiTjdIQ25oX2Qya0tSLUhWZmVVR3NHM0ZFeVE3UDRfZFJDNFlBSmpaNlZoQWtwaXZrNllhUGVZbi1DeVM0bVp0emJBa00yMmhZS3NNckZycGpab3puckY4cW9QV1N5bU40TFdjVUhSVUhWakV6d2J1R1VxTGlndG1hdTlhOElqcWF4YVlPTzdNVE9wd3Axd21rbXBBeW1J?oc=5"
+    },
+    {
+      "id": "59249febb4e40934385c1728",
+      "title": "»Harry Potter«: Das ist die Pilotfolge der neuen Serie",
+      "url": "https://www.spiegel.de/kultur/tv/harry-potter-das-ist-die-pilotfolge-der-neuen-serie-a-b99ac26e-98a9-4fbe-88e2-3a516ac227fa",
+      "description": "",
+      "publisher": "Spiegel",
+      "source_url": "https://www.spiegel.de",
+      "topic": "Top-News",
+      "topics": [
+        "Top-News"
+      ],
+      "published": "2026-12-25T08:56:09Z",
+      "google_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObS14MDhHVTNSTjA2TzJ4ZnR0UURWcjh5RlFtU0x0ZUg4RGVYc2pCaUROM0g1T0EwM09laGhYRE1TZm9pcE0tdERiU0stWDN4THIwdFBVaXhWdVAtUjJtN0pLbW5LVUdIWG1lNWE4LXJDeFg1bzdSZjJGOVJGSEs5MkpvTWsyeHpOMVdYalE5WkRoUjZtWG5CYzdsTWc0TXB1S3dvajVfYlUxUVktb3VlcTczaDhmeG9uSklaZnFwSGY?oc=5"
+    },
+    {
+      "id": "b2f9c7ce4d8116fb36b71167",
+      "title": "\"Boxing Day\" - Premier League wieder mit vollem Programm",
+      "url": "https://www.sportschau.de/fussball/premier-league/premier-league-2026-wieder-mit-vollem-weihnachtsprogramm,premier-league-boxing-day-100.html",
+      "description": "",
+      "publisher": "sportschau.de",
+      "source_url": "https://www.sportschau.de",
+      "topic": "Top-News",
+      "topics": [
+        "Top-News"
+      ],
+      "published": "2026-12-25T08:51:25Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMlNoNnJmV1Nxb0FVc1VBcmZhU2ZodE55RFpocm8ydl9ocjFqWjlqOE16aERNbWxSTXFKemhjbzB2X3FiYTlWazN3c0ppd3V6Wld6ZXBZY2pWaS1qcUN3MHhTcmdHdmpKR2FvdjBUZUQ5amtxdC1odkNMRWZvUlo3amFrNW12OFR6TEtCZU9GYVFmZ19aUWwwd2VhaXY3Tng1VHMwWFBFa1paTzNRdzc2SERacm5mOGdPcy1fMzJLOTM3UmlmU1Y0UC00UFpYUjl6NGtrVElJT20?oc=5"
+    },
+    {
+      "id": "65c2e711ac08276d420a77cf",
+      "title": "30-Jähriger in Alt-Laatzen auf offener Straße erschossen - Täter auf der Flucht",
+      "url": "https://www.haz.de/lokales/hannover/30-jaehriger-in-alt-laatzen-auf-offener-strasse-erschossen-taeter-auf-der-flucht-MXKZKPIKNBGLNOHWJ6DN5L6NJU.html",
+      "description": "",
+      "publisher": "HAZ",
+      "source_url": "https://www.haz.de",
+      "topic": "Top-News",
+      "topics": [
+        "Top-News"
+      ],
+      "published": "2026-12-25T08:45:20Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeTJPeGg3TTFlMzBiSUp0NHVsR29ITVBqM2N5bXB2WHZ1azlIWEU3UVFwZHRsalhaQnBiQTNudnNKdzR4ZUEyX1I2LW1QSEttaW1CU3hlUC1zNTl0R3gxdG5nZmtPc1prNGZkOEE2dmZ6RXRYVzFKZzdlNEJmWjV3OUJYUTZmaF9Balo3VVo5UXh5R1BnSTdPTDdnZEpjWWtVZkVWZW5rczZJbFN6ejh3c2h3YXBwVDJWeHRWczBwYi1WZ3Y5ZzBheG1JMUZKVU9qeG90MlAwUTIwZmhuajh0eUln0gH-AUFVX3lxTE5qZVlxZzFjU0d1akRjX1VZZmtsZ09VUjR0ckJOeVdRbXpCUENvbTBBbV9NLXI1V29DNXQyRlBMRDJ5ME45U3VtSmdyTTF4N3FMLVpzUGc4OGZsb2l0bFdKUDhDNjV4ZlZEU2VwdEpFWjVtVjRxeXdCak5ia1NWWl9GckgtTFlULUI4NTdJd1B6U09oVkhGeWd4OGFkWEhrX1IyQ3UyT2U5N0JjZHJKUERfaTVOX0E3T3dfbkZuV3JaX3ZxdS1uNUF5cnc2UFBDc1MyTkg0U0dyS29VRnYtZUQtT1ZqcmJ0Mzk2VVZ0T3d2RTNKZnVIWWw0UzE3aUNn?oc=5"
+    },
+    {
+      "id": "319e5467c3f7f7c10ae7852d",
+      "title": "Last Christmas? Last-Minute-Einkauf! Diese Geschäfte in Berlin sind über die Weihnachtstage geöffnet",
+      "url": "https://www.tagesspiegel.de/berlin/last-christmas-last-minute-einkauf-diese-geschafte-in-berlin-sind-uber-die-weihnachtstage-geoffnet-16414869.html",
+      "description": "",
+      "publisher": "Der Tagesspiegel",
+      "source_url": "https://www.tagesspiegel.de",
+      "topic": "Top-News",
+      "topics": [
+        "Top-News",
+        "Wirtschaft"
+      ],
+      "published": "2026-12-25T08:38:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYl9pakNWMUhhMlQ2ZThQT3EyRUtwRWxSdWUwQzJkR1V6Y3g4Y08ybks1bjVjMkNxQzVJXzhqeXB5VW5najJjZG5INGlNNVlIUkVGM19VRXlkeENodC1BM1hfSGoxY0pydUNNUVZqR2N1aURDNXNKUzdvaXhGWDZwVnpDbG9xVG80cUxUa1AwTFo5eWdmOFp4RVFneXNkVGl0X2oycExGejR4QkpXdUlMN0dicjZaNXl6VEZ6U19CdEp1c19uVlJFS3hURl9zUXpRNUttdTVvYXBTNm1tR2pkaQ?oc=5"
+    },
+    {
+      "id": "43139db4e11e9d733fa9303a",
+      "title": "Prinzessin Estelle und Prinz Oscar setzen royale Weihnachtstradition fort",
+      "url": "https://www.bunte.de/royals/schwedisches-koenigshaus/prinzessin-estelle-und-prinz-oscar-setzen-royale-weihnachtstradition-fort_c52ed152-117c-4578-b547-1add5db7f39b.html",
+      "description": "",
+      "publisher": "BUNTE.de",
+      "source_url": "https://www.bunte.de",
+      "topic": "Top-News",
+      "topics": [
+        "Top-News"
+      ],
+      "published": "2026-12-25T08:37:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZjNiMnAtWDRzSThUU2dEc1ZuWk1BNldnbGdYQUwyQXJrSkVJTkZvRHJrbVBRRWltUGw0V2hMZzVTRzUxR0NwN3FSQXVyOUhOdTVTT1dWSDBEamR3MHJjenpuYTNKbVpnM0stLWdmUWV0VkRHcEpyUmplUlVicFVDRVloVnd4dWtYRlQ5MXk0ZUs4dklVUl8tMlhqWFdXTmY3dW1DMGthX2E4djlHRmZZM3JILWNBUXRtc2ZlaUlLRjNoZEwyU3Iyd0pQUzZndk4yRUxHd1ppYnB2WlZVR2gtTktzd01GQm5TVmxmc2xPeE53dDRKSTlGbWlaNlI?oc=5"
+    },
+    {
+      "id": "6c3fbda2dd3fe4cf2ff90cf7",
+      "title": "Frustrierende Jobsuche: Laut diesem Startup-Gründer sind etablierte Karriereplattformen ein Teil des Problems",
+      "url": "https://t3n.de/news/frustrierende-jobsuche-laut-diesem-startup-gruender-sind-etablierte-karriereplattformen-ein-teil-des-problems-1779979/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "description": "Viele Arbeitsuchende starten mit gedämpften Erwartungen ins neue Jahr. Ihr Frust könnte allerdings nicht nur am derzeit angespannten Arbeitsmarkt liegen – sondern auch an den Jobbörsen, auf denen sie suchen. weiterlesen auf t3n.de",
+      "publisher": "t3n",
+      "source_url": "",
+      "topic": "Technologie",
+      "topics": [
+        "Technologie"
+      ],
+      "published": "2026-12-25T08:35:54Z"
+    },
+    {
+      "id": "7b0eb1c13d8225ae178ec801",
+      "title": "Frustrierende Jobsuche: Laut diesem Startup-Gründer sind etablierte Karriereplattformen ein Teil des Problems",
+      "url": "https://t3n.de/news/frustrierende-jobsuche-laut-diesem-startup-gruender-sind-etablierte-karriereplattformen-ein-teil-des-problems-1779979",
+      "description": "Viele Arbeitsuchende starten mit gedämpften Erwartungen ins neue Jahr. Ihr Frust könnte allerdings nicht nur am derzeit angespannten Arbeitsmarkt liegen – sondern auch an den Jobbörsen, auf denen sie suchen.",
+      "publisher": "t3n",
+      "source_url": "",
+      "topic": "KI",
+      "topics": [
+        "KI"
+      ],
+      "published": "2026-12-25T08:35:54Z"
+    },
+    {
+      "id": "ee8e3c6914ef56fcf224ab24",
+      "title": "Android-Handy einrichten: Zehn Tipps für das neue Smartphone",
+      "url": "https://www.spiegel.de/netzwelt/gadgets/android-handy-einrichten-zehn-tipps-fuer-das-neue-smartphone-a-32c12cc1-cc01-4ec2-a657-2ab273884b50",
+      "description": "",
+      "publisher": "Spiegel",
+      "source_url": "https://www.spiegel.de",
+      "topic": "Technologie",
+      "topics": [
+        "Technologie"
+      ],
+      "published": "2026-12-25T08:18:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQVpoZktIbzl6NFhxa28yVzRSNl9lSGM4VldSZGs0LXVJNVpKTVFGdlEtblZvT3dER2l6SFlkMkZmb1BOYndsRkxVODFWbGt4YkNrM0hsNEZGUnMtcC1LU291UThEdFJvMlhTaXhGbEpFbGtyMmFfZVRpWDc4VGNmWGJfM29KN2tQd2RRYWVwQmc4dTVxWHIzU0ZHcUFkRFNRZ2ZsTlFwOHRJNTF5ZkNhZEZwTkRNeUViUlZDQUlXbGMxZm5DbXNlSlB1SjB6TjczX2lHRU13?oc=5"
+    },
+    {
+      "id": "8b2983ddeb1ac13a47aa1fb5",
+      "title": "iPhone neu einrichten: Elf Tipps für Neulinge",
+      "url": "https://www.spiegel.de/netzwelt/gadgets/iphone-neu-einrichten-elf-tipps-fuer-neulinge-a-bd4db982-e9e8-4456-942d-7136399585f7",
+      "description": "",
+      "publisher": "Spiegel",
+      "source_url": "https://www.spiegel.de",
+      "topic": "Technologie",
+      "topics": [
+        "Technologie"
+      ],
+      "published": "2026-12-25T08:18:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNY0cwdzk0c3pFcWw3NXI1ZkZaZS1wOHM1dVEzcWttTjNFUzByZElRbDhXbjBaNHRfU2ZIWnZyb09pV29HLUg4NmJ0bUNJMHh3cVF5cGhDUnl0RlNLRnhwb09POHBXZ2hTY0RjUjJIVF9ObGhFSVRJckZ6b3dMVjkzSGdPa011YXlKcjF3N094dXhkaTBuaWF4NlhtREpGaG1nU1lJQm5oZ2g0YVJsZ1JfOUQtMDRCWnB3WXR2UTVkdmdXdw?oc=5"
+    },
+    {
+      "id": "c19a289505cbad9e032847ec",
+      "title": "Küchenchef Gordon Ramsay hat sich seinen neuen Ferrari V6 'Atelier' mit 880 PS liefern lassen – wieder mit der Nummer 25",
+      "url": "https://www.italpassion.fr/de/ferrari/kuchenchef-gordon-ramsay-hat-sich-seinen-neuen-ferrari-v6-mit-880-ps-aus-der-atelier-encore-serie-mit-der-nummer-25-liefern-lassen/",
+      "description": "",
+      "publisher": "ItalPassion",
+      "source_url": "https://www.italpassion.fr",
+      "topic": "Wirtschaft",
+      "topics": [
+        "Wirtschaft"
+      ],
+      "published": "2026-12-25T08:17:19Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbWp5alpUVUZkcmhYZVZnV250MENZeC1TamMzVTEzcDJHNUM5RmpIQkhsZDlTXzJKMl9rMTMyNWk4NDRXZS1HUEc3cEVOUjkwMFZUbEdja3FHbUNwSTNEeG5yMWdTeTdvcHlFREZTMnBGZFdYaHJZOF83M2dydEN5RlJkU2RzeGRBOFdSY0VhSnRFZExXbjY3bC1Bd3hFYXFaT1luOWotTGpMbk8wbDY4dzhWdFhaYmxzRDZKYnlNQ2FmN3pYWWtodjEzempLbDI0VmtKRjhMYmVMRkFfRVZyUkx1YXRSdVhLZWFseDlVM1FrdW1WN2FKTG5uWFZ4UQ?oc=5"
+    },
+    {
+      "id": "cd7656166ab0d30b1b694be9",
+      "title": "\"Wirklich besorgniserregend\": KI-Chatbots knicken schnell ein - und geben lebensgefährliche Tipps",
+      "url": "https://www.n-tv.de/wissen/KI-Chatbots-knicken-schnell-ein-und-geben-lebensgefaehrliche-Tipps-id31678467.html",
+      "description": "",
+      "publisher": "n-tv.de",
+      "source_url": "https://www.n-tv.de",
+      "topic": "Technologie",
+      "topics": [
+        "Technologie"
+      ],
+      "published": "2026-12-25T08:11:35Z",
+      "google_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZTExeFpqQ1Z4bWN0MDNra0ZVa09maG1RcXlpbEhyZExSY3FtVENMM2RkbkFvam1mX1FvdUNYRTh1cFZxOEN6ZlJvRWxtLS1ybzJjZ1p2bENBMm9QMU5MazREcUlaY0VjRVY1TjhMMVU0VUtReVdXc0RyRTBzd1NRY1YxSHBnZDRIbWt6S0MybTlLdUZpZWpsWFMwVFk3QkJKTGlWOUpZWUozeUdPNlE?oc=5"
+    },
+    {
+      "id": "3fcca647307215a464867258",
+      "title": "Neue Corona-Variante breitet sich in Bayern aus: So gefährlich ist sie",
+      "url": "https://www.augsburger-allgemeine.de/bayern/neue-corona-variante-breitet-sich-in-bayern-aus-so-gefaehrlich-ist-sie-2-115935422",
+      "description": "",
+      "publisher": "Augsburger Allgemeine",
+      "source_url": "https://www.augsburger-allgemeine.de",
+      "topic": "Wissenschaft",
+      "topics": [
+        "Wissenschaft"
+      ],
+      "published": "2026-12-25T08:11:24Z",
+      "google_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYngxSFJkT3lDcG14WGlvTnVkQTFiWVpIaFZBWDBwbWlIVlRYUW45ZnRqMDJ1WVNsTWdxOFBlbVpYU1RHWFFsOFVsRi1LZHlrYmE0Nm4wN1ItX3JvZzZmTGppMTJnUWRWamM4Ty1JOUJTc1VaRmlhWWZtRGt3UzVsSmlaRktIX3E1OURUcjZiT0hqMWEyVjVRR094dkoxTzMxZEYwZGhTZ1A3cVJ5ZnoxNXBOcGJ2OXpJQmlFUkd0akVUbW5W?oc=5"
+    },
+    {
+      "id": "451b3dcf9c319f7dba5030a3",
+      "title": "Astronauten im Außeneinsatz zur Reparatur der ISS",
+      "url": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html",
+      "description": "",
+      "publisher": "tagesschau.de",
+      "source_url": "https://www.tagesschau.de",
+      "topic": "Technologie",
+      "topics": [
+        "Technologie",
+        "Wissenschaft"
+      ],
+      "published": "2026-12-25T08:05:40Z",
+      "google_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONnVlT1dYaUNMNnNSOERTaXUxS1JkZjBLVVdYT0tsLTRyeDQ0NzhFR0pFaks1NzR0RFRsQ2lwY05UVXRTN01jbFdiYXRDVWxnSl9TZ2c0dHdXaHRiUXB6OUxCZ0FCYm15Uk5kNzhzSU5lT1ZyYlNwOVR4ZjlxcGQ1NjQtbzhKNEE?oc=5"
+    },
+    {
+      "id": "d50c9dc9af71cbf6dc110386",
+      "title": "Community-Umfrage 2026: Welche Hardware nutzt du? Macht AI dir Angst? Mach mit!",
+      "url": "https://www.computerbase.de/artikel/in-eigener-sache/hardware-software-umfrage-2026.100816/",
+      "description": "",
+      "publisher": "ComputerBase",
+      "source_url": "https://www.computerbase.de",
+      "topic": "Technologie",
+      "topics": [
+        "Technologie"
+      ],
+      "published": "2026-12-25T08:00:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNzYzdk9TbW9Ca0ZKaVVoQl9vVkdiUkxJa1BCTjVzaEdCMmd3QUprblFnd2tfRlZRckxkSnlPVk5CbklpZTJPSWZoWmRUUDBISzVva1pzRkRTeUxsUUh5RGotUXg0RlNUbDVJbWtPLXNzZXoyN0w5RDdiaGpRTlYzOHBDQnhlQ1JibFViOUp2RWs5UERnX2c?oc=5"
+    },
+    {
+      "id": "25e32d964d8b369d54d04fc0",
+      "title": "Serbien: Donald Trump kündigt Enthüllungen zu Ursachen der Explosion in Barič an",
+      "url": "https://www.spiegel.de/ausland/serbien-donald-trump-kuendigt-enthuellungen-zu-ursachen-der-explosion-in-baric-an-a-2141b4c4-cc81-427f-a188-4db66819c80c",
+      "description": "",
+      "publisher": "Spiegel",
+      "source_url": "https://www.spiegel.de",
+      "topic": "Top-News",
+      "topics": [
+        "Top-News"
+      ],
+      "published": "2026-12-25T07:53:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWnUzN29aY1hhenc1dU4yQUxVT2M4dGRGdC05b0ZRa0Vpb0JiRFhQU2JnbUs3bzZ5RUM5dlM3NnVvcGdzVGdDRHpzTDZ3OElxRVctT1A0MVhYSWF3Nk42UVU4OTJmbTEySXlnVDhjZG1WN3FVUXozZmM2R3JMOVVqZmdEaXlIdGFZdEZ1R0RPZmJKeHE4N1Nfcnh6RDJkRmszSDNIbDB3aFduOEJNSDlPQXh5bzNLZ19pb184VEdublBvRHhkSEE5ZEFwZ0lkdTJqVEVHOWgxc2xXZVdybjE0ZGh0dWE3UQ?oc=5"
+    },
+    {
+      "id": "96914448ab8ef164d6ae7cbf",
+      "title": "Insolvenzen in der Solar-Branche: Für Kunden ist das eine gute Nachricht",
+      "url": "https://www.t-online.de/finanzen/energie/id_101582698/insolvenzen-in-der-solar-branche-fuer-kunden-ist-das-eine-gute-nachricht.html",
+      "description": "",
+      "publisher": "T-Online",
+      "source_url": "https://www.t-online.de",
+      "topic": "Technologie",
+      "topics": [
+        "Technologie"
+      ],
+      "published": "2026-12-25T07:47:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT0VhRmJQSUNyRV8wSkxzMzBnS3lWODRZQXlBYktQMEI1MUdRZGNfdkttQTF2cnBfNkZ1VEZtdklTZGN0WXNlRnFTcnpNdi1uRURYaWQ5NlZuYlRERng0ckQ1bWZZVG81OHRlcnR3RFM4S29rWER6Tk5VRjdlTnZZNHZCa2NqT3dPc0VsT0dxSXEtMmZfNUJ5ZEhYS1o0V3U5clMwVXlodW5sei1ONXdneFN3TlN6RHI5U3d1a0ZuTEh0Nll2Wk1PTU94Yw?oc=5"
+    },
+    {
+      "id": "b085c37fcb81f31d616c93c7",
+      "title": "Kein Job nach dem Studium? Viele fürchten die KI – Personaler nennen einen anderen Grund",
+      "url": "https://www.berliner-zeitung.de/article/kein-job-nach-dem-studium-viele-fuerchten-die-ki-personaler-nennen-einen-anderen-grund-10734246",
+      "description": "",
+      "publisher": "Berliner Zeitung",
+      "source_url": "https://www.berliner-zeitung.de",
+      "topic": "Technologie",
+      "topics": [
+        "Technologie"
+      ],
+      "published": "2026-12-25T07:34:02Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaDZHZHU2V3BpYUFJOWNEWC04WS04T3ZjTVZkUC1WWDJrUWhWWnhZR1NaZUJEWUxMUmZsYWZvWkxKTlZSaWhxcTJrbHFCekRCb2FteWFFZ3dCdEV3eC1IZjZzbGlmQzNxSGRWVkpUZUwxY3lPc0FZSWJMMENRRDRmbDhFWDkxVUlqTVp5WTBHX3V6Zm1PY0Q4NUx1ZjZTcHU4TjRKeXRkLXdCcGxJaE1EREp0NGVVWUR5WlFiZVRkenNsc1p2SjNoeUh0NkJpZUZi?oc=5"
+    },
+    {
+      "id": "0658b7d16e0dde65287f27d1",
+      "title": "Komfortables Effizienzmonster : Mercedes CLA 350 4Matic überzeugt auf der Langstrecke",
+      "url": "https://www.n-tv.de/auto/praxistest/Mercedes-CLA-350-4Matic-ueberzeugt-auf-der-Langstrecke-id31675300.html",
+      "description": "",
+      "publisher": "n-tv.de",
+      "source_url": "https://www.n-tv.de",
+      "topic": "Wirtschaft",
+      "topics": [
+        "Wirtschaft"
+      ],
+      "published": "2026-12-25T07:33:48Z",
+      "google_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUmlfZEo3QUgxbGJHZE1Icnlta2tJQ3hXenVzWVJyMG9FbUJ0SHRFVFJaa21WbEU4eUNHdFRpRm1fVXpuX3I1azBrc3BYMk1oMUNXTl93R0lVSFRKRjJORFhuLXp1VFJoaUFUTFF0VFhIYTlMRE1VWkVHejdTREdGcmlQaFp5SkhPYTJGWkNOeHQ3V0pwZkQ3M0pZWFFsOXZXLXdVLUxJT3E3QQ?oc=5"
+    },
+    {
+      "id": "79f58eead10a55c2b105fdf5",
+      "title": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
+      "description": "",
+      "publisher": "tagesschau.de",
+      "source_url": "https://www.tagesschau.de",
+      "topic": "Top-News",
+      "topics": [
+        "Top-News",
+        "Technologie",
+        "Wirtschaft"
+      ],
+      "published": "2026-12-25T07:06:42Z",
+      "google_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaUlKSkZJM0pia0RuR0pMRmh0a1FNNlhNVDVNWTRtaURkcXNheFRhUDdZWTdsOEpEMGplVkZpZlR6LVpGLTNUWTBuR0o0TE9CUzhiLXc4X3ZQNUc5ZG9odVNhVG14enh5VldlQ2ZQaHlPcEZsSmN0dFYtWWFfX3NhczkzZFduTy1vZzc0?oc=5"
+    },
+    {
+      "id": "e2cb4561b046fbbf4c0aaccc",
+      "title": "Model-Routing erklärt: Wie automatisierte KI-Wahl bares Geld einspart",
+      "url": "https://t3n.de/news/ki-model-routing-ai-1753742/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "description": "Welche Aufgabe ein teures Top-Modell erledigen soll, und welche an günstigere KI vergeben werden kann, wird beim Model-Routing automatisiert getroffen. Wir erklweiterlesen auf t3n.de",
+      "publisher": "t3n",
+      "source_url": "",
+      "topic": "Technologie",
+      "topics": [
+        "Technologie"
+      ],
+      "published": "2026-12-25T07:00:00Z"
+    },
+    {
+      "id": "b450c2b700e81ddaf9d29df5",
+      "title": "Model-Routing erklärt: Wie automatisierte KI-Wahl bares Geld einspart",
+      "url": "https://t3n.de/news/ki-model-routing-ai-1753742",
+      "description": "Welche Aufgabe ein teures Top-Modell erledigen soll, und welche an günstigere KI vergeben werden kann, wird beim Model-Routing automatisiert getroffen. Wir erkl",
+      "publisher": "t3n",
+      "source_url": "",
+      "topic": "KI",
+      "topics": [
+        "KI"
+      ],
+      "published": "2026-12-25T07:00:00Z"
+    },
+    {
+      "id": "2696f4b9fe2f261e0ef33a27",
+      "title": "Streit um Altkanzler-Video zu Weihnachten: „Schröder hat mit jedem Satz recht“",
+      "url": "https://www.tagesspiegel.de/politik/streit-um-altkanzler-video-zu-weihnachten-schroder-hat-mit-jedem-satz-recht-16451845.html",
+      "description": "",
+      "publisher": "Tagesspiegel",
+      "source_url": "https://www.tagesspiegel.de",
+      "topic": "Top-News",
+      "topics": [
+        "Top-News"
+      ],
+      "published": "2026-12-25T06:56:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQVhTUEs3Z0JacmJnajYyZk9wWHdTcWpSSVR6S0gwRHdaT3FHemU0NGprd3NtekdOVGJWZlVjbC1RaTdrM2tZcmQxdmU4b1otMC10azF6TGRBdV82ZnJvTk5UMUlyTlpsYU9CWVY2dFpuWjg4RnRlaFZuc3R2a3NtdDUxTHZ4Mm1zT29EV1J6T19FZ3cwQVltNTJicnByTTJEbXBpQXpDSzhnVUdFanl4bXMxbzcxT2hQNVNlTGVPUzN4a2M?oc=5"
+    },
+    {
+      "id": "153725d35090ba6d7d6d3ead",
+      "title": "Notstand ausgerufen: Schwere Unwetter treffen US-Ostküste an Weihnachten",
+      "url": "https://www.derstandard.de/story/3000000355883/sturzfluten-und-st252rme-treffen-us-ostk252ste-an-weihnachten",
+      "description": "",
+      "publisher": "derStandard.de",
+      "source_url": "https://www.derstandard.de",
+      "topic": "Top-News",
+      "topics": [
+        "Top-News"
+      ],
+      "published": "2026-12-25T06:50:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaE1qSERLNWhUdzJZQi1NZDVSQlVTUi1WcTJJNVYtVkdzc24tdHU4WU92bFFEbUNva1Z1S0FwRW56aDBtUExWUkZqY1FEU0J4SG05amFIS1RuMk9IaGlUcld3VmZ3ajRnT0I4S0RXeTJjbXQ5VVF4SkwzN1kzNncteWk5MlkwbVlfUWNoZUNIUzM0bVR1eHV2Z0tkU1poNmdWbElSQ0NEZHlENFVw?oc=5"
+    },
+    {
+      "id": "a74b837dab27be0a90daa95c",
+      "title": "Demenzprävention: Wie Musizieren die geistige Reserve stärkt",
+      "url": "https://www.spiegel.de/wissenschaft/mensch/demenzpraevention-wie-musizieren-die-geistige-reserve-staerkt-a-d513c977-9399-4333-9e91-956ba27202d6",
+      "description": "",
+      "publisher": "Spiegel",
+      "source_url": "https://www.spiegel.de",
+      "topic": "Wissenschaft",
+      "topics": [
+        "Wissenschaft"
+      ],
+      "published": "2026-12-25T06:44:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbkwwcHREWGEzbVJOUnQ4ZTVrVUdTY25memxoMjVfdVRfYXByeHF5VFBvTERlUHUzdDFuVXV6NnlXNHpIc05DQ2MwckxVcFU4VzZNYmUtcTg0aEJsWmxjR2RZTFp0cUJ4UEQzMy1zRE9uV2h2RWo5TEhqdEo1T3pJdEdwdlJHQTZNV3oycFlIcXM0MUg4bFFmZHlnWVFnMVVBa1hWaWhtalNkYlNCQ0NrdjdyQm03b0EzbG1pVHZxSWR3bEdBZGFiQTZjS2p0cnZ4VGtUc2Y5eG1XSlE?oc=5"
+    },
+    {
+      "id": "e69b68840d8b21a7da22bd56",
+      "title": "Kuba-Invasion: Trump kündigt Entscheidung für „kommende Wochen“ an – Havanna droht mit „Hölle auf Erden“",
+      "url": "https://www.fr.de/politik/kuba-unter-us-druck-trump-und-havannas-reaktion-im-ueberblick-zr-94654003.html",
+      "description": "",
+      "publisher": "Frankfurter Rundschau",
+      "source_url": "https://www.fr.de",
+      "topic": "Top-News",
+      "topics": [
+        "Top-News"
+      ],
+      "published": "2026-12-25T06:37:11Z",
+      "google_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaW12clJmLUdKdktBXzhldjB3d0Zua1NvdGdvbHhhUVhLaEJJMnd3U2pEUEZYU2hnck1tSEpRbWlCVk5VS19pWkVIZHZjUnpoY01NVVZOaUVDdHp4Z1ExRGJiWjJlV2VGZnI4OWJkYkFjNTdTUlFsTlpPelVqdzdfbHY0dEpZT3FvTzN1RmlmcEY5ejVOdkpYWXVXeGM1X0FuS1ZXOGxBaw?oc=5"
+    },
+    {
+      "id": "dbdbfb50580222d2663f2f17",
+      "title": "Megalab München: Deutschlands Beitrag zu Intel-Technologie",
+      "url": "https://www.golem.de/news/megalab-muenchen-deutschlands-beitrag-zu-intel-technologie-2612-216592.html",
+      "description": "",
+      "publisher": "Golem.de",
+      "source_url": "https://www.golem.de",
+      "topic": "Technologie",
+      "topics": [
+        "Technologie"
+      ],
+      "published": "2026-12-25T06:30:02Z",
+      "google_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUldqbjY3MEJKZnpHQ3FMTmxrYWxBUUZ6SnBJTGtvX0lLMjQwaDB6b3NmLVBOV0pncWpNaUMzcjl1OS1XaHo2Nzh5UUh1aUhYOW80R194OERHM3VwSWZoNlJndnZqckdsYXBlbG9RR1FjaTlhcFdSbE8yTWl6RGJSWWhVZ3A2eU5MOEpkREx1SDRvWWE4bDN6anNpZkV3Q21FSXlz?oc=5"
+    },
+    {
+      "id": "ccf2b87008734d2ca91352aa",
+      "title": "ISS-Astronauten verbringen Weihnachten mit Notfall-Außeneinsatz im All",
+      "url": "https://www.rnd.de/panorama/kuehlsystem-der-iss-ausgefallen-notfall-reparatur-an-weihnachten-7CJC3XQHXZEHVLJ27TCF3PWXGM.html",
+      "description": "",
+      "publisher": "RND.de",
+      "source_url": "https://www.rnd.de",
+      "topic": "Top-News",
+      "topics": [
+        "Top-News"
+      ],
+      "published": "2026-12-25T06:22:37Z",
+      "google_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdkw2Qm9DODA4aGJ4WWhlOHB5R0hmLTg0QlpUVVRTaDBLYzV5dm00dDVvWlpWVDNGOGFkRkhiQUlZeHdlMlpSMmgtVU0yY0tycTZlRTdjcTdrTlBFOE80Y3l2OFNFem9kOER5U2RmTnZsYmpLdERqTXFMTUJ6b3dOdi1nTkRRNUZRcUdqdU1weTlibENVNVZOaWl1ZUs1R3R4TFVJZy1sWDBmVENQVnhsa2lLV2t1bkU5ZGN2YjdjdGM2QQ?oc=5"
+    },
+    {
+      "id": "abefbcda0918b41c4ba26c79",
+      "title": "Google Fotos frisst Cloud-Speicher? Diese Einstellung schont dein Limit",
+      "url": "https://t3n.de/news/google-fotos-speicher-sparen-1749330/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "description": "Die Backup-Funktion von Google Fotos ist praktisch. Allerdings wird dein Cloud-Speicher dadurch schneller voll, als dir wahrscheinlich lieb ist. Ein Trick kann dabei helfen, deine Bilder und Videos zu behalten und trotzdem Speicher einzusparen. weiterlesen auf t3n.de",
+      "publisher": "t3n",
+      "source_url": "",
+      "topic": "Technologie",
+      "topics": [
+        "Technologie"
+      ],
+      "published": "2026-12-25T06:20:00Z"
+    },
+    {
+      "id": "02b130ba64df7c9024495fa4",
+      "title": "Das Gesundheitsministerium aktualisiert die Richtlinien zur Behandlung von Denguefieber und verstärkt die proaktiven Präventionsmaßnahmen.",
+      "url": "https://www.vietnam.vn/de/bo-y-te-cap-nhat-huong-dan-dieu-tri-sot-xuat-huyet-tang-cuong-phong-benh-chu-dong",
+      "description": "",
+      "publisher": "Vietnam.vn",
+      "source_url": "https://www.vietnam.vn",
+      "topic": "Top-News",
+      "topics": [
+        "Top-News"
+      ],
+      "published": "2026-12-25T05:32:22Z",
+      "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWDdYUnN3cHlSdWVlbWVta2RXeFZlZUZYaGt2NmJCalR3RFdjNDNEdmxWSm5wWERjbllxRGhmZmctbDFaZi1NU3lvN2ZBZWdPVTc2Q2tqT3Zvd1RBXy0ycTlvSEpVMG9BWjYtSFVTT3N3cmRJVUJzakpTTUNZZ3B4bGQ0WXpVM1pUb2lseEtOS0RfTjBmWi1qTWMxODNrY0RROW1TY05tTFd6aTA?oc=5"
+    },
+    {
+      "id": "553226a12778ec6f183b36d0",
+      "title": "Aktien - die Aussichten für 2027: KI: Industrielle Revolution oder gibt es doch den großen Knall?",
+      "url": "https://www.n-tv.de/ratgeber/KI-Industrielle-Revolution-oder-gibt-es-doch-den-grossen-Knall-id31606971.html",
+      "description": "",
+      "publisher": "n-tv.de",
+      "source_url": "https://www.n-tv.de",
+      "topic": "Technologie",
+      "topics": [
+        "Technologie"
+      ],
+      "published": "2026-12-25T05:13:29Z",
+      "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONk80UTNEel9hS2NKMEpIckhqamtSajFiRGhoZ2QySVdha25ZWGFkMHNKN3ZSQ0ZlYkRxN1NsTE9zMWY0SWZnbVNZeUR2RWp2aEFSUU5haURGTlAwbE55dzdBS2w5aUsteWU1UjNJWmFqeEpsbi1Eem1mbDctY2lZYkI4R292bmpwaXdQMHZQdF8wRGlZWFF5eG5acXd4Nk5tZWZOdmJVUGJyZGM?oc=5"
+    },
+    {
+      "id": "1281161675040f989fa43e80",
+      "title": "VW-Führungskraft erklärt: Deswegen habe ich die Abfindung kassiert und Volkswagen verlassen",
+      "url": "https://www.haz.de/der-norden/vw-fuehrungskraft-erklaert-deswegen-habe-ich-die-abfindung-kassiert-und-volkswagen-verlassen-42FPFF4NXRCHJDCEUS34CRTKL4.html",
+      "description": "",
+      "publisher": "HAZ",
+      "source_url": "https://www.haz.de",
+      "topic": "Wirtschaft",
+      "topics": [
+        "Wirtschaft"
+      ],
+      "published": "2026-12-25T05:10:34Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZWFXM0pHc2t5MUxfbkx3eEM3RGlnaUNxd0xucl82WHRFZ2pETUw0N3E0ZHlqMkJMU3RKODZOYTVEeGl5X1FLV0pCRmkwOHNWRk9mQlRpRVZHcW1jbl9aNG9pa0dRSEZhQVZJNHhTd3BoQzNXeTl1RXN4R2JtYVp1Q1lQdzFFSVAyTExSMFhoMUNtQTdXZVAtQmVmeFl1VVN4TEdMQTd4MDBGNUNWdXc5YWdwQjA1NVhNcFo1QWtkSUVtZG50VGRFV3NTNF9zQ0NyajJUT1Ita1hTUFBSbkZMQ1pkX0thMzdTV2fSAYYCQVVfeXFMUHVRdzdKS21xMVN1Y1dnb2VIU1M2TWFYVENTZmsyU1dEY2RXd25QTkxFbUlFeFNiYUhyZjhCdVIzN1JMeWFndkFwZjhqNUxPWjY5Q1ZIZk1GYm9JcWN0VXd6Z0lhWTBPV0lFZlFYR0ZpTV9VUFlraHo1UTcyRFZvMkRLbENDR0NZQTY4YTU5RnRYVVdKSTVUSnpEamdBNXd0czk2OHpQc2dkV1YwSXRDUWRFZE5TZGhmREFqbEhXcFU3TF9UM0p1Q1I0LWpLem54WGtFb3lsUkpfY3Z3c1hmS1l6aWgxX0REVEtxRkVxaDFRZ1ZfYURpZE1kM0t2WjZSNDh2alBydw?oc=5"
+    },
+    {
+      "id": "054302fb717fe650b4a122a5",
+      "title": "„Du musst nur kämpfen“: Erkelenzer wird vom Flaschensammler zum Firmenchef",
+      "url": "https://rp-online.de/nrw/staedte/erkelenz/erkelenzer-wird-vom-flaschensammler-zum-firmenchef_aid-160462377",
+      "description": "",
+      "publisher": "RP Online",
+      "source_url": "https://rp-online.de",
+      "topic": "Technologie",
+      "topics": [
+        "Technologie"
+      ],
+      "published": "2026-12-25T04:10:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNmNzU20wN293WjlMYUtlTEEzRDY2MjNHRlNabnJDME00ZnUtMlY3WDdkZjFkWFBPcG1Xa3dKMUd6ZXV0LWZWYU9uN2JCZ1RGR09oQ1VnT25RUE96M0FrYkVEWjBwWUgzWDRoa1BLWUVFRm9qNjllQUxJcjRSVXpPNDMwUXIyZGxya3d4NmZuX2JrX1NuOGdFZ2tnNENyWEFaOFN2Z1Bqc2FVdw?oc=5"
+    },
+    {
+      "id": "83c50f3a521db1d4b90ea05f",
+      "title": "Tages- und Festgeld: Steigende Zinsen – Gute Zeiten für Sparerinnen und Sparer",
+      "url": "https://www.zeit.de/news/2026-12/25/steigende-zinsen-gute-zeiten-fuer-sparerinnen-und-sparer",
+      "description": "",
+      "publisher": "DIE ZEIT",
+      "source_url": "https://www.zeit.de",
+      "topic": "Wirtschaft",
+      "topics": [
+        "Wirtschaft"
+      ],
+      "published": "2026-12-25T04:00:23Z",
+      "google_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd0NrcDRnSUZRUy1jbmpqMXVvclRGMm15VHoxeG9Fc3BaWGI0YjlUQ1pnMjNPYnRaNklYazdVRHV4dkE4Q2Y5TEYxN1FNRENsLVNVbWJ2OHp2OVAtV0ZqTXFTMTE3X2dOY1E2OUNNS1Z3dnViamZ6dEU2RmpaY0xLXzdsUnNxaXJKTEMwS1pDcWR2eHZ4ZkNF?oc=5"
+    },
+    {
+      "id": "30ec516f7746f67f2a552858",
+      "title": "Mehr Abgaben: Wohnen wird teurer – Abfallgebühren steigen",
+      "url": "https://www.express.de/nrw/wohnen-wird-teurer-abfallgebuehren-steigen-1448171",
+      "description": "",
+      "publisher": "Express",
+      "source_url": "https://www.express.de",
+      "topic": "Top-News",
+      "topics": [
+        "Top-News"
+      ],
+      "published": "2026-12-25T03:34:22Z",
+      "google_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMUdxVlc1ZkZMR1E5Y1FncWg3azQ1QWVJcmZybXFNa3JHWmR3aVdDLWFtbGE3Y2dzUUN4YlV5bXlWaGhEcnctZ3ZxUDNwMm1kaE54MWVlcUkwMFpiQkduWlh0c2diT1pDZUNDZmh4SS1Wa1V4STkzdmVXLXNTa2p6UU1RVQ?oc=5"
+    },
+    {
+      "id": "1768b470b14decfe804e9ef2",
+      "title": "EY-Analyse: Deutsche Top-Konzerne wachsen - besonders eine Branche hemmt",
+      "url": "https://www.zeit.de/news/2026-12/25/deutsche-top-konzerne-wachsen-besonders-eine-branche-hemmt",
+      "description": "",
+      "publisher": "DIE ZEIT",
+      "source_url": "https://www.zeit.de",
+      "topic": "Wirtschaft",
+      "topics": [
+        "Wirtschaft"
+      ],
+      "published": "2026-12-25T03:00:16Z",
+      "google_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOekhoUEtsdUZzeVdjRFFWQmxxVm1pbXFJandCSFhXa1o1TEtHSjl6ZTdFTEkzMTlyVFJQZW1tZjh5blZqUlV3WFQ2Ni1sZzhrUTlFRmpyNkZuNnFEa1RUeTRBMHNhQjUybjRVQXd5VkpYNzcwUXRNb3NNaWR1U0ZKUTRBdTRlSmlNRzFOTFFrQjRyR0hzMjRyeEx3?oc=5"
+    },
+    {
+      "id": "c661b26437c9c35903cfb431",
+      "title": "Porto-Erhöhung für 2027: Das kosten Briefe ab dem 1. Januar",
+      "url": "https://www.t-online.de/leben/aktuelles/id_101534958/deutsche-post-brief-porto-steigt-2027-expertenrat-stellt-forderung.html",
+      "description": "",
+      "publisher": "T-Online",
+      "source_url": "https://www.t-online.de",
+      "topic": "Wirtschaft",
+      "topics": [
+        "Wirtschaft"
+      ],
+      "published": "2026-12-25T02:59:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb1dwb3ZSZUR2NXNjOF9raVoyc0JvbnJ5ZGp5QU85OHRFNFFBdzQ0T2w4STlYMHFHRXlfVTVReFZXTXBPQ2ZtYUs0SE5ralpxWWdKZ0FYNkstZzBPOWhRTzRzV1JzdzEwVUlib3lOekNKSEZMOGptNVNENTBKUFF6WjFVQ2J3NkdmRDJtakVJbDZFakxCZmtpTkoxRHVIQWpoWWo4RWFVTjBVT25FQkNmTGxHN1NTS2ZGeG56a25wWWVGZw?oc=5"
     },
     {
       "id": "28af7fee0cdc2cfa3aadfd63",
@@ -30,18 +713,18 @@
       "google_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVXNSZXNjazR1Z3Y2MVA4TDUycUR6TGRoMnNQYzJUbjUtUE5yUEs2NVdlTDNqZ0M3M1hXT21IRGNyd0d5MEctc1FJUmowSWhMc2pndTdlVG0yQks0dzFNMnhxSHkwcVM5ZFhFUkhEODJjck1aOWtqRVE1NHhXMV9aWnRUcmFkeVNhZUpYRlFWZER0Y05uRjA3V0RNc1AySFh4ZTZhRUxZTEk5TFJObGRYc2VnQnN0QjlsbFMxQ3UwNjVfLXpORG1pckFPdw?oc=5"
     },
     {
-      "id": "2ad5dd7b465ea3a9d8a9c24b",
-      "title": "Kampfjet schießt Objekt aus Russland ab: \"In unserer Nachbarschaft herrscht Krieg\"",
-      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101591418/kampfjet-schiesst-objekt-aus-russland-ab-finnisches-ziel-steht-im-raum.html",
+      "id": "3e646a1fb3b47f78481105b6",
+      "title": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
+      "url": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html",
       "description": "",
-      "publisher": "T-Online",
-      "source_url": "https://www.t-online.de",
+      "publisher": "tagesschau.de",
+      "source_url": "https://www.tagesschau.de",
       "topic": "Top-News",
       "topics": [
         "Top-News"
       ],
-      "published": "2026-12-25T01:58:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNTdwZW5lamFTVHJ5b1d1QVByYVFTaGtkV1A0VkM3TnJjUk1EQTFQa29JMjZBYjNWV0YwSzhhUm5uaF9PSTE0czJENDVYOGtrTmRhVnZFSlVobjJkMGVSckh2Qzc0Mk85WTc3dGYxaE14OXFWaDJlTGJyOUFGS3VYUEdEMGRVMWhjcThnWXJheFpHR0FYMklSRkZiai1iSkZWOGJ3UHI3UFMxZDBxTE9taERLUF9VOTFaRjE1ZHVoMllYS21QSzFualdtalJlU1gybnhOU1o5SWlneTE1VnRRX3NLMExKcVRvMks4?oc=5"
+      "published": "2026-12-25T01:00:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tNHMtdnNrenpLb3lLQlFXd3Z5V2d3d1R6Rk9seW1OM09MRkhHVEtONHpyWFBMQ0lfdlRSaFZCalJiWjVnc0VSc0xRMkFrMVhhc3FEc2IxeFNXbHVYa0Z4ajhCVWh0OXprcFVTN0dZNzBnZGo1X0E?oc=5"
     },
     {
       "id": "81306265d42bd03480889043",
@@ -58,145 +741,46 @@
       "google_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLXNZVm5YR2ZmVXJjTXgzSVNoWGVuZmNYVFBzVThsc1FEQmFSSHl5NXZhZUtQclJVdldXNDRaQVc5T2ZvZ3FjT1lQeUtITTRZb09DN0FyWTVOSTZQTFFLaXhMeFJrWTZ6eTI1VEhPX2MwZ3lCWVJyZ19scUZ2UjAydzB2RndnQld4SVEybzdONVNVUUs4UXR5N1BsdERiX0V5RTI4Y2I5R09XenRoY0RBN1JsNmZfX1ZqRHJTUnhaU3RoY0ZyZlp0NjNOenVOOWM?oc=5"
     },
     {
-      "id": "3fc4742d9d467e1cd0027cd7",
-      "title": "Weihnachten im Vatikan: Papst Leo XIV. ermutigt zu Hoffnung auf Frieden in schwierigen Zeiten",
-      "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/papst-franziskus-weihnachten-christmette-petersdom-urbi-et-orbi",
-      "description": "",
-      "publisher": "DIE ZEIT",
-      "source_url": "https://www.zeit.de",
-      "topic": "Top-News",
-      "topics": [
-        "Top-News"
-      ],
-      "published": "2026-12-24T23:19:27Z",
-      "google_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVjVuNlQ4RmYwSWkzcWRnVzZnZThYQmhXTzEyUWJaTm5qOGJ5TmhCTDVCUXNmUUVMMnY1SFhjQy15YmNPdTY2WWNkNWJaSUZucU50UXg5NENzRXRLTHZwS2dNUDFOZ0hCeGc3YWI1M2h0ZVZXa2E3RkJtRG1xYm1wcExsVG5EaExpM2JZckVKMld5S0VwcVpVTW5SdGZIMkxLWVpFeG1tNlpOa2tDTHJFeGU3dE4yVkhJSGc?oc=5"
-    },
-    {
       "id": "9f5647d843d7bde848268ea4",
       "title": "Nach knapp fünf Jahren geht eine millionenschwere VR-Welt offline",
       "url": "https://www.heise.de/hintergrund/Zenith-VR-Was-aus-der-45-Millionen-Dollar-Wette-auf-das-Metaverse-wurde-11565062.html",
       "description": "",
       "publisher": "heise online",
       "source_url": "https://www.heise.de",
-      "topic": "Top-News",
+      "topic": "Technologie",
       "topics": [
-        "Top-News"
+        "Technologie"
       ],
       "published": "2026-12-24T23:00:00Z",
       "google_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY0pROFNTZWV1R0F6MDNKRmljMFdXVF85bGtjLUwybm42eGJfeXdaMWhpY2IzTG1mbklWNDFIUzNVNkZxa1BIRjRKSVVmY080NEJPclhFYVd0cFFrVG5fQThTWllhTHVsY252aDJ2ejFPQkMtUGszQnZOckIxak56RmdNMkFBcVVKR2x4N1ZPNVdYRVZCWURaS2lYeGp0b0lEcjN2dlYzSjJycXZwNWVIQzZuXzhWVnU0ZlE?oc=5"
     },
     {
-      "id": "9fbef915750eac550ecc2f30",
-      "title": "TRIPLE-IceCraft besteht Eistest in der Antarktis",
-      "url": "https://www.netz-trends.de/triple-icecraft-antarktis-eistest/",
+      "id": "02fa2edd99cfc806ec5c62b5",
+      "title": "Vorsicht, Kunde: MediaMarkt Tarifwelt liefert Galaxy mit griechischer Kennung",
+      "url": "https://www.heise.de/ratgeber/Vorsicht-Kunde-MediaMarkt-Tarifwelt-liefert-Galaxy-mit-griechischer-Kennung-11499857.html",
       "description": "",
-      "publisher": "Netz Trends",
-      "source_url": "https://www.netz-trends.de",
-      "topic": "Top-News",
-      "topics": [
-        "Top-News"
-      ],
-      "published": "2026-12-24T22:05:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VdlNMd3ZEbnpGWE9pR2VmM2FzVk5iQ1dRX2VJQUo2ckdlaVM4WURKVnlXR2NLMGZRR0psM0Fhd1p3T1dZbVk5UFhFa3MxMUVVUlVRWElCcDJFcW9ORGRmaEk2QnQ0X0hnSDJ4d2NB?oc=5"
-    },
-    {
-      "id": "1830bf7363f1df7229d3963b",
-      "title": "Verkürzter Handel: Wall Street verabschiedet sich mit Gewinnen in die Feiertage",
-      "url": "https://www.n-tv.de/wirtschaft/Wall-Street-verabschiedet-sich-mit-Gewinnen-in-die-Feiertage-id31678179.html",
-      "description": "",
-      "publisher": "n-tv.de",
-      "source_url": "https://www.n-tv.de",
-      "topic": "Wirtschaft",
-      "topics": [
-        "Wirtschaft"
-      ],
-      "published": "2026-12-24T21:17:32Z",
-      "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcl8xb19pcE85dG9sMTRYdDlKR1l1bDcteTBHSGx5clRON1ppcWRnMjY1NF9RbzdTNF92QlpqYVIzQzJxUDhaWjgwRGlSYUN1LVk4c2FnVlBMa2VDVURGVm11YVFiRTVkNWdpZG5icjBaVVEyWVp1Q2JCdVp1N1FhQ2pCbTRVQzJjeTluZW9aS2Y0Mm5NeW44bUQ1MV9UemZIYmFjcDFaWXB2SXc?oc=5"
-    },
-    {
-      "id": "9c40bad3329b9ef6b83d0a59",
-      "title": "Kates Sandringham-Looks im Rückblick – und warum der aus 2019 so ganz anders ist",
-      "url": "https://www.gala.de/beauty-fashion/fashion/catherine--princess-of-wales--ihre-schoensten-looks-aus-sandringham-im-rueckblick_24738536-24738458.html",
-      "description": "",
-      "publisher": "GALA.de",
-      "source_url": "https://www.gala.de",
-      "topic": "Top-News",
-      "topics": [
-        "Top-News"
-      ],
-      "published": "2026-12-24T21:06:15Z",
-      "google_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTE5zenJtQVpmYVd6ak9ncm1nMUR6cGhlZUdTX2ZzSkdwZnFuUnhYSGNDQk1NT2pqMUhKRmNNVHJkdV84d0NtaEQ0U0pCSDVxejRtVHd1QlBCNmpCTXlEWndQekZ4STQ5SmhJVDJUdTN1MVJQMFh4cFFELW1adUFaV0ttanZ4RlF0RmhvTXhsM2VucFZ6VVdDbjU4UkNmTTJLRk9tcmRuQUU0Q3N6N3d0c3FaR2E2cWlwWDJZOUZKRTdJTjVEZi0zTzhCZXRqRWtnMTNhYXZoOWJPYXBUY05RTA?oc=5"
-    },
-    {
-      "id": "4917331e82353bf4b7fead86",
-      "title": "Peking droht mit Vergeltung: Trump will trotz Bedenken Ausfuhrregeln für KI-Chips verschärfen",
-      "url": "https://www.n-tv.de/politik/Trump-will-trotz-Bedenken-Ausfuhrregeln-fuer-KI-Chips-verschaerfen-id31678167.html",
-      "description": "",
-      "publisher": "n-tv.de",
-      "source_url": "https://www.n-tv.de",
-      "topic": "Top-News",
-      "topics": [
-        "Top-News",
-        "Wirtschaft"
-      ],
-      "published": "2026-12-24T21:00:21Z",
-      "google_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc2xMblhLQW5OVjA3TkNpMnd4T0hsaTlva2tYOTlNNXJ2MzNYNFpVN1ZlWUtWaFYyc2w0SkFxSFMzNnRnN2dlcG9mVkhqZVFLVDdFTmNST1phS0hvblRkd2xMS0ZQaGNQTi12ZHdQOTVwR1cwcUpjNlM5TnMxVlM2Y3VydU5Gem1WTXg4ZzJtNHZ5RW9uX1pINUJlUDNWZGVhN0xTWTUyaVRMNDludzNr?oc=5"
-    },
-    {
-      "id": "4b700c8f7c700fb98b59689a",
-      "title": "Unwetter beeinträchtigt Flugverkehr an der US-Ostküste",
-      "url": "https://www.derstandard.de/story/3000000355877/unwetter-beeintraechtigt-flugverkehr-an-der-us-ostkueste",
-      "description": "",
-      "publisher": "derStandard.de",
-      "source_url": "https://www.derstandard.de",
-      "topic": "Top-News",
-      "topics": [
-        "Top-News"
-      ],
-      "published": "2026-12-24T20:50:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMWdkVUVueUdWM3JCWTRGa1VhV2RuM3ZhX3FuYXh5eTBQMXBxMXNhVnFqdVdWQlpjNGZZa3FQajN0bTNQenBYQ0JoclFXVFdEN0NXNnBhX25uVXo0SVI0X05qbEd0a2tQdDZzc09JUmprZmZ4MnQtUEh5blQwMHEzSGxIOHhFckwxRG5Td3oyTkhyM0Y3YS0yaW9oOEt6RUM5THdnQUxn?oc=5"
-    },
-    {
-      "id": "08471eb882180eedf63521da",
-      "title": "Analysten trauen Bitcoin und Gold 2027 hohe Gewinne zu",
-      "url": "https://www.focus.de/finanzen/analysten-trauen-bitcoin-und-gold-2027-hohe-gewinne-zu_30399a1f-6215-4ca2-a0cc-67ce9a909612.html",
-      "description": "",
-      "publisher": "FOCUS online",
-      "source_url": "https://www.focus.de",
+      "publisher": "heise online",
+      "source_url": "https://www.heise.de",
       "topic": "Technologie",
       "topics": [
         "Technologie"
       ],
-      "published": "2026-12-24T20:29:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT0NqTXlsZEwteWRGMUVyRmpDZW9DclBuNEt6RTBxdzJmYVJYUHRJOGhqaTVaMld6RGdDcXMwSXR5R3FIZjlhS0NsQUZYWUptcXVfSmZQQmhOb2xVOEQycmU0UlhSbkpiRV9rdVZuam4wQXNia0ZzOGlmZk4xQXZKWGVrT2duOGdrbHROTWVNUkxLTVJzSm9wUmNuUjNPdF9UMUtjOC01dnk4UHVoVVVYVDRFQUgtUXgyUm9uYzFrQUpiWTMt?oc=5"
+      "published": "2026-12-24T23:00:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcVZCS3dHcWczdGpFVVc0a0VSZlRQUWJJUk1OLWFUOUZJejZOMXE5cEZfVy1SQ285NWtnV3lkbGRWVTJmN09HWTIwTnY3a0lPeE5FUkQ4Yk44Y3owN3BjUHA0RURQb1NwVkdRRVlYNEdQVFVrVHZxWnRkTThvcmtXV1NyNTNJZzN6Q2l0NTlWU2xhdkExLUp3dFlLOWhMVi1kdEltY0xZZWNHdEoyV2hoUVRyVTRBSkIzQ2xZ?oc=5"
     },
     {
-      "id": "c37688f3df85dd77c444fc51",
-      "title": "Republikaner warnt Trump vor neuen Krieg: USA führen Manöver nahe Kuba durch",
-      "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101589998/usa-news-us-angriff-auf-kuba-republikaner-warnt-trump.html",
+      "id": "7aab777b2147ff4518135805",
+      "title": "OpenAI-Chef will der künstlichen Intelligenz Grenzen setzen",
+      "url": "https://www.mobiflip.de/openai-chef-will-der-kuenstlichen-intelligenz-grenzen-setzen/",
       "description": "",
-      "publisher": "T-Online",
-      "source_url": "https://www.t-online.de",
-      "topic": "Top-News",
+      "publisher": "mobiFlip",
+      "source_url": "https://www.mobiflip.de",
+      "topic": "KI",
       "topics": [
-        "Top-News"
+        "KI"
       ],
-      "published": "2026-12-24T20:22:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVll1VHVPajkySUNZRnEzY0w1M2E2SmYzeHROT2d4dU1mUXpPUjE1Ukltd1RULWlJYl8tSFp3VVhhbzNsR1QzOVR0T1JSbUFTdEZ0UlN0QWVEQ2pDMjl2SVpTeHF2WWhGUVdvd0pHQ2wxbzBpOGlnUTl3SUVSM1FlcXgwNmlGWEJvdG1TTDV6OGRnUUY3cWRVY0YxOHc5Y1VPVGUwOFFsN1ZzZW92SUt6bFFEby1JZ055dHVJ?oc=5"
-    },
-    {
-      "id": "23437386db6fe434fd351323",
-      "title": "Zuversicht in Krisenzeiten: Die Welt ist schlecht. Na und?",
-      "url": "https://www.spiegel.de/psychologie/zuversicht-in-krisenzeiten-die-welt-ist-schlecht-na-und-a-c3e102c0-550d-45a1-ad1b-72ab6683f62f",
-      "description": "",
-      "publisher": "Spiegel",
-      "source_url": "https://www.spiegel.de",
-      "topic": "Wissenschaft",
-      "topics": [
-        "Wissenschaft"
-      ],
-      "published": "2026-12-24T19:29:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV3FpNWlORWJnbFhoN2tqNnZTbHRUcWRScktGVEFxZG9UbHBmWDMyNnlLdUdhYl9MSlFIR0F2Wlh6ajVsX1k3cDJ0b2xaMU1uSTg1V0NkVnNiZGFCcjZsU25GTVhRdmJWaElvbzJFWkJzSXRKa05UMDR0S3p1MWljSmllS2tDMDA0a1RzZ3E1UGxhSE04a3d0U2M4RG9WdTFhODNKbW5Jc1pCZXRXM2FvNFRPejNfcG00VV9Tb3Q2X3B5bXJjbVo2bA?oc=5"
+      "published": "2026-12-24T20:31:44Z",
+      "google_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTHd2N1VUNkdwLVUxLWhBVjBJZnRWSGotdW9MNGwyekc0enUxc0VxUnJoWTVWalFycGVwemZPR1BrLUZ5RlNBSXlhOWlyQ01GNXV1TE42dkJWZUdoRjZrcjQ1RjZoYUNRS0dRd3VVaV9mNVR3cENYaXZIMzgwdldsbXdhRFJxN2VKUl9EaXZn0gGTAUFVX3lxTFBfODNnY2xfOExKRGxVV0tabmprZlpTdzctM2ZhZjV4d05LN2ZOTGQ1Q05zSlI4Y1Y5Z1ZCMmtOb2cyYXNNVVphY1YxNHhmY0Z1R09HVGs3YjYzMHhxZFFjYTV1STVSR1JzY01TRVJEazRqcm1QZWVlZDNnejY4U0NONEdYNzhlM2MtSFFYOEZNeXI4aw?oc=5"
     },
     {
       "id": "9c3a619f74f15427d373ef6f",
@@ -212,20 +796,6 @@
       ],
       "published": "2026-12-24T19:26:00Z",
       "google_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPX1dwWmR3dDFUa1lqTVNLRmJuRG5XSGlVNHg0emZ0MzBTMU1vUU1nZjh0ekFEdjNYbHlwQlpGUkVFYk5SRzg2WUVadnNXZWkxYzlNZUZON0FFRWJldExnNFg2YTF0QlE3UWFaREFiYmlfS2U5SjZBOGUwOTg5bWFOT1pMQlRMNUpQcU5heGs0Vy1GLWplU2V1UjFSb2lfWXUwWnBGX2pEVWJxQWwySlJ2WTBITEpkR1NiMDVWT3U1ZVNDZkJGUGY3OTdXSHZfYlFaR2VfN2UyNU93V2ZCWHc?oc=5"
-    },
-    {
-      "id": "49bef3c0ee7c10d68f19003d",
-      "title": "Bruce Willis an Demenz erkrankt: Ehefrau sagt, ikonischer „Stirb langsam“-Satz geht nicht mehr",
-      "url": "https://www.rtl.de/unterhaltung/bruce-willis-an-demenz-erkrankt-ehefrau-sagt-ikonischer-stirb-langsam-satz-geht-nicht-mehr-id31678136.html",
-      "description": "",
-      "publisher": "RTL.de",
-      "source_url": "https://www.rtl.de",
-      "topic": "Top-News",
-      "topics": [
-        "Top-News"
-      ],
-      "published": "2026-12-24T19:19:54Z",
-      "google_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa2hTdGlBdFpfeHdYU2lFZUprOHR0OWFzN19Pb3JGckl1RElBMHpOTGZjTExlRmhoNTJjOWtrT055NVBmbEptUUk2UUdwUmJZSzVQSDY0aXNkSUNqczhrTFNLSW9SampCMTZuRXFXaXBiWGwxSFVnbnpwbkp1WjBfMUNNcEIyUG5CbzZmU29SenZYNWZHOHNqSHo2d1NQNUR3R202bXJVWFNSU0tiVjVXdGtxRkh1bTBfS05lZGRPcnk5MjhDSWQ0QUJFRHJ0UEZEcjk2dQ?oc=5"
     },
     {
       "id": "416d2f79e14ae4b30234a87d",
@@ -256,20 +826,6 @@
       "google_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOYVNVVE5qZ0RERFk2TFBqTmxFYzJQVUp2RWJzck9XaXhiNmM3cWhsaHplLUswNWdybFpROUVqdHRDbThrNEF0VFQxMElNYllKMm55ZmVWakdKZ045X3hMUWtBYzItQ2Jpb3J3ZkVmT01XbjVtTzVyRWxlaUtpUEFEVzdVam1Fd0tIcWpRc1BhOVBCRERpQUJUbldmbGJkWmZULXJ3cFptVWVlUngybFhDT0RpUmtiT3Z3N0Q2MV9VU0VDN3hHRXpzbnQyVU11UDZPYUF1NUd5cWJEMTFhMURSdDlNRWtjWnh6ankyTFBmOG5WLWhH?oc=5"
     },
     {
-      "id": "7086ff5cd141f04cafc3beca",
-      "title": "Rücksclag für Trump: Emirate steigen aus Geschäft über 500 Millionen aus",
-      "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101591948/rueckzug-aus-dem-kryptogeschaeft-rueckschlag-fuer-trump-emirate-steigen-aus.html",
-      "description": "",
-      "publisher": "T-Online",
-      "source_url": "https://www.t-online.de",
-      "topic": "Wirtschaft",
-      "topics": [
-        "Wirtschaft"
-      ],
-      "published": "2026-12-24T18:15:31Z",
-      "google_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd2h0ZW9ldHF3MFBRVThsYjRHM1FGY0NQOFl0QkdlMFRLWlFsUzZUVEZDbnJVb1RiY2M5Qm5DQWt0NEVUYTNIdDBzZW10X29jd2tZY2k5UXVISTMxX1drbFNTRXh3bnlwdml0NWtWd21hemVQY3BJX1doVzNxeXR5aHJZeC0zMnpaSERmbDBnNGJzUmZteFhvUllOeU1Pay14Ti15YkVTLUFyZndQQnhFUzF6N0lJVDdBcXNwXzl4UXRJQ2ZHMkhleDc2eHh4NHo5ZXlBbUJ0ODM?oc=5"
-    },
-    {
       "id": "6c5ee609593c1437fe9cbe38",
       "title": "Bitcoin-Kurs: Kryptowährung nähert sich wieder der 50.000-Dollar-Marke",
       "url": "https://www.finanzen.net/nachricht/devisen/kryptomarkt-bitcoin-kurs-springt-an-marke-von-50-000-us-dollar-fast-erreicht-00-16132662",
@@ -279,7 +835,6 @@
       "topic": "Technologie",
       "topics": [
         "Technologie",
-        "Top-News",
         "Wirtschaft"
       ],
       "published": "2026-12-24T17:53:51Z",
@@ -300,34 +855,6 @@
       "google_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX2JZVzRWRURKUktudDNqdkhWNDJjdFl2dU5vbGlkYm1oN3RMN0lSVWp6eVh2Y05HOVo5bGRTdlhwc2Q2TVZtRHNTZW1ya2hGd3F4UFZ2dG52ekdNMDQweGpjOHlDRXVBeHprejlMaWhuQTBTbFh6Y3NlYmhuczR2RUM1dFBFMDRoZ1d2cTlaX3ZSYmthd1hJTlBFbmNaQzFmYjJZOWZzcFZBaGVTanlZRUlWWEdQUnlLSkF6ekhVSW1qRFpWZHBFTnNCNnZmMFppSDVYMGpR?oc=5"
     },
     {
-      "id": "ec10067161ec6ad2e71f8b86",
-      "title": "Sachsen-Anhalt - CDU-Politiker Stahlknecht bekräftigt: offen für Zustimmung zu AfD-Anträgen",
-      "url": "https://www.deutschlandfunk.de/cdu-politiker-stahlknecht-bekraeftigt-offen-fuer-zustimmung-zu-afd-antraegen-100.html",
-      "description": "",
-      "publisher": "Deutschlandfunk",
-      "source_url": "https://www.deutschlandfunk.de",
-      "topic": "Top-News",
-      "topics": [
-        "Top-News"
-      ],
-      "published": "2026-12-24T17:33:56Z",
-      "google_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZWl4dzRPaHlxb2JvOWg4UURnbzBCMTNxT0lBV0owakxxbDM3cXlhdGlmTTViTmtGdjEwNGFLbEx5REZsYjd2ZG5qNTg2S2ltLUo4dnhqTjFjUnM0UVZzcFBMSGxsZW03NU1lUFBRUkxDSnNNVlg5WndBUmo0Q3Zwb1k3ZWgtVy13Y21wZUtvLXJHRVJteUtEWXdyM3dHN2M1UkttdWE4cEt5am91MmJUZHc1bXBJNjA?oc=5"
-    },
-    {
-      "id": "38fad206ae56830d49a505d0",
-      "title": "Jede Familie hat so einen: Wie Sie den betrunkenen Besserwisser an Weihnachten zum Schweigen bringen",
-      "url": "https://www.berliner-zeitung.de/article/jede-familie-hat-so-einen-wie-sie-den-betrunkenen-besserwisser-an-weihnachten-zum-schweigen-bringen-10733721",
-      "description": "",
-      "publisher": "Berliner Zeitung",
-      "source_url": "https://www.berliner-zeitung.de",
-      "topic": "Wissenschaft",
-      "topics": [
-        "Wissenschaft"
-      ],
-      "published": "2026-12-24T17:02:26Z",
-      "google_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTEN5TUZXMWo4OEMtUnBZRGhVcm9aSDVSdGdlazdUTGdNa2NtUlZUaUQ5bXFOS01Rd1RSSmpJX2s2eGwxZzNvRm4xYW14ZUwxbnBDMGItLVFUamxRNFN1VzBhWjBkaEpDTFhCTFUyam1hVklGOF9RUzlSR09VdllYZW5ZUzJ0TUxwSFRKdF9qRFh0aUVkcy1QV3UxR1BnM1hQampUUS1nckN3V09VUy02Rm5CbXlRSEpieF8wWl9zUjYyYkxRQTZycklpVHd3RGtubWFKMmlxNElIXzBzaEJKdXN3?oc=5"
-    },
-    {
       "id": "8b8da80ec5faaec585d5d1b0",
       "title": "Musterdepot: Die Aktien dieser drei Versicherer könnten von KI profitieren",
       "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/musterdepots/musterdepot-die-aktien-dieser-drei-versicherer-koennten-von-ki-profitieren/100274832.html",
@@ -341,6 +868,20 @@
       ],
       "published": "2026-12-24T16:57:39Z",
       "google_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaFpPOHVQU2RnR2xTdzN2T2d0R2cyQk82ajRUbERrMmV5OVpXU2J4OXVvbnZya3BjYUc5cHFKYklPd284VzBoSWg2ZXNod1dPWS1GZjJZVG8xaU1xSFNEWEZZYnVlRkN2MTEzVS1QbFJSS2pkZm9yRXczcHM2cEJHZE5wbGZCR3lGV0JDRENoVEFmelc4WEJtdkRlWnZQeENqODYyeFVqb1gwZW95MzNVRDEwMnZOTWdPVnVwMERacmJJZUotbkVfMFc2ZkpkMXlVVG9STXJWT2FGUUl2U1JISkY3alZxWTNsaFpkRA?oc=5"
+    },
+    {
+      "id": "0b1976b9a79961a5d4838d0f",
+      "title": "Bayers Vergleich über 7,25 Mrd. USD zu Roundup wird von US-Krebspatienten angefochten",
+      "url": "https://de.marketscreener.com/boerse-nachrichten/bayers-vergleich-ueber-7-25-mrd-usd-zu-roundup-wird-von-us-krebspatienten-angefochten-ce7959dbdb8bf126",
+      "description": "",
+      "publisher": "MarketScreener Deutschland",
+      "source_url": "https://de.marketscreener.com",
+      "topic": "Wirtschaft",
+      "topics": [
+        "Wirtschaft"
+      ],
+      "published": "2026-12-24T16:20:11Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeFZNRi1XbjBONDN4LU90NUpiM19CNnhneThZZkJNTFo5bk9XeWc2Rng2QWVvYXE1MmF2Q3RQWGNZQXRZdGNWcXY2RmVmTG8zZS0xVkF6NTdmVUttMXdvR19FZlJwa2VQQVRSTzRGbnJVVU1BdVlXODF4SlFYSmdId2wxaWJRUDQzWFNjczh2a1BJanQ3LXJzS1JEUTRMV1NzRWI4cWxxOXpPR21oNzVjQVg3cjdoa2RwZGRLaHZjajhpd2lEYzM2V3phQ3RaNDBYWUxrYmE5RTZOR3hOSXJkUEJ1LW5tZw?oc=5"
     },
     {
       "id": "ecc24b28c3a4512dbd6f6021",
@@ -386,20 +927,6 @@
       "google_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZHQtTFJPZFk5b3pER1hkLVdXVnJPUkZNVDcyWlFLNUJiRVRlOGRlUE9nak1Renl5d2VmYlF3U1pzMEtnQjRHNjhQczR1TmpWVzE2RG1iX1c2MkZucW95MXBZc202UFJPbFJTT1M1b0pCZ1hlOTNkOTdlS29pYzhFVGEyd3lPbnRCRF9mclEtMEJUQzU4Q0R3cUgwRU16TUpuRE8tdWQzLUFDTjVaWFJ0RmJPZU13UEZmeVgycDNMa0JYWnhFQ3lzVlFDQ3I2ZFp2dE9Vb21DbHppU2JwM3JOdw?oc=5"
     },
     {
-      "id": "d38bd06c70f772ff4c58cbbb",
-      "title": "Tom Hanks über seine Zusammenarbeit mit Clint Eastwood (†96): \"Er behandelt Schauspieler wie Pferde\"",
-      "url": "https://www.filmstarts.de/nachrichten/1000238653.html",
-      "description": "",
-      "publisher": "Filmstarts",
-      "source_url": "https://www.filmstarts.de",
-      "topic": "Top-News",
-      "topics": [
-        "Top-News"
-      ],
-      "published": "2026-12-24T15:30:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sSzlDSklfMDEzX1BRZy10VDFBaHhJWm0zT2pQMHplcHBKaGczNFVZQldsbzJuM2Exd3E4ZGlmazNGdTZsWG9pR3VreTJDYm5acV9zSU1ZZUZ4Qk9CdFlONDJCaw?oc=5"
-    },
-    {
       "id": "4d15e3ede468f4a3e9a36ed5",
       "title": "WhatsApp: Private Chats werden postquantensicher",
       "url": "https://www.heise.de/news/WhatsApp-Private-Chats-werden-postquantensicher-11571579.html",
@@ -442,18 +969,18 @@
       "google_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMDlSNWhzWnh5eVVNcUhHalFqS3FUZ1AtOU5CRXpIaDBMakUySkdGVFowM05rc0N5blBnZEZPSUtCTHBVNWhIQ2tZSHdkcGF1dnY1TjY3X2pVWWdaMTlVN3JWMnBTa3BSTHcxUDBEQVdNR2NJVEU3TC1oM3dEbDdxMGhIcGtqMXBpY0lhTkdDVENvUWZ0QkZfQ1pQU1VmYy0ySTV6YUpiaXhtMGFQRkc0Mm8xdnZSbnZ5ZTY5ekdqRHd2N1FnOUF3bnV6dzNHT004YmZPdHIyS204SzdvYmhMQVVWdGN6MGZzcTJCY293?oc=5"
     },
     {
-      "id": "cc69b3181bb7ab94c9a8544c",
-      "title": "Rückgang von 98 Prozent: Jetzt bröckelt auch Trumps Business-Imperium",
-      "url": "https://www.watson.ch/wirtschaft/international/274217569-wie-donald-trumps-unternehmen-immer-mehr-in-schieflage-geraten",
+      "id": "45f73307dcf9c51c449cbb10",
+      "title": "Dow, S&P 500, Nasdaq: Weihnachts-Rally an der Wall Street – US-Märkte schließen im Plus",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-weihnachts-rally-an-der-wall-street-us-maerkte-schliessen-im-plus/100280145.html",
       "description": "",
-      "publisher": "Watson",
-      "source_url": "https://www.watson.ch",
-      "topic": "Technologie",
+      "publisher": "Handelsblatt",
+      "source_url": "https://www.handelsblatt.com",
+      "topic": "Wirtschaft",
       "topics": [
-        "Technologie"
+        "Wirtschaft"
       ],
-      "published": "2026-12-24T14:57:07Z",
-      "google_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNm5xVS01aTM1bGVOZWxXbHJMb0x2bzd3N1dobmdEcll4bDU5SklHcjFJYU1nMXRnUnJJWW52NEpjNEJQam0zV3lsSnR1cEU0V1JJQk1FSDhsOWJ6blF1NHVjYk9VcWdRQUhvRW5mZzNhQnI4YjlMcGZHeS1CZnRSc2pCamZEdmdxYkF4elNKNzdWaHl4R0xrYm51a1BldkMwZzJ6Vm1iOHoyWFVsOTV4bE1QM283bVBXY3FR?oc=5"
+      "published": "2026-12-24T14:54:31Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZkhpWVpweXVVbHl0b3RiaVYzMm5VUHdRbjVubTh4OVR6YzkwMGRQUFR0UmdVR2Z6S0JNWkh3WUt0OXFHRHFhcmQxV0tNUjhReGROWkVSQkFDWE8xNDUwVENIZ1hKNndocVV5ejZObVZzRnVWQzZDN0JmenNxQnQ2WjZNbzkta18xRDlrWG9jLUw0WWEzWGJmekZEOGpqdThlNVF1S2xJSDlzZWJTTTdxNXZMdTNKN2NETWFQRmVoS3ZwZUE5a19LVmxIU3pzcW43TDVNaWxVeVdiU2hsX2I1VjRPNnFyYW5CWUp4T01ONA?oc=5"
     },
     {
       "id": "a7066721e53b0eb506b6693d",
@@ -485,20 +1012,6 @@
       "google_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ1d5S1VpOUlJTmJQb0k5QzdmX2ppTkozQlU5eU4zMHFBTENCUHJaZlNfRDhmaV9kMlcwNEloSDJVdy1ocHdUV2VOUno1MnRSMWpjUkc1bmFMTWxfODIzRVQ3bkFSaWJSZHlyTWFXWWVkcDk1ZVJLd2ZTQVJiaWZVWFJzWkMyRExEY1IxeUJpTHpVazgzOTZiOWxORTBMemtuRHROdURoWHFPeXJ6ODhzeUtHWmpldw?oc=5"
     },
     {
-      "id": "fbec1ec13a09299a4a665639",
-      "title": "Samsung plant QD-OLED-TV-Panels mit 5.200 Nits",
-      "url": "https://www.pcgameshardware.de/Fernseher-Hardware-134500/News/QD-OLED-mit-5200-Candela-Samsung-steigert-Helligkeit-durch-neue-Panel-Technologie-1563257/",
-      "description": "",
-      "publisher": "PC Games Hardware",
-      "source_url": "https://www.pcgameshardware.de",
-      "topic": "Top-News",
-      "topics": [
-        "Top-News"
-      ],
-      "published": "2026-12-24T14:30:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdlZMdzFaWWpXTUpaVXJVN1ZLTGN0TDJBcTlobWc4RnZ6amoxaTZvdTZTZGFqZmR1Qm15dFNqUWNqbHFfeVM0Ym41RnRYZDlqWWZlZzdQT1VKUFpJTDZ6UGVvaU1sZUVFcXZKTHo4a1ZVQmVuRXZNQVo0aXFvRkdXZzJKZ1Jqa20ySG40U2RCcUVVbnhXQU9uNzVwWFlqVVB6NmFhNGV0cDVIeFFKcDBtVkk1LWRtZXFrLVkzMmZxcWtxU2RGYWV2TG5qSkw4cWgzSnF5RXpKdWVFZjN1Qm9YYTc5ZGZxOFU?oc=5"
-    },
-    {
       "id": "e9797c09279de2e99d366371",
       "title": "Erdähnliche Planeten können selbst im Halo der Milchstraße häufig sein",
       "url": "https://www.scinexx.de/news/kosmos/erdaehnliche-planeten-koennen-selbst-im-halo-der-milchstrasse-haeufig-sein/",
@@ -525,6 +1038,20 @@
       ],
       "published": "2026-12-24T14:18:02Z",
       "google_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT1J3cGYwbVdaN0VIWF9JV3prak8ycXRMdzhwWnVndzlQS2J6ckcxc2hBNUs1aUlqSzZJMVJuMkF2LU1RYTh1SE5nSllJWm9Kb2lBR1NFRHFoMm5ENndIc3Q3b3BWVXpEYi1lc2ZyeTU0VXA2Y2llWEVtdDR4cWMtcTNzQVpZbFQySDBrWWx4c2hyanRHeFpJZXhzLU1SY045NnNiN2cydk1KcUczNEE?oc=5"
+    },
+    {
+      "id": "8d82b1226f2c9a6c9f435e79",
+      "title": "»Kreative« KI-Agenten schreiben selbstständig Gedichte, eine Fabel und komponieren Musik",
+      "url": "https://www.spiegel.de/wissenschaft/kreative-ki-agenten-schreiben-selbststaendig-gedichte-eine-fabel-und-komponieren-musik-a-ad751374-1b1b-488c-b609-2860814987d9",
+      "description": "",
+      "publisher": "Spiegel",
+      "source_url": "https://www.spiegel.de",
+      "topic": "Wirtschaft",
+      "topics": [
+        "Wirtschaft"
+      ],
+      "published": "2026-12-24T14:17:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNDYycEVVamhIOWtlYU4ydkd6LTl5M0pBeU56TjN0RmRFM0tmRTZEVDlGejgwQXdDYUJQUk04WF9nMGJPOHZxMUU3TWh5eElyVTNEVFhhUFZvQjQxQWVPNS13Qm52dzI3WjFfZTRVZWdwQS1WbTFfNjNPdXNORkxIU2t1WjJPVXJKaGJGaWoyNEtXVXJuU1c5bkhSTTBDOHAzWjJiV3VjeVM4UFNWOU9yTDhjMjhMOVQ5dTFTX0NaMHJ4dkZGclFyN0FleVN0bHBVbjM5QnpYT29VSVdJWjNpd0g5YTBfc2pkdjIzLXE1R0ZVNDQ?oc=5"
     },
     {
       "id": "6175b1ef5e744dc81149e244",
@@ -555,20 +1082,6 @@
       "google_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZkN1UEI2QXo0a1Q0UW0tUFJFQll0NkNSaDdrTUlXQVVlOUhZaUNfWlV2NWlRbEIzQmZQMGdWTXlaUG9GZmpoUXpkTW9mbkl2QXFCOHZwTDVZV2Y0X1hyei1iMFRqcFVyQ1dQaXZYQ2hMU0ZLQkd0RHV2NkxvalE1THo5NHhlUzE3YkVRalJJcFVKT0lOMFJIN1BvNWhjQnZQU1c4WXNOVkFaVjFONEZhVjFHdGxtZXh4dzZLTllFSWVjbmpUMGJXcXUySUdmelQzdnphSHpERDRLcmFBT0E?oc=5"
     },
     {
-      "id": "a63767ba666afc2a21b2a83f",
-      "title": "Jahresrückblick 2026: Bilder, die wir so schnell nicht vergessen werden",
-      "url": "https://www.gala.de/stars/news/jahresrueckblick-2026--bilder--die-wir-so-schnell-nicht-vergessen_24732986-24732742.html",
-      "description": "",
-      "publisher": "GALA.de",
-      "source_url": "https://www.gala.de",
-      "topic": "Wirtschaft",
-      "topics": [
-        "Wirtschaft"
-      ],
-      "published": "2026-12-24T14:05:40Z",
-      "google_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMk1acFk0YXhtTGNLUDYwS05vcGFyLVlsQkNMTlBINWxwZG5nZ1BiS0pQamZuemxldkxGR3VfaXlPai1ZXzJWZEFMOG40bzVuMVJCVVBrbHhWSHJyNjlOc3hSU2ZsbW5yM3JXT3hPbmw4azZhYVpHRl9wMG52dVdGdy1RRGtvNUFVM2M3aTdEU1RxMGlOeVhySDl1VnEwREh3bG1tRVp5cXY1VlZaSkFHbWVQQm5JdVZfU1lr?oc=5"
-    },
-    {
       "id": "9787697fa854b6d62e5aacb0",
       "title": "Das Ende der Commerzbank: Wie es zur Übernahme durch die UniCredit kam",
       "url": "https://www.faz.net/aktuell/finanzen/das-ende-der-commerzbank-wie-es-zur-uebernahme-durch-die-unicredit-kam-accg-201795789.html",
@@ -581,20 +1094,6 @@
       ],
       "published": "2026-12-24T14:02:50Z",
       "google_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaDdaWWZ5YWoxUGNpandBSWFMWEpLanhCeHFWWXJNYkFUakRiSXlWMF9TN3RMajloUGRIdmRRWGloa0MtTXBpZzFNSmxHbWxHeFl4Z2hlQmszUHFCcmVfUTl1SzRPWEpkYTVGbnNiR0VaZm1jekJGenFvTDVtVGlLWHJFellWWU1NcGRIcjBwSEU1UW5LWE1ra1RLNzFMd2ZJemNReVhLYlByejlwZDlXaXBrUHNvRURsWnNCWXdUOFEwSmZkSHc?oc=5"
-    },
-    {
-      "id": "9533784ec597ac3a5452567e",
-      "title": "Weihnachten in Bethlehem: Die Pfadfinder trommeln wieder",
-      "url": "https://www.tagesschau.de/ausland/asien/westjordanland-bethlehem-weihnachten-100.html",
-      "description": "",
-      "publisher": "tagesschau.de",
-      "source_url": "https://www.tagesschau.de",
-      "topic": "Top-News",
-      "topics": [
-        "Top-News"
-      ],
-      "published": "2026-12-24T14:01:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjJBVVVHazkxeGtSWGduZ21GV1JYSnJvWGJHVURoWlRxMnd5NFhncmxBc1g2R0JrY1dSMEZfd1RGaFRDQ3lHS1JWc0ctVHJ5aXF3b0Fra2NxMUJXczVNSllnZ2xqSlMyc0FLODhPaXoyVnF0WDVkRFE4NDFZR1l6dU11ZGhQdnhlTjZhR3dn?oc=5"
     },
     {
       "id": "a3c38a0cf1df8edbe04a93e0",
@@ -653,20 +1152,6 @@
       "google_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRkxlUzVBR0NHQ0ZVSVA4N1FNVFduSUxmR1lEcUU4azI4bDBBRW1wNlNPSkVxdktpdTVFS00tTnJNOHNUMERxN0J6ay1WTFRqelRpUnJtMVZuUTM3WW9ueERBTnhEZV9ETjdndUVwamhtYmNuRlhnamdSMjBGN21wazZ0a3lwSXFIdWg0eDVlLVhEY211eGJfVlZ4SlJDNWhiNV8yc3dXUTJiSV9uSlE?oc=5"
     },
     {
-      "id": "9b798793ef1936e02efc8345",
-      "title": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
-      "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
-      "description": "",
-      "publisher": "tagesschau.de",
-      "source_url": "https://www.tagesschau.de",
-      "topic": "Technologie",
-      "topics": [
-        "Technologie"
-      ],
-      "published": "2026-12-24T13:30:33Z",
-      "google_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TN01jcjFGOFJhOEwxSnh5dWRfbllaRDNhSkJtcnhnQlA5eUJ6ZXRBeWtnU2Z5ZGVvWEtSMGpEZG5ZNjJHN0xyVlVlWTQ5MjJiNnZKNmFXWmZXUDVCbjdjSk1pb0trSWV6LXhxNEN1b3JCUEEwUC1DelBZa1BkX00?oc=5"
-    },
-    {
       "id": "c552603482fde4b6f664ad81",
       "title": "Gmail vereinfacht dein Leben: So nutzt du Punkte und Pluszeichen für mehr Kontrolle im Postfach",
       "url": "https://t3n.de/news/gmail-punkte-pluszeichen-trick-postfach-kontrolle-1746848/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
@@ -678,20 +1163,6 @@
         "Technologie"
       ],
       "published": "2026-12-24T13:30:00Z"
-    },
-    {
-      "id": "21bdfb4a67a7a89e2bf8b6bd",
-      "title": "Bielefelder Stockmeier-Gruppe verkauft ihren Chemiehandel an einen Investor",
-      "url": "https://www.nw.de/lokal/bielefeld/mitte/24490091_Bielefelder-Stockmeier-Gruppe-verkauft-ihren-Chemiehandel-an-einen-Investor.html",
-      "description": "",
-      "publisher": "Neue Westfälische",
-      "source_url": "https://www.nw.de",
-      "topic": "Wirtschaft",
-      "topics": [
-        "Wirtschaft"
-      ],
-      "published": "2026-12-24T13:29:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdWgyazNOdTlYLTNTYkh0VWVFbmstb2taQk11R1o3WUVaQWwtNC1KeWhBbEdsNFJyWG9TbHNBNHZkSE5hREZBTHdhcnNWWHU1R0c0RUhlbWFxTnVMeTZseFhDMzZDV1dlWnMtXzhPa2lxUFE0b3p0WlhEME12amFCUTdxZV90T2hrR0JMWVYwVGJkWlhSTFI1amR2cC1WeWhFQm9JRkkzeHNtMVB6bTNxcERYU3kzN18tcG1lSWNvdXZLelpBTWlTSQ?oc=5"
     },
     {
       "id": "1ea5a70e1de15660cbef55aa",
@@ -706,6 +1177,20 @@
       ],
       "published": "2026-12-24T13:12:44Z",
       "google_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ1N5cGQwN0R2YlFIdTdJblRNQzgwT3ZycXVGZldQRFhJVnoyZndzTWg5WTVWNHEyMDAycEQ0Yjk4LTJjaDlOSFB5Y2gxc0lhWk44UGtaYVRQVGlPUXVGaW9ZMnBEMnU5QnZfWlJiNm9kNklCeW80dUw2dUdPanRWSk5UR21mUjNNTlBFWlFnRmVaMkxDeXJ1SzVZY2UtbUtEYW9yTHlBWndiUWtJOHktWVQ2bnZST29WOGJzM2RGakJCTHUxVktheEZiZHR4VHhDS3RoeENpRDRVUzk0b2cxbEhKdHE?oc=5"
+    },
+    {
+      "id": "b8557e24bd6e7b6fc65e795a",
+      "title": "Abschuss über Finnland: F/A-18-Kampfjet zerstört unbekanntes Flugobjekt aus Russland im Flug",
+      "url": "https://www.merkur.de/politik/erstmals-seit-1940er-jahren-finnland-schiesst-flugobjekt-aus-russland-ab-zr-94653837.html",
+      "description": "",
+      "publisher": "Merkur.de",
+      "source_url": "https://www.merkur.de",
+      "topic": "Technologie",
+      "topics": [
+        "Technologie"
+      ],
+      "published": "2026-12-24T13:10:17Z",
+      "google_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORzZhc0d2dkZNLV8zNE1DbnZfVmtFdDBpbUFOVGZEdG1xY1dNdDByYlZEUEwycFRCUzhleEVHVHJiV2dBbWhyVGVGa0twTl8ya0laVENPLWZZMEZSZWNYckhwQnplVEd2ckw0YVZaXzVWNlp5QTVsSl9Nb1U1ZWh0eTJ4RnlxbDktLVI1ekdvV0lyNGZEaUNRRUFLVFk5RGIyQ3g0STByb0pKUFhjTTBkb1ZMbEZya0R2T21Z?oc=5"
     },
     {
       "id": "4a95b5204ca4937e8e2ed937",
@@ -748,18 +1233,18 @@
       "google_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcTlIVWZRbThaWnZjUDFTZHp0c1Y5RWxPQ0Q4bkFlLTVKQmlhMHA5YkcxY1UyTVFncWxCbHFhTTZBazdoQ1ZNQy1sZ0JUdzN5X0VsNnRSVU9NY1UxTXUyV0h6XzJqQnF1aVpGbS1US1Y0dDk0X3Q5OHNoYi1YYmpJN2lkWWQ5SUMzMXVPejdJNXFqQk5QOGVxS1pRZ1ptZmdpOXZydUU5M2tGLWFiNENYTEV6Ui1rTEhEOGk0LWxGendDQjdZ?oc=5"
     },
     {
-      "id": "7e9bc9b78df0105f2b7ca01b",
-      "title": "AfD: Sachsen-Anhalt stoppt Waffenentzug für Parteimitglieder - Erlass an Behörden",
-      "url": "https://www.spiegel.de/politik/deutschland/afd-sachsen-anhalt-stoppt-waffenentzug-fuer-parteimitglieder-erlass-an-behoerden-a-28806eaf-4756-41cc-ab2f-0a1b51a0d9e5",
+      "id": "3d1942e32d462c65b75a3421",
+      "title": "OpenAI-Chef will US-Behörde zur KI-Regulierung",
+      "url": "https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html",
       "description": "",
-      "publisher": "Spiegel",
-      "source_url": "https://www.spiegel.de",
-      "topic": "Top-News",
+      "publisher": "heise online",
+      "source_url": "https://www.heise.de",
+      "topic": "KI",
       "topics": [
-        "Top-News"
+        "KI"
       ],
-      "published": "2026-12-24T12:33:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQmhNN2JUVlpYREd0Q0dGUGRsZ3pMVXRuTjBiOWczeW9LTUtIODQ4VzVSRjNvNURMdkJhUEF5YWNnVHF6cFhsYV9RNjNaM3VBMnNkQTh5dHBTS1BvV0sxOU5heU53X3FBMU9nY2RUa3pIRS1LNVpuU0hSUDMtVDg4c0NTekJoRFItaGgzNGVPcy1XS3V6cm92ek5rN251WEdPRUo0QW9WWFMwUjNkOEcyOG9jY2hBZHQ4dTVCelJhVW9ub3FadHlPRFJXS0VsVGZYdG1XSXVzaV9rSzFiemc3RXNhN0hkdjNpa0V0NmFuZVJYWllS?oc=5"
+      "published": "2026-12-24T12:35:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMlFUWWJ4N0ZiUHJwZm5wWFZaTFJIODFtNXVSWVFRbm0zbE93YTNob0lmSDg4YUZSd2lPZVc5SXVsZUZabnpmUnZlOXNPVTlBOWJDeGpZWUNVb1lBZ2l4Q1VEWFBpa1NNdnJHMUtrWGJYSVIyN3F2c2VGUGl3eDNfclhCTVFWb19PYXhPRFl0WXA?oc=5"
     },
     {
       "id": "c6710acdd2fbad8cf100acc9",
@@ -833,48 +1318,6 @@
       "google_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHNfbHEteERyUUxoREx5a0lNTlRwNzNvU3BEOFJmSjlFSDNPTnQ3SXBXMGJYLVVaRVpCeGRtNDRfLWhGUEZyS19acmdXbC00aHVfOFJTX0NLZUJJcGxreUZwY1E4M1VNdGZ0RmRXZkNySUhPWFdscUI5cHJoZFRpUlMtekg3REt3MEVJb1RtdVJuall1ZDd4aUp3VjQ4S2k0ME14MEdXYw?oc=5"
     },
     {
-      "id": "c56dcae21e450e09f87192f6",
-      "title": "Monika Schnitzer: Wirtschaftsweise hält Hausverkauf im Pflegefall für zumutbar",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/pflegefinanzierung-monika-schnitzer-eigenheim-pflegeheim-kosten-gxe",
-      "description": "",
-      "publisher": "DIE ZEIT",
-      "source_url": "https://www.zeit.de",
-      "topic": "Top-News",
-      "topics": [
-        "Top-News"
-      ],
-      "published": "2026-12-24T12:03:40Z",
-      "google_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS3VxdDQwQk1JUnRvNjlYaDh0Vl9GZWZBeEhERTZHMzBFQjN3X2xOVTJYbkdybE1DbzhFcnpSRHZZRmQzOW52Q2Z2NnNjYnhwZUtKN3dISXE0djlSS3V1ZmQyckM4dkVUelBpcUZTSnV1eG1PNGxQTm0xemVlaG1kdEo1U3lCQWJCMy0xaUFpTGQ0blVVbmhYUGNPUnp1c1BkbXVPa1d0U1NOdw?oc=5"
-    },
-    {
-      "id": "5a1efaeff4279d23075126f3",
-      "title": "Bestätigung an Heiligabend: Fortuna macht Langeneke-Entscheidung offiziell – Vertragslaufzeit auch verkündet",
-      "url": "https://rp-online.de/sport/fussball/fortuna/fortuna-duesseldorf-verkuendet-neuen-langeneke-vertrag_aid-160571599",
-      "description": "",
-      "publisher": "RP Online",
-      "source_url": "https://rp-online.de",
-      "topic": "Top-News",
-      "topics": [
-        "Top-News"
-      ],
-      "published": "2026-12-24T12:02:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVGR2Y2hRYXFaTEFTbHBteFJKWTRyTkc5UjRmbElDWHRUbXYwb1gxRDFVR2hPLW5NRGhiWTY0c01qOFRmMFdCQXptWHhOSjA5N21oUG5ZZnltNF9QT3hidnVVYWEzMjdncUdVLWpkbE5iV0FSYUg1OVhheTFJbkNFalpsV0VuYkJEUnpaLU1lN2VVNmF4bzZvR1FlZEppeUYxQ1pnaTJWWUpqRDV6REZCcHRR?oc=5"
-    },
-    {
-      "id": "27f1090590ed59a926451cc6",
-      "title": "OpenAI-Chef Altman wirbt für US-AI-Behörde – EU regelt Modelle mit AI Act",
-      "url": "https://de.euronews.com/2026/12/24/openai-chef-altman-wirbt-fur-us-ai-behorde-eu-regelt-modelle-mit-ai-act",
-      "description": "",
-      "publisher": "Euronews.com",
-      "source_url": "https://de.euronews.com",
-      "topic": "KI",
-      "topics": [
-        "KI"
-      ],
-      "published": "2026-12-24T11:57:48Z",
-      "google_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMzA0S1JzVmt1dW9PcEVGSjd6c2xmNzFqbGYyVWVKdVVWNFdvZk9raFlaMEtlSklJWU1LclRRdjVaLTlGWHdsS3JYV1FDbW5wMzExM2hlVkwwR2hCTklhVkV3Yl9HeUlVb1Z2TjhzREdPYnNySndXTHlpcVhSM3RQNlkzLW0zeDRwZnZlN01aVExqZHlZeEVxYXBnVkVHaEpmZmp4RUg3RnVLQQ?oc=5"
-    },
-    {
       "id": "61d9a1b5825f11490c7dc704",
       "title": "Windows-Alternative: SteamOS rückt für GeForce-Spieler in Reichweite",
       "url": "https://www.computerbase.de/news/betriebssysteme/steamos-3-10-spiele-laufen-auf-geforce-rtx-ohne-zusatztreiber.100971/",
@@ -904,37 +1347,23 @@
       "google_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTnBLenNJMTEtLUVrZDYzMHd2U3VvbFptcWlTRmJPSlllVDJJM2Y0c1hBV1NRWHN4LVJVWUJkZFJ2Z1NVSTVsYlVKX3F5WEduLU8tTUZiM0I4RmltelVvOTIwb1dPVjFjWVltZG9JTzhCU0NhZzJmaElWUUlCekRycm5JbENYRzI2WWU2b1hwMDZNY3dVbzhn?oc=5"
     },
     {
-      "id": "e68f09808c1709bf41d15362",
-      "title": "Marktwert stark gesunken: Trump-Kryptoprojekte verlieren 8,5 Milliarden US-Dollar",
-      "url": "https://www.golem.de/news/marktwert-stark-gesunken-trump-kryptoprojekte-verlieren-8-5-milliarden-us-dollar-2612-216719.html",
+      "id": "f2b33998dfb5dba09c3dd104",
+      "title": "World Liberty Financial: Emirate steigen aus Donald Trumps Kryptofirma aus",
+      "url": "https://www.spiegel.de/wirtschaft/world-liberty-financial-emirate-ziehen-sich-aus-donald-trumps-krypto-firma-zurueck-a-95c2ee93-e0ab-4622-aba1-98f41c6a2844",
       "description": "",
-      "publisher": "Golem.de",
-      "source_url": "https://www.golem.de",
-      "topic": "Technologie",
+      "publisher": "Spiegel",
+      "source_url": "https://www.spiegel.de",
+      "topic": "Wirtschaft",
       "topics": [
-        "Technologie"
+        "Wirtschaft"
       ],
-      "published": "2026-12-24T11:34:01Z",
-      "google_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON2hlRU5waUJTc2lKY0x3TTdaYXNHNDRWa1NfN2dQTHR5THdma3E4YkUyd0VwLWNfRWRENGw3VGR2aTljc0VUa2lGQ1NvVEZTRFktWHg2X0NBYWhmeWIydmViUkdDeWI3a2F4RHU4Mmk3VXZPc1JBRDkwMENOaGkwX0g0SkQ2WXloaUVyMi1DdHdiZkZ5U1djdmN5UWFnUVJTb1lNUkVXaG1fanc1RXBfcDVnaGJnaXU1RHVPSmMtLUI?oc=5"
+      "published": "2026-12-24T11:29:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMDRsWHAxNUtIcGl2M1ZMQ0N6TjBsMzRTVWVTZ19yX0dGSGpBbHFaWWpGanBTdWw0SnZ6TEMxclVFclhVRUJOOXBoZ1VUS1g4a1dWckFfc1V6RnJvejdJN2hUUTdfRldNRVpwUS1uS09xOVNHcmpIZHpqVE9xLTdZdi1aS3FTcXpMRHV5a3A2WEc5a1RCdlpXLWU0YUUxcWh1NXdfYnp4RGFfTTZrTVRtWk5HLWdJYkhPcnNSRXlFQXpSTm0yTDRpVUZ5T042WUw1eXZBUVJGWTV0aXYtU3dFN2Ftdm1fUTY4YTJn?oc=5"
     },
     {
-      "id": "3485e292d624f389cd00e3d4",
-      "title": "Wie viel KI steckt in der Weihnachtspredigt?",
-      "url": "https://www.br.de/nachrichten/bayern/wie-viel-ki-steckt-in-der-weihnachtspredigt,Vec2GmK",
-      "description": "",
-      "publisher": "BR",
-      "source_url": "https://www.br.de",
-      "topic": "Technologie",
-      "topics": [
-        "Technologie"
-      ],
-      "published": "2026-12-24T11:26:58Z",
-      "google_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMzNxVGtrMTNHX2xTR0J6M2ptRXk5b1JKVlBrZU5KaEhYRHFCYllkT2pELU9fOGlHVm1GWlRhU0dhbzU1QTJqTy12MDN4Qm4ydldDTzVocHdKRjBmeXFmQVh6NUpaRlVmdE1oZUc4dmhPV0dicFlYZVlKUGl2bTVTa3dINUxBVWNMUGoxeVJUWXBrdw?oc=5"
-    },
-    {
-      "id": "6d1d7a8018ef3fd27509c2bd",
+      "id": "761d864d83753ce69c493082",
       "title": "Neue Gas-Regeln kommen: So viel müssen Kunden 2027 zahlen",
-      "url": "https://www.t-online.de/finanzen/energie/id_101590676/neue-gas-reserve-kommt-das-kostet-sie-gaskunden-in-2027.html",
+      "url": "https://www.t-online.de/finanzen/energie/id_101590676/neue-gas-reserve-kommt-das-kostet-sie-die-gaskunden-in-2027.html",
       "description": "",
       "publisher": "T-Online",
       "source_url": "https://www.t-online.de",
@@ -943,7 +1372,7 @@
         "Wirtschaft"
       ],
       "published": "2026-12-24T11:20:37Z",
-      "google_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObFpGRkRTNW12UEx4MEl4QkR3V1BhaDVQQ0NtT2FWOGxIY0hkTUhDMVBUWUNTX2xpbWNMbnliTjF1TTc0cnpsTldHQmY4bXRJb2RPXzNRYm92ZjNkSVVCTmUwZ0o4ck02OWRNT0VYOWdWaDVHNkNITlF3ZmJocXdJUmlrTHJJZGU0UjBidGFuRXNGODlFTWdfV0ZZN2o2dmF2Q19nbTVuUndzWWFhZjRVSGdFVG8?oc=5"
+      "google_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRW5BQTlBczVuLUNJLVRkdGU2N1hweEcxU1Z0bFk1RXp1aWZyX05HVDNHb0dOY2ZOdTNYcVNPUUJ2blJTbnhZYzJGQlZJZy05NjBqdnVEeTFwRU1sZEIzNHdkUm9wdGMxM2VwMWUwenBDRURlanFURHlNakJEbDk4NEQ0SllTUmZYWFdOT1R0c1Ntd3RHeGgySlQ2VjVaOXU0dEt3Sksyd00tQzdVSnZmQmlKMUpNaVZ3WWc?oc=5"
     },
     {
       "id": "2aaf0fc07c1f5c7e92fd7904",
@@ -960,32 +1389,46 @@
       "google_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNakFyeFVsVElXaG91dFQ3NUI5dmFfSG1EMDNTTWdIYzVzMVpmX2xSTHlXLUZRRUFwQkwtcmp5YTNxZXB4RGhuMEZKNWxFR1ItN0FnVVdrTjVpQmo3U3BvTm9XelRyRzcyR1ZNal9DRE9Jay15YnZrbWRQRU5TekdNUVl5WjM5cERhakpzbjJEbw?oc=5"
     },
     {
-      "id": "6485ae33924bb1fd46cd5396",
-      "title": "Nach Medienberichten über vorbestraften AfD-Büroleiter – Richterbund fordert Erklärung von Justizminister",
-      "url": "https://www.deutschlandfunk.de/nach-medienberichten-ueber-vorbestraften-afd-bueroleiter-richterbund-fordert-erklaerung-von-justizmi-104.html",
+      "id": "7cd8f1dd28baa39c7382f786",
+      "title": "Mütterrente und Witwenrente abschaffen: Wirtschfatsweise nimmt zwei Renten ins Visier",
+      "url": "https://www.t-online.de/finanzen/ratgeber/altersvorsorge/gesetzlicherente/id_101591612/wirtschaftsweise-schnitzer-will-witwenrente-und-witwenrente-abschaffen.html",
       "description": "",
-      "publisher": "Deutschlandfunk",
-      "source_url": "https://www.deutschlandfunk.de",
+      "publisher": "T-Online",
+      "source_url": "https://www.t-online.de",
       "topic": "Top-News",
       "topics": [
         "Top-News"
       ],
-      "published": "2026-12-24T11:00:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUEdKeEJ0OXgzby1LdjZQYTIyY0dOSTcwaF9XWmFBNXRlNmNzYWtET3pQdWNCeHJPSXlMbjhWeUpFc1pSN3llNmwwWUp0MXptT1UybkNxUzJfa20xREp6blZjYlhwNjEyaEl4TkxoRkV1UF9jSnhlMXpRanlsUWtZMi1ZZWtJWG9vOFZjeWdOU1NKSl90TXdMVkhTWVFjM3JwUmRhd2pSUm02aDQ5MHJrWFRyY0c3cmZKTXdVVnNuWFFpWWMwNG9TcVFhWTY0cXBHNkRra0Jpdw?oc=5"
+      "published": "2026-12-24T11:18:49Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUVJwM0lncjBwUU91SzI3YldDX0Y2NWk4Y2pSb0E0WXZWell3c1pCWF95bm1sZ2h6cmJ2N2xKLXp3cGk4dE5KOWFkdHV4Vzl2TTlKTTlVN0luQWthVnhHRXhsNzAtSTYwVUNNX0JaaTZYcGg1Nzc4TkJNZ1czTnd0eFZ1OE9xNnVsTEdsWmxJdTRJcDFBeUFNekd0Z2s5dTBlNXlSbDZWUUFWdnNBQ3JNcEdqa0V0Sy04RDZIa2w3UUZKR2xLa05ZVm01MmVOYndCcXlFdFhiUFdxSUVGTmJKbkRpN00tWHBBT1c3eEdsM0pOQmpX?oc=5"
     },
     {
-      "id": "a1702b741d39165f6cd9d35a",
-      "title": "„Bild“: Sechs Profis auf BVB-Streichliste – Marktwerte zwischen 5 und 17 Millionen Euro",
-      "url": "https://www.transfermarkt.de/-bild-quot-sechs-profis-auf-bvb-streichliste-marktwerte-zwischen-5-und-17-millionen-euro/view/news/493007",
+      "id": "1d12778e7abe61a6904b72b0",
+      "title": "Skoda, Seat, Cupra: Diese Neuheiten planen die VW-Töchter 2027",
+      "url": "https://www.waz-online.de/lokales/wolfsburg/skoda-seat-cupra-diese-neuheiten-planen-die-vw-toechter-2027-FT35W7RRDVEKLKWDLKRA5TSXWM.html",
       "description": "",
-      "publisher": "Transfermarkt",
-      "source_url": "https://www.transfermarkt.de",
-      "topic": "Top-News",
+      "publisher": "WAZ-ONLINE.de",
+      "source_url": "https://www.waz-online.de",
+      "topic": "Wirtschaft",
       "topics": [
-        "Top-News"
+        "Wirtschaft"
       ],
-      "published": "2026-12-24T10:56:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNUpCQjF1WnVYUVNkalVPS2pXeDlWV1VKRlVwa3lNdTBYbnk5RTNqaXhFdGpNWm96T0E4c1ZmSlJHZnB6czZzc0VwSTZhZFltSURHalp3elZ2Q1dmWEdxMkFpWGhjeVhMemRrbHJsWldFd1J3V25GeW5feHVHMVV0RHdiY1dsdFEtaC1uU2JsMFJOaHVrZ2wtdTVFU3NHOEhvT3ZvSEozeGdfWjRrYmZHSl9CM0Y1ZzVTdHRMaGNJc3I0OGd5dXZuMldDdEJXa1E?oc=5"
+      "published": "2026-12-24T11:11:42Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSVB4WW9TOFIxa083Z2ZuRWlTM1RJbmNSM0c5alc2aURwcXNPd2c0YnpheEdUX1Z6SHY4UlFMRUp1bWRxUG5OZ3RsMjBzMm9DeVpUSF9LWlZxLXZMeGVQdUJkV25OMlRMYnlrR3hTOFVpNWhnaDFDZHg3SWZNVGRfa0J6SDdZMkJ6bzlUZ3pFQmR2ek9sVDlJWUtRZG9nMTBIZy16QWs1dDFFaGJ1WTVMSGM5ZzZZNFBwMXpaVzRXN2p4RkVBS002b1FCN2JMVmNKcHfSAe4BQVVfeXFMTW9fMmhTNHBraUlWRmV0Wkl2cWppaGRhVDhIYTlPU3JKQWFWWkE0aXcwYlAwQ2dLYTVWVk9GWDVZWmZwRnJ0RHJ5VDZDV2VsX0RXckRNY1NGeTdMTnZaQ2oyMWFCWVVFcE85RUFQWS10YkhQcGlBM0hOVG44NFpqS3ZPUnE5b2JMd1dZbmJjc3JQUEQydFAxZGhpV1Rtc21leUc2azhtbkJFN3E3Nm0weVhwOUEzaVp1RWw5aWIzcXdXMnNtTFV5aklLNEFtNGlzekZ0OHozUDZMbjJrRmN0d2F4c3Y5ZHJZaVB0MWFrZw?oc=5"
+    },
+    {
+      "id": "e64af3cc8c902c2f7bf107dd",
+      "title": "Schlechtes Signal für die Schweizer Uhrenindustrie: Maurice Lacroix wird für 17 Millionen in die Türkei verkauft",
+      "url": "https://www.nzz.ch/wirtschaft/schlechtes-signal-fuer-die-schweizer-uhrenindustrie-maurice-lacroix-wird-fuer-17-millionen-in-die-tuerkei-verkauft-ld.10100649",
+      "description": "",
+      "publisher": "NZZ",
+      "source_url": "https://www.nzz.ch",
+      "topic": "Wirtschaft",
+      "topics": [
+        "Wirtschaft"
+      ],
+      "published": "2026-12-24T10:54:07Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVmJmYlJmWXF5Yi1Lb08tQXAtUGdHQ2dNTWRRRWFPVWVEQjllOXFaTXAzTnhKSjk5TVVvbVZjT2JoeW5URTc5WWlFUFpBbjFNVGhYWkJXZDNtMFNNUnJhdFphQ1ZsYVI3TGhZdEw4RDFEemZ4NmtZbThZaEFBZUthOWhIWGhkOUhVTEtLWUpHeXY2OGFmcERuVVM5dG9jLVFTamNaY3ZjUXlldF9IaFdVZlZRMlN0eVZKWHJEY2t0UFFrcGtSbGo3TkZBQ25FRlRudk1kem5GaHA5MkNPYnVIMU9WaXhpci1YYW9BUQ?oc=5"
     },
     {
       "id": "5c18eb7f05a183e2dfd40b12",
@@ -1016,18 +1459,18 @@
       "google_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOTFDbVJUYVhYbXV4b1ltT3lnOGdxa3pSXzRTYjFtdExiOHc1dVY5TzA5RjhNcTlRSktSNi1ZNjh2MDF3WjljaXRXR0tQUzVqVHNsOWg0WFpxZndkSldNT0FRS0s1dnM4MF90b2ZNRnp6VExCc3BWX2ZydEdWQnZ2eXpPM0pBUS1GQVRMNmY4RWQ1bFgyLVFDX3N6amJFYmdzVlFB?oc=5"
     },
     {
-      "id": "2be1fad48dd70141a187ae68",
-      "title": "Kurze intensive Alltagsbewegung könnte Demenzrisiko senken",
-      "url": "https://biermann-medizin.de/kurze-intensive-alltagsbewegung-koennte-demenzrisiko-senken/",
+      "id": "d945e82c47d25e1c57c4550c",
+      "title": "Autobauer: NRW spricht offenbar mit Rüstungskonzernen über Ford-Gelände",
+      "url": "https://www.handelsblatt.com/politik/deutschland/autobauer-nrw-spricht-offenbar-mit-ruestungskonzernen-ueber-ford-gelaende/100280135.html",
       "description": "",
-      "publisher": "Biermann Medizin",
-      "source_url": "https://biermann-medizin.de",
-      "topic": "Top-News",
+      "publisher": "Handelsblatt",
+      "source_url": "https://www.handelsblatt.com",
+      "topic": "Wirtschaft",
       "topics": [
-        "Top-News"
+        "Wirtschaft"
       ],
-      "published": "2026-12-24T10:03:47Z",
-      "google_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd1ZMbFJUUXcxTElFNUtwQkZpeENJM2dCQmMwYlprdzBHNnBxbllNVzgtOXQyTkJDSHVIRWVOY0EtUlpibjhVTVMwMTNncFl4ZjRPQzdBWVRBTGhjUTV3YUVkUFJ4YVlCZDMtbkFwZ2NPZTRDRkptWTZMbFRMVDVUUldPUTNRTEpucTU0X01tbkJKUQ?oc=5"
+      "published": "2026-12-24T10:25:21Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWngzZzFIWHd1WG5Wa2gxU0RjQndma0RIaWVOa3hHSFRBMFduSmF0M2JIcmZKcml3NGFTX1g4R1ZQdVNQMW1aMVA0aGFnSHFub0dMckF4V2lVaGVpeXJiVjlLd1hRdV9MOGlka2l1aEh2U29sNjBNQ3dSSlpOM2s2Z21PTF9HQ1BVN3ZyQ3cwXzFJU2NEa3ZFcjEybHozV0NlZWd6UmVuR0ViUWIxYWN5TjdYaWltM3UtMTVDU1dHZGk3elo4Z185TEZpZVZ4Ti0zUWw4?oc=5"
     },
     {
       "id": "ed8183ee71411e22c168cf02",
@@ -1071,18 +1514,18 @@
       "published": "2026-12-24T09:55:00Z"
     },
     {
-      "id": "75bc521a434936c4ccc70b12",
-      "title": "Raimund über Bundestrainer Mitter: \"Nicht schon als erfolglos abstempeln\"",
-      "url": "https://www.eurosport.de/skispringen/vierschanzentournee/2026-2027/philipp-raimund-fordert-geduld-mit-bundestrainer-mitter-nicht-schon-als-erfolglos-abstempeln_sto23367407/story.shtml",
+      "id": "afa671ac19b7b376a5ae4284",
+      "title": "Streit um US-Satelliteninternet Musks SpaceX bestätigt Drosselung von Drohnen in der Ukraine",
+      "url": "https://www.tagesspiegel.de/internationales/streit-um-us-satelliteninternet-musks-spacex-bestatigt-drosselung-von-drohnen-in-der-ukraine-16450914.html",
       "description": "",
-      "publisher": "Eurosport",
-      "source_url": "https://www.eurosport.de",
-      "topic": "Top-News",
+      "publisher": "Tagesspiegel",
+      "source_url": "https://www.tagesspiegel.de",
+      "topic": "Technologie",
       "topics": [
-        "Top-News"
+        "Technologie"
       ],
-      "published": "2026-12-24T09:34:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNNVJjTlJmOFJGQkYyWC1pT2JkajQ2TExnZHd3NzBaWEM3eHphT3BKSV9CaV9LTVJoTGRHQXRuVzN0d05VT1g4NXp1LVF2Nk80V1B0RS0zRE5xYWR6ZlRvLXNQWGhaOW5Id0VpMmhRUVVBRmpQUkRQbzdBN09CS3pMWVZmMUtQTmxBMWdhSk5xQjF0OG5mdUZ2RGVqVEp6di1teFZwQ2FuSktCTEZnRGVTLUZTMnFpMGVzdTBtRVJ0M0JUWFgxb1pPaEFSSFBTUmtfUVlpbDdDdzczM00xblpyWTNZaU05d2F3eF9wQ193SVhjYzBaWDFhZ1oyTlYyaFFXV01QdHZEXzFORTNKSUNCYg?oc=5"
+      "published": "2026-12-24T09:44:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdVcyRER6Tl9WMmwydzJINzNxbS1XOVlldGJzWnJTcnF0b0t2Y3ppd241a2djMVN6MUZ0QkRFSEh1Q0lzcEs5bjhqMHJFZEQ5ZDdFaUUxZFRVTTZWaDh1UFdUckVpekNHelZqNV9KUVVPR1BJN2FXWVhicmpEWjVNTTFuUG5RZUo3SzAwZmZHLTRLelZteHVYdUoyT2JiaC1UR056cG84a1ZqenU0WXVfRklnTThRaEVqMmJkRGowdlFJRnBpcEdCSG1ueFozTDhCMTh2cE5EaTdQelZJRXJjVDNVNGU?oc=5"
     },
     {
       "id": "2abf5d81f1d145d37f2acc22",
@@ -1099,18 +1542,18 @@
       "google_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNelJUaV9seE9HSzRhZWMyLVY3QlBHMzZ6bG9XZVR6c0JKMndJZW5kazFpMGhTU3lxOFZpMmd2ZHlMcVdhdW5lOVdYOElkZk9GNFlfczNxemdTLXZqWjdWcTZFNmpXaVlUT0JJRVNZblZseUx4aDVuUU5GOEpXSVlJZFNFTmJSUDZZZTNlcDN3WThqRXlrMHlERlY2YVh2TjVzdnpjbg?oc=5"
     },
     {
-      "id": "2a3f235178e27b3d789b7afc",
-      "title": "Verbrenner verschwinden: Nachbarland knackt E-Auto-Ziel drei Jahre zu früh",
-      "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101591558/daenemark-knackt-sein-elektroauto-ziel-verbrenner-fast-verschwunden.html",
+      "id": "acdd074612384f9994e3600c",
+      "title": "Muse oder Meta AI? So unterscheiden sich die beiden WhatsApp-Funktionen",
+      "url": "https://www.chip.de/news/software/muse-oder-meta-ai-so-unterscheiden-sich-die-beiden-whatsapp-funktionen_be34d241-0ed4-4337-ac61-54b6ca591e38.html",
       "description": "",
-      "publisher": "T-Online",
-      "source_url": "https://www.t-online.de",
+      "publisher": "CHIP",
+      "source_url": "https://www.chip.de",
       "topic": "Wirtschaft",
       "topics": [
         "Wirtschaft"
       ],
-      "published": "2026-12-24T09:22:25Z",
-      "google_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNkRMeGVfVXBOSUlkaFBjMkE5b0h4bnljUzczNnZLRUo2Y0JBNVh0UGtteWpDeC1Rdy1VeE83TzdidVBueXVlQVVrSGJkTWVOSUNTalczTXNiNHd3blpRSlV3LVB4SXZTSHFTSTRpdjNKUVg0SlFXRjBhM1FRVTNIS3ZfRTVJVjByZXNaVDhSUzEtTWVQazcwUm91bV9LSVlQNEs1RV9jbS1IUGhBNkpKbUVpS0dBQ1VhcnJrZ2JOZzZ5em5Sd3R4VzNR?oc=5"
+      "published": "2026-12-24T09:20:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbUhVWmxYakZIU0dvUlJya0E0OVlJRlU2djhseVZKNER5M2dfVVZCWTdTVkJqN0tONFBETUJRYVdRNjRHTlg3dFItS1ltdi1pV0RGcnA5Q18wWHZNMmo0MUNSQ01ydDdjZlY2cGN0NTd5MnlCbE12aGNqcXJFalRCRkNnSllWeW5BYmZ0eHNCVGhvMW1iSjdRbWNpc1VsRTNzckFCZGxvR3hsWW5XOHBVdkY0akNNeU9CNVVEampfNXJ6cjZTa1ZVZElkcThUS08wRG4ydTU4QlBYdThGa2RN?oc=5"
     },
     {
       "id": "cd17d6c68c84255410f81964",
@@ -1165,34 +1608,6 @@
       ],
       "published": "2026-12-24T08:59:43Z",
       "google_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNamJpenU0d195c3VLT1ZfLTdvdUF2bDlwOXZyeUpVcUZsT3h6Q0hzRWQ1Um8zODE5VzZBelpQbE92eVRnMzktVEs3aGQ3eC13RjdUZmJDclNKUTJRODgtZGNuYkExTi0tQkdIQVpkX2NNMVI5MFFJVDRfaC1TUFp4eUlWSndSb095TTM4NUtuLXdHblE?oc=5"
-    },
-    {
-      "id": "c3603394ea638cb2a3caa9b8",
-      "title": "Ukraine-Krieg im Liveticker: +++ 09:51 Ukraine: USA überwachen Weihnachtswaffenruhe +++",
-      "url": "https://www.n-tv.de/politik/09-51-Ukraine-USA-ueberwachen-Weihnachtswaffenruhe-id30859357.html",
-      "description": "",
-      "publisher": "n-tv.de",
-      "source_url": "https://www.n-tv.de",
-      "topic": "Top-News",
-      "topics": [
-        "Top-News"
-      ],
-      "published": "2026-12-24T08:55:55Z",
-      "google_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOXFZWURHT2FpVWVuRU1pOXBJMTBIcWx2R2JJRjNYWExFQVA1VHhKM19obW83MVFLaGt4c04wWWV3cFRmUmI0VWNXME1wTXdDYXJqNno2ck9fVTE3TTRNNlVYbGpnMHAzOTBVWXRqSk9USjN6RmVob2lObVdjMkM1WUFIdHNtZHR2bUdmYi1ySkFjT3NfeTQ0WlhR?oc=5"
-    },
-    {
-      "id": "1aa7c7ececd6386865b8a97c",
-      "title": "ARD-Event in Düsseldorf: Gänsehautmomente und Tränchen - so emotional war das Weihnachtssingen in der Arena",
-      "url": "https://rp-online.de/nrw/staedte/duesseldorf/weihnachtssingen-in-duesseldorfs-arena-hier-kann-man-es-gucken_aid-160465209",
-      "description": "",
-      "publisher": "RP Online",
-      "source_url": "https://rp-online.de",
-      "topic": "Top-News",
-      "topics": [
-        "Top-News"
-      ],
-      "published": "2026-12-24T08:42:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVHo1UlRubFNaUHBTa3lZeFRRTTdfZmtVN0ZlZkVhT2tUN2tLc2xfdkpzTi11WVZ2QUpodkxxSEkxVFNaT2w4bXdYRUhsYUxkc1JGQ2tTM05CbXZmdHJxZmdNOV95Sk9KWi00TnpHOVJzWEJPZmFUcDNfWVFxekxaVXpWMW5WNVphNngyZTRuMHhiNkRKekI4NEJnOWlKWGlfSnJnY2tzbk9tcTRrQXU3QnphQ1J2eDlvV1VQcUVB?oc=5"
     },
     {
       "id": "37dfda978b593e366f1fbcb7",
@@ -1252,18 +1667,18 @@
       "google_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbGhzc2F1ekdyNkdOcVptd01kRGo5Mm5jLUJycXVlRC1Ed0h2OElfNDRUMVRyY2U3aVhsWUNFbnlJU2xwZDhCS05ReWtvVlR5Vl9GMXJEa1ZHTUdMeEc2b0w5NnRELUxGRkJDRDd3Vng3ejdFelVaUDViaHV3c2U0cDBlZ3oyVU1kR2szOXI1T2pzYVByaXZyMi15VDRNUWd1N0xNaXhuZ2l6UmZTSkdURzJjeDJUWnhDLU9PbWpQRmZjeEFMZjVxTkNpdGVNcGpBb0FCUFRoY2Z3OWEwNmdVa25pUmtXa0pNRUE?oc=5"
     },
     {
-      "id": "19fa264b80964a863446e78c",
-      "title": "Optische Täuschung für 14.499 Euro: Dieses Storck-Rennrad sieht aus wie auf Papier gezeichnet",
-      "url": "https://www.rennrad-news.de/news/storck-aerfast-5-pro-sketch-art/",
+      "id": "fd1e2a957eaf988ad323579e",
+      "title": "RX 9060 XT vs. RTX 5060 Ti: Ist Nvidia den Aufpreis wert?",
+      "url": "https://www.pcgameshardware.de/Geforce-RTX-5060-Ti-16GB-Grafikkarte-281131/Tests/RX-9060-XT-vs-RTX-5060-Ti-Grafikkarte-mit-16GB-fuer-WQHD-1562790/",
       "description": "",
-      "publisher": "Rennrad-News",
-      "source_url": "https://www.rennrad-news.de",
-      "topic": "Wirtschaft",
+      "publisher": "PC Games Hardware",
+      "source_url": "https://www.pcgameshardware.de",
+      "topic": "Technologie",
       "topics": [
-        "Wirtschaft"
+        "Technologie"
       ],
-      "published": "2026-12-24T08:07:23Z",
-      "google_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vTnVJRDFhU1J4aXVaejBndEZJb2NTc3Z1c0ZBVmw5SEtNSXd0ZlpKemlzbDJMcXppRHV6RGNjeEVib3lLWTlmSFlkRkJVa2d6UDg3WFVucFNBdEFWMUJZSU5sLU54NUtwUmEzWGxjcGJiaHM?oc=5"
+      "published": "2026-12-24T08:00:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQVZMZmkzZkxtZzE2Smx6OWRjbDVEdEwyVndTS2NMQWl6ME5GdUlMSlpRRTNYbzJlX0Q0WmlNVFpwbEJZZnlkR0o5aUFpbkpsQldTXzBtOGJ3a19BMVZqcy1HcmZXTkRjc25aUUxCTVE0SjJMOFQ3WXluc0RNcXB6YkNrSlpuOUFHS29WTXYwdGNnQ2NsMzlFbXo2SUpDbGJCQlltMjFnRE1HTGdralJFRktrUFE3N1hZNFVsd2VMbDFpSVA0UGJOb2xNQXhBQXNET0I3QWREaldmb19KS1hn?oc=5"
     },
     {
       "id": "6682accd9e98e4d6998992c3",
@@ -1308,6 +1723,34 @@
       "google_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeWhDdDhoU0VxejlDQkpGWldOSHRsMWpHMmV6M0s1b3dFX0pUcEs1WjF4X0p3eUM5aHp0YVU4RlAxM2ljRlptMGQxTjBMNFpHTzY4WTFZVU1yaURnQTdQRXV0ZTljOUpkQTNDSC1VMnlpdnZJcnpPQ252Z3d5TVRiRk0wZG1NM2JKSE81MjdWWFRXeko4WDdJaGwzVEczcUpHR29ub3BWbktYNXVRNlF2WGc5RDQzek85LV9HWGlUWjJHb2Ns?oc=5"
     },
     {
+      "id": "aad216af379bfa5063143402",
+      "title": "SUV: Kraftfahrt-Bundesamt registriert 2026 mehr als eine Million Neuwagen",
+      "url": "https://www.spiegel.de/mobilitaet/auto/suv-kraftfahrt-bundesamt-registriert-2026-mehr-als-eine-million-neuwagen-a-ad6077f3-b6c4-40f0-b02e-67e67685ee2c",
+      "description": "",
+      "publisher": "Spiegel",
+      "source_url": "https://www.spiegel.de",
+      "topic": "Wirtschaft",
+      "topics": [
+        "Wirtschaft"
+      ],
+      "published": "2026-12-24T07:38:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVzdyVjZ0aVFEWFAzRHRnZFh6SUZDVWEwQkxuTmRDZlZscnNtdFFJRlpaTDVaWUNjVE1QUVo4MjN0S0NVS2p6NUNELVNpQmU3YVZwSHJRZDlXaTVEbnhBS05kQnRlNk5sUDJRMzVMWnJ3U0djb0doVFB4ZU9LZm14RWpDWjYzajQ4ck1Wby1Wc1E2SEN3WmNfM0JQNmR5Z0htdktQbTRLZDlZZWg3T2NXQmlqZV9DNEFPRTVkQkZ3RDZMX3o4Z05oR3JhbloyMm1mMXdWOXhLdmJabVFmMnNndVhiUi0?oc=5"
+    },
+    {
+      "id": "c28ca1a443fe52061f23cb75",
+      "title": "Goldpreis: Warum gerade die Fed eine große Rally auslösen könnte",
+      "url": "https://finanzmarktwelt.de/goldpreis-warum-gerade-die-fed-eine-grosse-rally-ausloesen-koennte-415582/",
+      "description": "",
+      "publisher": "finanzmarktwelt.de",
+      "source_url": "https://finanzmarktwelt.de",
+      "topic": "Wirtschaft",
+      "topics": [
+        "Wirtschaft"
+      ],
+      "published": "2026-12-24T07:37:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONWlMOEl5TElnMUlmMnRRVGRIN3JxeTY0REc4bWFWQUhrb1lTVzgwb19lTzQ0Vy1Cc1NLU1hIOU1pV3BrVDEtRENzaUxyLUtaTVdRMUp5aFVZdXBOYVJHWmxub052TXE5dU94ZGlBU2l2NFZZVHFkNkVDSFlGTFJXTS1aQS05cHMxdms2aXhScjM0U01fRGdYbE5RV0R2QUtBS2lR?oc=5"
+    },
+    {
       "id": "31a55a84a51d8d28b5391aa2",
       "title": "PlayStation 5 : Neuer Jailbreak setzt Sony erneut unter Druck",
       "url": "https://www.xboxdynasty.de/news/playstation-5/neuer-jailbreak-setzt-sony-erneut-unter-druck/",
@@ -1320,34 +1763,6 @@
       ],
       "published": "2026-12-24T07:30:00Z",
       "google_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZlhTU0FBdkFzV0R5UUVIU0VTWERzLTR1S3RKWUFDY3dXUjcycjFUWGhlcGdIb0VGYjlmMTFwb000aUVCazQzNm00X1NNVEEyS0g2LUFpTlBNb2VqNWN0YmNsZlZ1a2dtVHNVQ2RURV9vSVRYQi1Xck10MzVrYnM4SWVRRDU5bWZMSUloSWlLT0k2TV9yb2Rz?oc=5"
-    },
-    {
-      "id": "115f3541c07145af22151f2d",
-      "title": "Goldpreis im Aufwind – trotz US-Zinssorgen",
-      "url": "https://www.finanzen.net/nachricht/rohstoffe/goldpreis-und-oelpreis-goldpreis-erholt-sich-leicht-us-zinssorgen-halten-an-16126807",
-      "description": "",
-      "publisher": "Finanzen.net",
-      "source_url": "https://www.finanzen.net",
-      "topic": "Wirtschaft",
-      "topics": [
-        "Wirtschaft"
-      ],
-      "published": "2026-12-24T07:12:54Z",
-      "google_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYU5fZDM1ZWxmQWJMZWhKcnBmMjZZWHlmbGFYcEVpMVNRcDF0dkR0WXo0MUV3NVhKYUwwNExVQTFpUW5ZcS1PSnZHYllHUVI5RVltNGhHNm41dDBBcDY3b3ZwZ1VtQnBTRXBLdWkxQUJYSnBMV2hLRmxwZHFZdHVZQ0JKZFdyeTBKeExRZW1DbXEzU3FZZEthRjJvUS1rX05kN3Q1VVk2UmxBdVpmd18zRWhLV2tJVGVEUnBtWC1oZlJaSHYtWk9GZw?oc=5"
-    },
-    {
-      "id": "55accdb035362fb735fdbc81",
-      "title": "Meta baut die Funktionen des WhatsApp-Yetis weiter aus - obwohl ihn viele loswerden wollen",
-      "url": "https://www.chip.de/news/whatsapp/meta-baut-die-funktionen-des-whatsapp-yetis-weiter-aus-obwohl-ihn-viele-loswerden-wollen_cfcf333d-8c43-4450-8de2-e25be8dd17e7.html",
-      "description": "",
-      "publisher": "CHIP",
-      "source_url": "https://www.chip.de",
-      "topic": "Wirtschaft",
-      "topics": [
-        "Wirtschaft"
-      ],
-      "published": "2026-12-24T07:05:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNYU5YSGsxVkx6by11UlpNY280V0dIdEdPWDNzcUFKbFhxU01WZHpHbWhkX2F1TERaZTJEaG42UkxhLVFrQkNEVkhvY2plUWRuRGppVS1hd1R1eHRncjJQSmFSYTlZVnZwd2VFMTcxeE04YTE2bWNoeHJVMndpV0V1RVlwQjZjaXlxWXd3Yk1iTVZMbkpOVkt4cnpWVmp2Q3pBNkJQQjJhVlk1Z3BZUFZwVHZTbXFVV3Utd2ZnYVFzOGVLYmJsbTFVN3Y5YlBjMFZOdWJIanh6ZW9uUl9yaVFHZ3VXa1NpZkFBZ1Fid0tDWlBkT1pZczNN?oc=5"
     },
     {
       "id": "2008de75f368aa9455b80e3f",
@@ -1363,6 +1778,20 @@
       "published": "2026-12-24T07:00:00Z"
     },
     {
+      "id": "565d19cda01df27c48cc2425",
+      "title": "Warum wir vor Rührung weinen und wie die Werbeindustrie mit dem komplexen Gefühl arbeitet",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/warum-wir-ruehrung-empfinden-psychologin-erklaert-das-komplexe-gefuehl-accg-201759386.html",
+      "description": "",
+      "publisher": "FAZ",
+      "source_url": "https://www.faz.net",
+      "topic": "Wissenschaft",
+      "topics": [
+        "Wissenschaft"
+      ],
+      "published": "2026-12-24T06:47:09Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbzN4TVVna3B6TDZmUWdKbmNmdjg1ZlM0dU5IUjFEMFg2R1VZMm9hb2s2X3RmUEhJc0lqcEJUOUJWLUlVV0VVdl9MOTc3c3BJTm9wZnd2QkNMcldlX1pvUzU4YUNUVlo3Q0xXUC0ya0xhZUJSSWlfTXBOYW12dGhFMW0xLWFoRzlmR2tUaDBSaFJPanlHMTVMQWprWXRlZFZBSEN0REpDeE1YbWd3SlN1OEhhbWNkc1JHOVQ1eHBzRTdkYmN4NXlpUXdPUFZrUXY4MEtEMjFR?oc=5"
+    },
+    {
       "id": "aa4c2b15882a9fa149ba798f",
       "title": "Geheimes Codewort unterm Weihnachtsbaum – mit diesem Trick entlarven Sie Betrüger",
       "url": "https://www.t-online.de/digital/sicherheit/id_101591104/schockanruf-mit-ki-stimme-einfacher-trick-entlarvt-betrueger-am-telefon.html",
@@ -1375,20 +1804,6 @@
       ],
       "published": "2026-12-24T06:43:19Z",
       "google_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcEx3TFc3dWY4eTFpQWlKTHZyeXZONi1CdnVBamdzNS1MSk1qclY1SWFnVEx6NG1HT0hOM0VwSVc3RmQ4cUprOHF2Vno4UDZwNDRKT3p3NGFablQ3WnZ1ekNtRVRkY0hwdWxFS3FLVllQQnkyYXRiTDU5S3d2N2FCbWtzbXA2RnR1MHRsVkhPTHVMdks3RDhaRGgxOE82dWQyTFZuQkpOZFdRNmowWXFsR1JrZmxweGRzbGxPeWthSHhzSVlDLXdnaW1vTXI?oc=5"
-    },
-    {
-      "id": "8af9e8add541c84f6d3cf857",
-      "title": "Größter Weihnachtsmarkt Ostdeutschlands an Silvester bis 2 Uhr",
-      "url": "https://dresden.t-online.de/region/dresden/id_101590042/dresden-dieser-grosse-weihnachtsmarkt-oeffnet-nach-den-feiertagen-erneut.html",
-      "description": "",
-      "publisher": "t-online – Dresden",
-      "source_url": "https://dresden.t-online.de",
-      "topic": "Wirtschaft",
-      "topics": [
-        "Wirtschaft"
-      ],
-      "published": "2026-12-24T05:34:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSEJqOUo5aUI5REJVZkxsQ1lCZXdpeDVNak5jMGRXS3pUV2xRcXUtai1nOHo3RzgwU2V5UGFtWW9CNVdvYnVkUVJ4QlpxRnMyRXhyMzNCakgwMnVKM3d4MGJ1QlMyd2lZTk94MFJoWU1HSmE5emJNVFFzWDl3eF9TRnJQNUt3LS1DVmFydmVYanh3UHp2VTNDY2NlMmJmN0MyZUdieVRZWFc1WlRtVlV5emVJU0s3MldJZXE3Z2g0V1Q4TWFfbUpmbVhvQU54UQ?oc=5"
     },
     {
       "id": "0c511b8947c283c545293921",
@@ -1419,6 +1834,20 @@
       "google_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZVZQZUpUckNIQXBCd0R5ZEFjYU52SzUxU05qMWUyRWI2WTF3eHcyWlFvNVh0S19TQUJsOFdvajJhbXlUZHNIMEpHRDFUSUZmM1NZa2pCSTY0ZGJqWTNZM20wWDdtb0VabWpDSURGR1M1MFJoMUcydlJZdHRib253VlFZajlsVTE2YUVCdHNscGdVRjdQVmJRQWswQnp3LWtvN2o3ZmtMMnRlbXN3WFo2ZzhGMGVKdw?oc=5"
     },
     {
+      "id": "dab95c3de023ae8e2129bf2e",
+      "title": "Handelsfrieden von Busan: USA und China verlängern Pause im Zollstreit",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/handelsfrieden-busan-usa-china-zollstreit-donald-trump-xi-jinping-verlaengert",
+      "description": "",
+      "publisher": "DIE ZEIT",
+      "source_url": "https://www.zeit.de",
+      "topic": "Wirtschaft",
+      "topics": [
+        "Wirtschaft"
+      ],
+      "published": "2026-12-24T05:05:04Z",
+      "google_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR1RJZnNSOU4xT0M2WUstVXlmOXd0UGFtS2VVdTZFR1VGWUtzd2lpYldoUGdCMW44eUdQYzNhSUNEMVYxSnhRY2dVS1FmbXBJWHlPX3R2Uk5EWXhUaEx4T2xKVV9GVXFucVZHQmktQ1pSNXZ4UFc2ektfVXEycHFQZDFEMGVEMzBGT29uNUdWOFFJVUt0UTZHZmZydkRoY2c3UER0NEM3b0V3QWp4OEJUSVl6VUNfYllEZHFmbmxn?oc=5"
+    },
+    {
       "id": "e165183a32c31694d5c08d41",
       "title": "Was dein Auto über dich weiß und wem es das verrät",
       "url": "https://web.de/magazine/auto/auto-weiss-verraet-43084572",
@@ -1433,102 +1862,18 @@
       "google_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QV2tyeHZfRno4OUxHd19WbTFZbmo2aF9KbFVKLTkyd1Z4MU1faXJTaFpsVEtSSXpaSnZYSTV0RjNJU25xTk5xQUhBUlgxUk83ZkNNRGFyelk0MU1kVjNVSE02dFM3bzg?oc=5"
     },
     {
-      "id": "b73751551a693959bdbda39f",
-      "title": "SUV-Boom in Deutschland: Mehr als eine Million neue SUVs sind 2026 auf die Straßen gekommen",
-      "url": "https://www.zeit.de/mobilitaet/2026-12/suv-neuzulassungen-auto-kompaktklasse-elektroautos",
+      "id": "1fa4063435ae3c708ac6422c",
+      "title": "Sam Altman fordert bundesweite Grenzen für KI-Intelligenz – OpenAI räumt Sicherheitsmängel ein",
+      "url": "https://www.cryptopolitan.com/de/sam-altman-calls-for-federal-limits-on-ai-intelligence-as-openai-confronts-safety-failures/",
       "description": "",
-      "publisher": "DIE ZEIT",
-      "source_url": "https://www.zeit.de",
-      "topic": "Wirtschaft",
-      "topics": [
-        "Wirtschaft"
-      ],
-      "published": "2026-12-24T04:28:06Z",
-      "google_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSHdIbS01WFM2Q1Fja2JOWXMxb2tQNW5QazBtdk5uZlp5bS0zVDJkNThSWHVTRVJtQm9CNUxpWnh0TlpJclR2OThSQlVnYWRGcDVFU3lwUUJTeHVoWVRlcm5GSnk0RHBmRkM5VnozQ1hoTEU2OEtHRTR0Q2s5YUtnTmZXbktHX3hfem9naUg3ZHE1NU0?oc=5"
-    },
-    {
-      "id": "a6c9d8e598946fe55a9e2885",
-      "title": "FC Bayern bestätigt Mitglieder-Austritte wegen Musiala-Debatte",
-      "url": "https://web.de/magazine/sport/fussball/bundesliga/fc-bayern/musiala-debatte-fc-bayern-bestaetigt-austritte-mitgliedern-43082014",
-      "description": "",
-      "publisher": "WEB.DE",
-      "source_url": "https://web.de",
-      "topic": "Top-News",
-      "topics": [
-        "Top-News"
-      ],
-      "published": "2026-12-24T04:27:56Z",
-      "google_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUXpQWmRGUF9vWW4xcUs1Ykw4MDRJeHROdU1tQlIwbXlDV0ZmaDdCeF9vcGVLanNiaWljLV9pdFJqbWhSZVE5bWpLeC10cFE1cVpUMUFBR0YyOEhJYUoxcWxCTUhUSzlTUWE2enpORFFfY21ibHNHd3pYMldIWEpDcFhUdFIzUmlZTkpWcktRRUJNUDhaR1lqdmJrWGwtcjFmcGxpMlFOZ0xmZUZwY2dZRTRFOUF4Z3h1Q05ZQTVqcjh6bTN3NkE?oc=5"
-    },
-    {
-      "id": "ff8725112bb06f02e9e21ef6",
-      "title": "Luxusuhrenmarke Maurice Lacroix an türkische Firma verkauft",
-      "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101591360/luxusuhrenmarke-maurice-lacroix-bekommt-neuen-eigentuemer.html",
-      "description": "",
-      "publisher": "T-Online",
-      "source_url": "https://www.t-online.de",
-      "topic": "Wirtschaft",
-      "topics": [
-        "Wirtschaft"
-      ],
-      "published": "2026-12-24T04:18:49Z",
-      "google_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMUVGUTY2LU1sVl9WemFGZldhTE1iVFBaNGtBTExYRG9sVTRnLVA4eEg4Sll5YmlZaG5sV0pBaDczOGtKVDZLNHZ0NFRsUWh2a3VCa0lqZllROGdKOHh3dVFxTnlQMzFrUDVYa0kxbmhYOGFUUm8xeWRCRHhFTGdPXzhPTlpfUjZuRzdjRWVzVFFZZEtZRHpaakRDcmVjWWttWHVaNkN1SGZ4NFZEclFlQmFHZHBRbEU0LXgteVB3bEFlYTJYQXQtaA?oc=5"
-    },
-    {
-      "id": "e3432d60891d13a1e672b4b7",
-      "title": "Schoko-Sale nach \"Schokoflation\"? Was hinter den Preisen steckt",
-      "url": "https://www.br.de/nachrichten/wirtschaft/schoko-sale-nach-schokoflation-was-hinter-den-preisen-steckt,Ved3KNG",
-      "description": "",
-      "publisher": "BR",
-      "source_url": "https://www.br.de",
-      "topic": "Wirtschaft",
-      "topics": [
-        "Wirtschaft"
-      ],
-      "published": "2026-12-24T03:58:09Z",
-      "google_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTlRtVkFqaVpBUWhhRkRuX2ZqZzVFT01Mbl8xbWFiN09fQW5iUzdxdUM2bjQ5OTcxNVZsNE10ZUZCYU5wVlFQRzJpVHFsWUhwRVB4dEZTZVFVbjVvTXdWVFlGY1FFTTZPclJjUXdJYWhVckEwSWo0RXFlQjd6blJ0U1pFZ3BQRU5HQ1AtUWg0VmxGUVV4VDVFSTNXS2xZeGlHb2x1UFM5cW52RFdueWc?oc=5"
-    },
-    {
-      "id": "e371f812973b1421a7351cf9",
-      "title": "Trump verlängert Handelspakt mit China I USA-News",
-      "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101589998/usa-news-trump-verlaengert-handelspakt-mit-china.html",
-      "description": "",
-      "publisher": "T-Online",
-      "source_url": "https://www.t-online.de",
-      "topic": "Wirtschaft",
-      "topics": [
-        "Wirtschaft"
-      ],
-      "published": "2026-12-24T01:55:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa25rbmg1VTdFUGZldVQ3Z1doM1Rsd0x2QWw5MDhua1FuLTBTS3plUFlNbXhwaGZsMGFBMmN5enhKVzdyOFVoOTlQQmtISm9OZWVKU1ZveXlKMU93azNoNzVTQTE5QXRBNnpVRFprZmRHVkxpSEg0QXVnS0dFVU1VM2hzMUZ6SVNNTjVrR2lVMFJ5ZVVGMWw5elFqZEZxWjZMd1lJS0FHSlB3QmhEUVVVdTU2ZG0?oc=5"
-    },
-    {
-      "id": "ef417bd33f91d0b8dae5172f",
-      "title": "KI teils \"schlauer als Menschen\": OpenAI-Chef Altman plädiert für staatliche KI-Kontrollbehörde",
-      "url": "https://www.n-tv.de/wirtschaft/OpenAI-Chef-Altman-plaediert-fuer-staatliche-KI-Kontrollbehoerde-id31677009.html",
-      "description": "",
-      "publisher": "n-tv.de",
-      "source_url": "https://www.n-tv.de",
+      "publisher": "Cryptopolitan",
+      "source_url": "https://www.cryptopolitan.com",
       "topic": "KI",
       "topics": [
         "KI"
       ],
-      "published": "2026-12-24T00:51:40Z",
-      "google_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmhETGx6V0htUkMybnRqdnBEZlVhcVIxWE9RcjFyNGNqV0JHX2VVbWtXV0hqVkxDSzhfTEZsMkl4anNnZFlma2VmZW5xYkZTbEthRlZ2UmxKSmtyZ21zTmdSNEdBMlBWRWp0UFEwcHpGMEFuNC12MzloRGRDTXdlamtHZ1dLWlB4cTdBRnBtOFFKRGU0bkk2ZTRONGFNcnhpSkIwTzlYWks0bEFwSjdaRw?oc=5"
-    },
-    {
-      "id": "2720b2d025204b6c1925cca6",
-      "title": "OpenAI: Sam Altman fordert Behörde zur KI-Regulierung",
-      "url": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/openai-sam-altman-fordert-behoerde-zur-ki-regulierung-accg-201803687.html",
-      "description": "",
-      "publisher": "FAZ",
-      "source_url": "https://www.faz.net",
-      "topic": "KI",
-      "topics": [
-        "KI"
-      ],
-      "published": "2026-12-24T00:42:59Z",
-      "google_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeTdIODZaeFhKVS13enZraGdObjloUFFhSDgyVDZ0Q0V4cXJQYUFCRmI2NW5DWmhPdWNTSTdIT05UdExIU2s2NDM3MHdFSmdrWHEyTnlnVXd0SVY4cC1ldHMxYlczSlA4M2ZSYWRrOGJidTVRRmlCb0dDMjdKLXhtLXNCdTdBVHVqS0VkWm93U0xSMzlqT2dCVnJBa2F3cUpscmRHWlJiRGU2WEhLTTctbzUtaEtMWGYyRm9ZVkFQZENwMk1fa21ENUllRnFjQWl1ZFE?oc=5"
+      "published": "2026-12-24T04:58:04Z",
+      "google_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc2lhOHVTMll6bTlscjg5YVFqNG1ENUNZaV9seUZmUTNUS215LTd1YlZBS2FqR3JnZXFZRVM4dFlKbHM0Z0xqMWluMHB2c3hWSjBiUjBnc3ZlQkhRbGwwNHc4UEkxQWNiNHZhN241VDd1dThObGZyaVFiSnFqbTd4NTFmMzQyU2N6ZHMxQmVqVmkyRXkwcF9ILURhT29rYlB2MEFKTW1mSDB6eDVhZXRhVnhlMGl3RVVfRExMMkpzSHRyQQ?oc=5"
     },
     {
       "id": "cf71db5a0596329e14823593",
@@ -1543,20 +1888,6 @@
       ],
       "published": "2026-12-24T00:01:00Z",
       "google_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVHc3cGJEa2ZSUjBsRXRRQ3BTbHJlYXBNN3BBWEJ2TGQ2X1dMNHZhNE5wY1c0M0xNNDlodm4wS2hYRnd0VG80UWVGSWMwQjVxMG1Qd0xVMkJZQ08xLXk5OWJQanQwZzFvSWJsSV9OZVFVMDg5Nms0WDdFTjk1TW9HcGV1VjlPVUVWSGNjMEpMdzlTeXczWnBUWndqbjJRc2xD?oc=5"
-    },
-    {
-      "id": "bcb586eb2dfe26b073a0a25c",
-      "title": "Ukraine: SpaceX hebt Tempolimit nur begrenzt auf",
-      "url": "https://www.t-online.de/nachrichten/ukraine/id_101591278/musks-spacex-drosselt-drohnen-in-der-ostukraine.html",
-      "description": "",
-      "publisher": "T-Online",
-      "source_url": "https://www.t-online.de",
-      "topic": "Technologie",
-      "topics": [
-        "Technologie"
-      ],
-      "published": "2026-12-23T23:12:45Z",
-      "google_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR0g5eWJCWHphMFpONWR5S2QzNFptWDVlZmFjU0lza1h6TTRSNTFxMmYtNlpMdUhWQ0MwaTEwSlUxamlVNHhZMEtJcllmSVFOVjgyb1k4alltYU5iY2tmNWRwc2lGVEt3MXdkY1RSdWptS1JKdGYySTBXd1hyejVLcnUzZnl2dG1kaUFEQjE1SUNsUkZCbXVDXzJQVFctSjNPd2MwOTlKeDcwNDJ4dkE?oc=5"
     },
     {
       "id": "50d3330b4a02bc4e23eaa0d3",
@@ -1587,32 +1918,18 @@
       "google_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPN3VWRkVtMDR1U3RkSnNKY29FWi1laHZmVVBsWGFGYlZob1NqRVYyQU1GY3M3VEp0Tk1wYUFSZzZEODRJNUZpc005b1gtTWhDSHlkT0NQTjlRQVZtNktfSXhZcjU5d3BOLTRyWTMtdk5ZanNzb1VqS3BOLXVFYnI3blVZVm43d0gyOUFfQ0duN1E0dEtfNU1oOUlZZUVodHloQ3pUUG1iTGV3MVk0RVlFTW56MzViWW5jVDNXRTVmekxScXBqZ3Jyek5rdHFqSW8?oc=5"
     },
     {
-      "id": "cc938293174697aafcf9ee6d",
-      "title": "US-Teuerungsrate bleibt hoch: Ölpreisrutsch und Chip-Werte beflügeln die Wall Street vor Weihnachten",
-      "url": "https://www.n-tv.de/wirtschaft/Oelpreisrutsch-und-Chip-Werte-befluegeln-die-Wall-Street-vor-Weihnachten-id31676851.html",
+      "id": "df09cab20922f4fd2efbb6f1",
+      "title": "Anthropic-Aktie an der NASDAQ mit kräftigen Gewinnen: Jefferies sieht Top Pick nach Claude 5.6 bestätigt",
+      "url": "https://www.finanzen.net/nachricht/aktien/neues-rating-top-pick-im-sektor-jefferies-bekraeftigt-kaufvotum-fuer-anthropic-aktie-titel-springt-zweistellig-an-00-16130012",
       "description": "",
-      "publisher": "n-tv.de",
-      "source_url": "https://www.n-tv.de",
+      "publisher": "Finanzen.net",
+      "source_url": "https://www.finanzen.net",
       "topic": "Wirtschaft",
       "topics": [
         "Wirtschaft"
       ],
-      "published": "2026-12-23T21:42:03Z",
-      "google_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ2lVTVZRNnlWeWkzcWlSOWR2bllOWXBnZFROandvUjFDaGRLYkVqeGc3M2pGalcwYUh3Y3IxVFVfRUk1ZHZ4UkxnU01mcktPSW12VE9kNXNGMmVuajNJREtFOTFWY3lZMWlTNnhKYm53UTJLQkRqR3BOQlRyNEpTcE8tUUZsQU5oZHM2Z0hwVWxRRnFDWmY5cXZ4cGlhLXZHMGtzZ0VvVHBGOUVIQzNiQVdQaVpHeUE1eGZF?oc=5"
-    },
-    {
-      "id": "782a6fa3c6f19de1ed312615",
-      "title": "Home Assistant OS: 19.0 RC1 verfrachtet die Kommandozeile auf den Host",
-      "url": "https://stadt-bremerhaven.de/home-assistant-os-19-0-rc1-verfrachtet-die-kommandozeile-auf-den-host/",
-      "description": "",
-      "publisher": "Caschys Blog",
-      "source_url": "https://stadt-bremerhaven.de",
-      "topic": "Technologie",
-      "topics": [
-        "Technologie"
-      ],
-      "published": "2026-12-23T21:30:17Z",
-      "google_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNmlQTUw2U0s0MGRhYTlBc0M3SEplV0FlMUdsTVpwbUVOa1ZfUmF0d05XZDdBSG0zSE81dFZmLXVyb3pTRmUxeFZnTGZTVjV6bURCVzhGaXU4VTFVaThKZEU3QnA4dHJvTzdEN1pIcnBfN29teG9qTVU0Y3dMOWhRZW0tbGZEX0VVUWRMZnNTdlRXY2ZKcGlmS0dxaE5qaWJ2?oc=5"
+      "published": "2026-12-23T21:10:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMXJJdldLZ3AyV2ZwNXJjb2pvZnliZS05dmNCVG1mYU1YMzU3WGVaaXdDdTNWa0xsOUhVbWp4LVZFalUtUXpReUxObXp5Y2oydDJ1ZmtVZDhmTmswTHpjWHFlaDMxU29uRlY4RnNpb3VDZnZybERNVy1qeEp2RmpEcVNsdTdEbTZnUnhucVRtbDJmdXZfTjNiLWQ4aW52NHFMYm1jRWxyRU5CNFc2NkM2VmV1cmpnQmZ6OHV6ZnhnNXR4WXBtbXVuY1ByQ3M2LVJUVUtpRWZCYzlRUUx3enlLVFkyZU9CYzBDWDlESm9PSFo5SGxwSlFfUTlFWQ?oc=5"
     },
     {
       "id": "d077d73ccdc05b220ecac03f",
@@ -1655,20 +1972,6 @@
       "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUEZwZlh6VE5iREoxdU5sVXNoVzNFSXZXVnloeU1rbXVoc3l4Y0JSYmJjTzhzS0JVWjgwSy0xclNSb0xsaUxlUEMwcGEtMXRKX0tNS0VjaF9wSDgwa1RzZVJfNDNNaDFfa0FNUVoxaFVzQmFCX1ZZSzlzYlk3aUhrbUQtdFhIUHdBMVVQWnJ1TE1PclBHTEk0Q1owSUprd21waW9yVFRUTFQzN1E?oc=5"
     },
     {
-      "id": "63d91473f4268cfe2c14baac",
-      "title": "Klage gegen Elon Musks SpaceX: Mitarbeiter stirbt mit 24 – 80-Stunden-Wochen?",
-      "url": "https://www.berliner-zeitung.de/article/elon-musk-spacex-klage-tod-mitarbeiter-arbeitsbedingungen-10732422",
-      "description": "",
-      "publisher": "Berliner Zeitung",
-      "source_url": "https://www.berliner-zeitung.de",
-      "topic": "Technologie",
-      "topics": [
-        "Technologie"
-      ],
-      "published": "2026-12-23T20:26:42Z",
-      "google_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV1p1MXU2ZnpDQ1lhUFZlWmNlWU9iM1ZrejBoWDZWcEJNRW5aTXR5RkFLdzVKa2g0WGd4d01hUHh3Q0I5bjlGSkZqQ3BtYVd5SGVMQjhndUNtRGxfOXBRVnRKcl9oZDdqSmxSOXpxQTg3a1lBWVE2aUVXX3VTUlM5UDJ0X1JlTDNyQlFvenJqUmpRYzBadEQ1MkVoQ0FqbWFKMGE4WkpfNmtQQQ?oc=5"
-    },
-    {
       "id": "8e077d2d72efb7ebc69d8822",
       "title": "Tödlicher Unfall: Klage gegen Tesla",
       "url": "https://www.heise.de/news/Toedlicher-Unfall-Klage-gegen-Tesla-11571199.html",
@@ -1697,32 +2000,32 @@
       "google_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOWd2WmNRWGo2MUR2NFpZSEFIWnRqWUpUbkFPZi10Sk14ZG5XOVNzanh4R0llcURTV1NHTDk1SUh6ZVA2SFdybURhZFdlRFFzdTZYMXM2YWtEcDZETVN0VHVCR25QcUZfUlBKVzB3MUFXQWNQQXBtamV4RzhjSzVPM2cyRm9RVVZBMXZ3Q0JHY2xLZWZCSjdHRUxGdVVBa0lMUzFMZS1kVVNXTmVFbGFUVVFmY1JOTFVIV3FqZHRpcHY5MmF5bTJHbUJR?oc=5"
     },
     {
+      "id": "1592cfa22e51f951182adae8",
+      "title": "Anthropics \"Schattenunternehmen\" aus KI-Agenten könnte ein Vorgeschmack auf den seltsamen Arbeitsalltag der Zukunft",
+      "url": "https://the-decoder.de/anthropics-schattenunternehmen-aus-ki-agenten-koennte-ein-vorgeschmack-auf-den-seltsamen-arbeitsalltag-der-zukunft/",
+      "description": "",
+      "publisher": "The Decoder",
+      "source_url": "https://the-decoder.de",
+      "topic": "Wirtschaft",
+      "topics": [
+        "Wirtschaft"
+      ],
+      "published": "2026-12-23T19:46:10Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdXNuWGI1RmZoemI1TE1hWG9pa0l3cGdQUjlCc0NrWXUyb1dFcGVzLXF4YzRHRlJpT05fOFBCaWt0cTF0bkR2V01ZX2JKSTJnRUVSaFZUUVVxMzQxblIyYzZ4eTFfZUhkY21zMVRuZ2Y2dmlZaEpnWUxHYTViZWlNeVJ6eVRUVW00YnotWHpoRV9GaUtmYmo5TjFhSGdOd0Noal8xYlBWVWdzLWZhcUF3Z05MdzByVFAxNy1MdmxwUVNnZFlNSlZGWmR1QkN3OGJuOTk3OQ?oc=5"
+    },
+    {
       "id": "1549b6dd3470ac751c42684f",
       "title": "KI-Gründer schlägt Alarm: „Singularität“ hat begonnen – der Mensch kommt nicht mehr mit",
       "url": "https://www.berliner-zeitung.de/article/ki-gruender-schlaegt-alarm-singularitaet-hat-begonnen-der-mensch-kommt-nicht-mehr-mit-10732367",
       "description": "",
       "publisher": "Berliner Zeitung",
       "source_url": "https://www.berliner-zeitung.de",
-      "topic": "Technologie",
+      "topic": "Wissenschaft",
       "topics": [
-        "Technologie"
+        "Wissenschaft"
       ],
       "published": "2026-12-23T19:25:24Z",
       "google_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcHFLb2U0RlctQmFPS01SVlZKa2I4SzRKMEVHeUc4bm9HM0pBVFBzUDlWbnJ2TnZ4eWJzMU5DUVpqTUFPSkl2RnlnWl9abmdjMDhVTUpfN3pFcmRuZTlHRWd3UWtyVjdSS2xvenYyU1M5eS1MYmc0cUxyaGFfWjI0bTVRd3RKSlQ3N2k2RXVya2FFWE15cWttV0wyWDc3eXNVTWpLbEU4djZvVWo5UGFDcWtnc2c2cDBXMnFjMXQ4SnBRVUItUndoZ1RIM2Zhdlk?oc=5"
-    },
-    {
-      "id": "3ee7461b6782be524ef60db3",
-      "title": "Cyberbedrohung: Mehrere Finanzfirmen schränken vor Weihnachten ihre Online-Dienste ein",
-      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/cyberbedrohung-mehrere-finanzfirmen-schraenken-vor-weihnachten-ihre-online-dienste-ein/100280031.html",
-      "description": "",
-      "publisher": "Handelsblatt",
-      "source_url": "https://www.handelsblatt.com",
-      "topic": "Wirtschaft",
-      "topics": [
-        "Wirtschaft"
-      ],
-      "published": "2026-12-23T19:13:34Z",
-      "google_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOcTczUTRKaUJkWmE5bU9JU2t4cGxxVGcyTlRrUHBKdERHZTZIY3VUWS1HTjkwVDl4TE9DY1c1RzRLek9EcTFxUUdpSGYzeGFrbXZZX2xHTE5wWHg3X2x2bzQ4dUFhSDNLaTlPdVhyRlFVUkk2T2hHYVFDZkFwdS1tdDJsOG1RVEdTWEltbTBabW1oT2FRakhIMXNGYi1uaTV2cXNDNEl5TTdxbmktSmRVWV9ldXpQSUhaTXNDVnBYX2FLbjIxUGtEbmt0YmRXWDhwT1cwMVBHVlVVU3lIQUlBQ3c3TDZLaEV5ejN6YzJfNWplY1U?oc=5"
     },
     {
       "id": "e3dae55ca6ed6b51c5deb2b5",
@@ -1753,34 +2056,6 @@
       "google_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHF1eEFIZlFFYTlJbVp1RGJhenc4dUtNVUotTFUyaXBwXy14cmRTbmZ2ekRYSXBibWctdE1FM2kyYXhnNjFRVjFoSUxtejltMFJyLVlnVlFTZC1LV19aWFpNQkpsT0hxeDBBQ1dhS3ZocEJrVDhFQkx2VVd1U2NVMzl3YkdWRTJka1FmNHZvUFlxZURUcGlYR3hHdWlmSVp3eFZEYnhXVTZRVzRMZTRxaFFBU2tTQ2xWaTJ3?oc=5"
     },
     {
-      "id": "41f3bb301ebb3691136fb8b4",
-      "title": "(3⁺) Elon Musk, China und die Zukunft der KI: Explosive Thesen für 2027",
-      "url": "https://stock3.com/news/elon-musk-china-und-die-zukunft-der-ki-explosive-thesen-fuer-2027-17460597",
-      "description": "",
-      "publisher": "stock3",
-      "source_url": "https://stock3.com",
-      "topic": "Wirtschaft",
-      "topics": [
-        "Wirtschaft"
-      ],
-      "published": "2026-12-23T18:44:37Z",
-      "google_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRGNTWFZMTDhzREQycXRxRlRNM1BiM19YOXZMMFo1b3VoTF9QT1B0eGZCVzBTdUVrVzZGekZ5cDhCWUhDSXl1ellLZGRRNFBmZzhGeUdzRWVKQkMwcl9NMWU3eGJRLUpORWtpVk5rQm1iazVaS2JDd3FVeDZ3UXJfZ2kyaE9OejhEcTB1bW5valJWam1wSWtZY005OVFnc2c?oc=5"
-    },
-    {
-      "id": "340ee4583372a9b68cbc09b3",
-      "title": "Ukraine News: SpaceX: Drohnen in der Ukraine nutzen Starlink unerlaubt - Politik - SZ.de",
-      "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-starlink-ukraine-drohnen-li.3597521",
-      "description": "",
-      "publisher": "SZ.de",
-      "source_url": "https://www.sueddeutsche.de",
-      "topic": "Technologie",
-      "topics": [
-        "Technologie"
-      ],
-      "published": "2026-12-23T18:33:56Z",
-      "google_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTDBHaUtJWnZ2cndkNjBvODVqdE5VLVNTdWtqLTYyQnNiamhmVGdlTFYwVF9IWmp6OE5PZTdSZzJkTW1KR1hwRjY5TVNRSk0xUmFPSEtNQ216alVEVS1PbjEtT3p3S2M4QXoxeVlnWEdjMUxUMGRQa0tEMHBjZ0ltWG9fa0JPV1IxeGVDV3ZsTjFJWkdIaExaYlN3?oc=5"
-    },
-    {
       "id": "aea6cba93c924ff0774abf99",
       "title": "Caroline Wahl: Deshalb hat die Autorin ChatGPT gelöscht hat",
       "url": "https://www.spiegel.de/panorama/leute/caroline-wahl-deshalb-hat-die-autorin-chatgpt-geloescht-hat-a-542a87c1-b186-4c0c-a5e3-ce3a6489b272",
@@ -1793,20 +2068,6 @@
       ],
       "published": "2026-12-23T18:32:00Z",
       "google_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNY3JaLTRYSGtwbk4wemdwZHRlUXZJU1V5SGExT2huUmdWWDI2LTYyVGtwc05LRFpiSWZqODVyb0lDTmlhOFdmc2Y0b0lHRk12V1dTU24zSkoxVEZfUmozUkFNX3NNOVlzUGZUaDlLOGlFZTJZQ3N0c3dfSzM1M1hEZjhXdzNESjc2MTlpM1BOOHh6Z0NudkxUSEV4NWgwd004TkZXMGFDZFBSMms3ZnNISGhwc1NZdllNX2hURkpuYTVtUzVaakd0UjVHQUEyYU9WR1E?oc=5"
-    },
-    {
-      "id": "c9119e4461cfd9478e5f95e2",
-      "title": "Marktbericht: Dem DAX gelingt eine kleine Weihnachtsrally",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html",
-      "description": "",
-      "publisher": "tagesschau.de",
-      "source_url": "https://www.tagesschau.de",
-      "topic": "Wirtschaft",
-      "topics": [
-        "Wirtschaft"
-      ],
-      "published": "2026-12-23T18:24:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT003b1ZuWlczWUVxRVctQjFqZ0pfeTh2a3pmWk1welJXa3hKNVRFWFhsSWVldV9URkhyemNtZl9NVlpXS2gzVFhKWHJSLU9STDZEUFUzZDIwYTFaeXd5aDRYSUdwdzMwWHNMOHBHdDdEcUxxWHlYd1llNXNHT19GX09mbHU4SE5Wc3ZkVTkweFF2N0xrdm1sZlRNSmtLV3hfVUIw?oc=5"
     },
     {
       "id": "ff8ff534f8b2a52eac61b334",
@@ -1823,46 +2084,18 @@
       "google_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5obDZJMHE5WG9id2FQblZJT0lpcnJXOV9XbDB4VjQxc3lLSlBjRkhKZ193RF9vOGdnZ3l1THBPYjNrVG5ZSGladG1DYXhGRFViZS1odUZRUldqVUVjc1pXT2t4MnhzUlV1VFFfdFhKMEFnQQ?oc=5"
     },
     {
-      "id": "cb42429d58cf82427a6cf9eb",
-      "title": "Der KlimaProtestchor Heidelberg – Mit Ironie und Witz gegen den Klimawandel",
-      "url": "https://www.swr.de/kultur/musik/der-klimaprotestchor-heidelberg-mit-ironie-und-witz-gegen-den-klimawandel-100.html",
+      "id": "2047fd94355cbfbf7d8ffe59",
+      "title": "Die US-Wirtschaft droht zu überhitzen",
+      "url": "https://www.diepresse.com/41573668/die-us-wirtschaft-droht-zu-ueberhitzen",
       "description": "",
-      "publisher": "SWR",
-      "source_url": "https://www.swr.de",
-      "topic": "Umwelt",
-      "topics": [
-        "Umwelt"
-      ],
-      "published": "2026-12-23T17:30:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcVc1RnlVcVY0cUI2WDRKVE5hUDlRMnlnTUhKSU96LTktNTMtQzQtNVEyNElKUjBrWFgta3ktVF9aTHh2SEFqWk1wM2dJMUFGV1lvMFp1UExXWmJQbmJZeTQxV3dEOFo0NG5aTkRPMG94dVdld2lmV1A5dU91VmhFeklBWFBtWExhX19lMEJfejBNRERIWmhzcENtZElNSU1BTy1KRXBTOXF5SDNkaG45c1QxQUc?oc=5"
-    },
-    {
-      "id": "dd92c73dec3eda68efc36188",
-      "title": "Cyberangriff auf Finanzdienstleister Paycenter",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/cyberangriff-auf-finanzdienstleister-paycenter-201803355.html",
-      "description": "",
-      "publisher": "FAZ",
-      "source_url": "https://www.faz.net",
+      "publisher": "DiePresse.com",
+      "source_url": "https://www.diepresse.com",
       "topic": "Wirtschaft",
       "topics": [
         "Wirtschaft"
       ],
-      "published": "2026-12-23T17:18:44Z",
-      "google_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ2RDWW1TaXhnbDFtTmJFWmJTbU1IdGx1TGVtRWJrbzFYYjhBQXJrcU83bTdJa3VMeGV2WjRFUHpLU2JDYnZPM3JNN09nSmJEc0pNclZQOUZvNEF6aldhZV91S3NfNXNHeDJucWtaSVFpbmdBQzFnREZiWmZYM1FLdUFzNEw5TUVFQ2hhMDhqRk45MUpWY3ViWjAta3EzaGVFTi1lckhLNnZRaldFdzBnek9R?oc=5"
-    },
-    {
-      "id": "4066e74c104b01f6c4a34a68",
-      "title": "Rückruf wegen Fremdkörpern – Hersteller ruft ja! BACKFISCH STÄBCHEN via REWE zurück",
-      "url": "https://www.produktwarnung.eu/2026/12/23/rueckruf-wegen-fremdkoerpern-hersteller-ruft-ja-backfisch-staebchen-via-rewe-zurueck/10106944",
-      "description": "",
-      "publisher": "Produktwarnung.eu",
-      "source_url": "https://www.produktwarnung.eu",
-      "topic": "Wirtschaft",
-      "topics": [
-        "Wirtschaft"
-      ],
-      "published": "2026-12-23T16:45:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVmFaTHZGTHJEMnlDR1NwOXlRNTVIcEpBcm01aUFzdlZna3YweVAzdU14dGhMYWFLSHU1aDJrY2w2aDNQOXgwbnQyRFZBalRhQWQ4blUwcndVcnU5MHlfeTJmS3F6UkFzcm03Nm11WkxBZ3NDclo0ZVFZdmZDdzc0VmZvdkM5U2lqeElSRGE4TGVNRFVYdExiR0J5X3RpaE8yZURndWpkUEdwdEt5R0x4aWlLODJFeU44dzFFQmZwLWJsc2xtempwd1hpN1V5T00?oc=5"
+      "published": "2026-12-23T16:46:08Z",
+      "google_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4NWFSU3pOaUMyRmd3dzJNRmI5NjA3LU1XUHRlVy0ybWYzUEhKRDBPcU1iYkUxaTVjSGctMVdremtWVm5aN1RGNE5vTmNxbjF2TDF3eXloZGt4ZE9Xb1JBS0V5RzJvNnN4UjlhVUVUSXgyNmJ4dzFRZmg5SjVWZw?oc=5"
     },
     {
       "id": "2fb6f656a4a75d72fb5a1a46",
@@ -1879,20 +2112,6 @@
       "google_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX2hMeXJTWXltZzJsWmlGaEpJRjRoSTFWZE1jQjlhTzI4YWhsZG83Mk1idDZwelZXcU1fUFNwZ25ObmtybHdidWJhRTFzRnpfcEpoa092UTJ4dVBLOGdBUlFsdk03WGRiaG1fU24weC16cHAwbjF2SEJ5VHoxaDZOUWtFUFhpUTNMT1lBM0FPZmtTYkU?oc=5"
     },
     {
-      "id": "4540ac7cf991c5d8bc627821",
-      "title": "SpaceX: Erstmals landen beide Starship-Komponenten erfolgreich",
-      "url": "https://www.spiegel.de/wissenschaft/spacex-erstmals-landen-beide-starship-komponenten-erfolgreich-a-bef3008f-900e-4c3a-89ef-49a8b5e2c705",
-      "description": "",
-      "publisher": "Spiegel",
-      "source_url": "https://www.spiegel.de",
-      "topic": "Wirtschaft",
-      "topics": [
-        "Wirtschaft"
-      ],
-      "published": "2026-12-23T15:52:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRHhEcEpmcDJXeW5qWk92dDU5dlJfZjJxcjFrdmxXQ1VnQ2gyemdZM0hLZGludHpZSVhEX0RmZzRLVXp1MVhFNFNxQWU1VzRWTWNackVCcm12R2lnM2dDRjZMWWdsamdLaWtULVFSdFpMLVVjYkdiUDVSOGxNTVNZcjFQREQzc0RvRm1sSkFrUGM3bVlyaU9STWw2VUNyeElpNXBzY0djeGVvMFp2ckUwcWZ2RjhpbVpONndHdHNtR1FOLTljaEVPSUlUbUQtR0VKMVE?oc=5"
-    },
-    {
       "id": "4d904b3864121004df7a742b",
       "title": "Klimawandel an Gütersloher Bäumen deutlich sichtbar",
       "url": "https://www.radioguetersloh.de/nachrichten/kreis-guetersloh/klimawandel-an-guetersloher-baeumen-deutlich-sichtbar.html",
@@ -1905,34 +2124,6 @@
       ],
       "published": "2026-12-23T15:43:07Z",
       "google_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU1VaTDVQTFRqeTAxeGwzcFZCVzNjTk5WNUFtLVpTT0JCOVBUN3FiWEhyNGp5emY4Z1BfVjMzNldfd3A0d2FmUUdwTjFwbVZiZ1FNd3N1bTBzZVF0c3RTRXRmZGdnMWtXN0tyVTJBNzliR3VDa3REQUthRUtsTTZtNXh0LWZxQ1hfTEJNVWRRbEotUUJXSzlKTTEyUWVWQ0RicXlscHRLb3l6bXMtczZQdDlTazkyQjRFQUE?oc=5"
-    },
-    {
-      "id": "637f6f1b049c3fe0b708a222",
-      "title": "Retrogaming: Verschollene Software für Nintendo Playstation aufgetaucht",
-      "url": "https://www.golem.de/news/retrogaming-verschollene-software-fuer-nintendo-playstation-aufgetaucht-2612-216705.html",
-      "description": "",
-      "publisher": "Golem.de",
-      "source_url": "https://www.golem.de",
-      "topic": "Technologie",
-      "topics": [
-        "Technologie"
-      ],
-      "published": "2026-12-23T15:36:02Z",
-      "google_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSzdENlFGRGY4Uk5CMXg5a0Y2U3ZCSkhUbV92Nnk4RVd2c3NPT1lsS0lNbU5sSjdkeHEzb09saG9wMUNxSU5SNzdTcExPTExMT0tIX1FIRHRFZ1llcFpEZlBUNlNmaDdoZUE1RUJFSlBCQ0FEV0V0MjQzY2tJODR6dWFMdFNMRk5LZVZFN0V6bUZJS3ZNbXBkb0JvZWk1T3MtY3hxN21jN25wZTdfY3RLSXVWQWk?oc=5"
-    },
-    {
-      "id": "1a0bec2e839c664e4623f05b",
-      "title": "Kommt endlich das Pro?: Was bereits über das Samsung Galaxy S27 bekannt ist",
-      "url": "https://www.n-tv.de/technik/Was-bereits-ueber-das-Samsung-Galaxy-S27-bekannt-ist-id31674746.html",
-      "description": "",
-      "publisher": "n-tv.de",
-      "source_url": "https://www.n-tv.de",
-      "topic": "Technologie",
-      "topics": [
-        "Technologie"
-      ],
-      "published": "2026-12-23T15:30:56Z",
-      "google_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQlA4U3hfajE3QUU3c1BtM0NSZDdkSmxzRmhTeGNVUXN1eUhwNFFpbmhFWXFnTW51TWcxZHp1el9tQ3Fwd0xuOE1MX19sQk5ZQktnWHNGeEszNWpDMHV3ZVEwWUE2bmZSMlU3clhXcUM2QlNraXBqNzBCSFlQbUtUdzVCTjBFS1dOeUVzYWRLWlo2UGlNLVNUQ3dESGY?oc=5"
     },
     {
       "id": "6c97afc89df9350e9e07bb1b",
@@ -1949,47 +2140,18 @@
       "google_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVaWZ0QmlPZDB3ZWZwNk85MV9WeVZYa1FkUGotQ3hFbjcyVHJXUk5PRmxZU2l1MDlodS1sMFg0MFk3Wi1sVm9IMU93N24tc3llTkVLcWljS0JpM2RDZDQ3SnNxc2w5cmJzRmZiUHZTUEdxZTUy?oc=5"
     },
     {
-      "id": "1931fe02d445436faf7e36cb",
-      "title": "Datenleaks: Mailadresse oder Passwort geleakt? So reagieren Sie richtig",
-      "url": "https://www.spiegel.de/netzwelt/gadgets/datenleaks-mailadresse-oder-passwort-geleakt-so-reagieren-sie-richtig-a-1a7343db-ea2c-4f6f-9430-ad1dc1eff4bb",
-      "description": "",
-      "publisher": "Spiegel",
-      "source_url": "https://www.spiegel.de",
-      "topic": "Technologie",
-      "topics": [
-        "Technologie"
-      ],
-      "published": "2026-12-23T14:47:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbXNYVlJMQmg0b3RYVzRiTmlDbm04UV9GYWs5Zk1xR1FCdWFMUV9PdkE2NFpHS2R4TGRfTzJTcnFqeG5JR2E1SzRmZWY2Z1FGdzdqTWM1TFE5dm9DaW5ESXpsem9jQklBRnpPa3lobHl6TzMwZUpwMFgzd2Fud1FENUtCUXQtcXBTOFpVckhISTBjT01oeUE0OW8xUUFHQXVXeUg0c2xRbUdrcTRmR3VibkhsdHJBRW5aekVRdk1nalNsejI3LXUySklrbFNremtWbWVxbjA1OXVpcnV4UzFVc3J3?oc=5"
-    },
-    {
       "id": "bfdae9280a20289555dd8821",
       "title": "Batteriespeicher: Europa verdoppelt Speicherkapazität im Stromnetz",
       "url": "https://www.golem.de/news/batteriespeicher-europa-verdoppelt-speicherkapazitaet-im-stromnetz-2612-216699.html",
       "description": "",
       "publisher": "Golem.de",
       "source_url": "https://www.golem.de",
-      "topic": "Technologie",
+      "topic": "Wirtschaft",
       "topics": [
-        "Technologie",
         "Wirtschaft"
       ],
       "published": "2026-12-23T14:44:01Z",
       "google_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObFo4cjRuV1NKbEdNdGNiQU93VFFaUVhzTzJBRFZpMlB0V1lwTk04QzlEUkdDak1YVUd6VTZHM3c2UEFGYUlJZmdOYVhxNVBwVV83UF9XX19Hc2xKYU84SDhGLVlLWWhoTGFjb21xR1F6bml0bEwyZHp1X0pxZ0hta0MybUZSYThPTWtpdEFwR3JsU0dFVkJZb3lITTE0OWNETm9mNGRORmptcERVWlE?oc=5"
-    },
-    {
-      "id": "d2c3302534fdc824479a1da9",
-      "title": "Datenleck bei Toom, Obi und Intersport: Was Kunden jetzt wissen müssen",
-      "url": "https://www.t-online.de/digital/aktuelles/id_101590788/cyber-angriff-datenleck-trifft-toom-obi-euronics-und-intersport.html",
-      "description": "",
-      "publisher": "T-Online",
-      "source_url": "https://www.t-online.de",
-      "topic": "Technologie",
-      "topics": [
-        "Technologie"
-      ],
-      "published": "2026-12-23T14:24:51Z",
-      "google_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZzFEU3NtWDF3SWFTUkhVOE5HVlBWMjc4VG1XS3lkOFo3X1pXWDI3VUVfa01Vb3F5eTBNaFFGcDRDY0FnaC0tUU4ySU1wR2ZxR0QzQUkwSlhhNmlteVpfY3FNcC1ocFhGSEZYaDBJLTY1bTYyZHlYRlhfMWZlaGJNbG5YV0dUQmp6VGJmamE0ZkYxaGFJcXZPLVVtNFVhTTlPckJoUEUyQjFRUm5YWHUyTUszdk5rYzVQVDFHMExSeVo?oc=5"
     },
     {
       "id": "f44e9524373230229ab098a2",
@@ -2060,34 +2222,6 @@
       "google_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV2IxQ09vc3R6UndrV29lalAxS0t6cG1HXzU4YzUyWVNPb1ZnamJXYl9ZXzRSS0VlRThKQWU4Yjh5RDVyLUYzWHZuZjVSSWpDZU1ub3JfRjVhVHpvU1RQclNzRTVRUW1INmpPTFJnYllzd1VHSS1odWxyTzlrbTJ3REJNSkRadnFKNU1yd1dVQ21ZVkVwR2c?oc=5"
     },
     {
-      "id": "1d2ebf1c6ed91546c54c21e0",
-      "title": "Kügelchen vom Pazifikgrund könnten aus einem anderen Sternsystem stammen",
-      "url": "https://www.scinexx.de/news/kosmos/kuegelchen-vom-pazifikgrund-koennten-aus-einem-anderen-sternsystem-stammen/",
-      "description": "",
-      "publisher": "Scinexx",
-      "source_url": "https://www.scinexx.de",
-      "topic": "Wissenschaft",
-      "topics": [
-        "Wissenschaft"
-      ],
-      "published": "2026-12-23T13:50:51Z",
-      "google_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcUJpcHExLU9kbG1RYjlUV1lhcnprdFRwaTgyWmRaYnRCYXJSNDB1elc5SVBxMU9MM3g3Q3hTRDRoMFl2MHkybjZBU1VaOHUzNlpPWWZXdE5TNm11WlF0VjJOQWtmRzI4bmp2RUVTNndQSmJIZFNvMmdlRExwRXdlNXlUcW5rTmlPbGktaEJRU2lIYXVlVExlMXVGZmhuZGJ4a042WW1PS1ZNWlZwcTBj?oc=5"
-    },
-    {
-      "id": "51b2eb23aaf2865c744d8d18",
-      "title": "Insolvente Warenhauskette: Miteigentümer Beetz hat Interesse an Galeria",
-      "url": "https://www1.wdr.de/wirtschaft/unternehmen/galeria-insolvenz-bernd-beetz-bietet-100.html",
-      "description": "",
-      "publisher": "WDR",
-      "source_url": "https://www1.wdr.de",
-      "topic": "Wirtschaft",
-      "topics": [
-        "Wirtschaft"
-      ],
-      "published": "2026-12-23T13:18:25Z",
-      "google_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOHU3dkszbEtGWEZVMXdBTDBRdWJYY1BQOWJ5bGd0aDlGSERxVDZGWEl4Zk1ldVNYSk5sdmhiUWR6UmRJTjZ0SkQ4ZmxqRGpSY3ZSMjU1WWJiTWJjV2JmOTNNMUU5amJjYU9fUHNkMkdfN0tPRHV1bkE5U2JDN2pFckpjQzMwUnU1ajVUR2JqS05wZw?oc=5"
-    },
-    {
       "id": "70537c146eb449c15e46418d",
       "title": "Wie solltest du deinen Kaffeebecher halten, um nichts zu verschütten? Diese KI-Simulation zeigt es dir",
       "url": "https://t3n.de/news/kaffeebecher-simulation-richtig-halten-1779896/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
@@ -2128,6 +2262,20 @@
       "google_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQaTc2UmYwSjdnYVU4dWFBMlNtQUNoWFFqc19UVUtxbnN0NzV2aElqc09HRmUwT3NKcVQ2RlVUTGdzaEk3dHFVeDBjeTBzYzdGdEdUMjJDUE9jVnluQ2pFMHczaV92bFdZMDVlT1UtYU5VaEpnX1l6QUtnZ3VwSFE?oc=5"
     },
     {
+      "id": "5f384e9662593abc191d37b6",
+      "title": "»Die Tech-Bros heuern Hexen an« – im KI-Rennen ist bei OpenAI und Meta offenbar auch Astrologie gefragt",
+      "url": "https://www.gamestar.de/artikel/openai-meta-ki-rennen-astrologie-hexen,3465592.html",
+      "description": "",
+      "publisher": "GameStar",
+      "source_url": "https://www.gamestar.de",
+      "topic": "KI",
+      "topics": [
+        "KI"
+      ],
+      "published": "2026-12-23T12:13:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa1owM0VLb2RsOHNFVzQ1Q2NwWGVYd3NMQ2J5dTl1a1RydlBKQlVXOFBXNmlJV0xBU3VtZzVicU9YU1hUSmZ3MXdKVm94SEx6VGJQMWlPZkxtbDRZQ3h6Z0ptUTcxUjByeWZTSkVuX3BubXJCckxxYWtfa1BWcW1VRnF2X2hKTGJKckpj?oc=5"
+    },
+    {
       "id": "9399d3f12f80dc29eebf9b84",
       "title": "James-Webb-Teleskop: Galaxie Hebe liefert Hinweise auf erste Sterne nach dem Urknall",
       "url": "https://www.spiegel.de/wissenschaft/james-webb-teleskop-galaxie-hebe-liefert-hinweise-auf-erste-sterne-nach-dem-urknall-a-55ae1f13-429a-42ff-b802-010ec9594aa9",
@@ -2142,18 +2290,18 @@
       "google_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeTVJRm9GZ19oZmtNaXpTTDNINnlnXy1QOUxhQ2dMWHFVZ0tTVnY0MS1HcUI5a2xZM0lQR3VwSnVPZ19ERlFmSXZvaVdfTk9HNGppV0swZUQ4SUpVZ1RFUTJkOVlnbkRjNnpMQUdxSnRMR2VnUVRZTE1jZ2Q0NHdNUE5mcUJERDdYRzhFZkxEdUswVTFPMUpFQnpFUUduRjJLNmZuQ1Zfa0tub3dlZlhTeDZhYkNXVmI0M1NyYUowUFJZTUVGN190NkNlalFOS3Vaa3FFMXN5QnpLMFI4WTE2S3d2aVQ0QldaRjFrbThfSQ?oc=5"
     },
     {
-      "id": "5f384e9662593abc191d37b6",
-      "title": "»Die Tech-Bros heuern Hexen an« – im KI-Rennen ist bei OpenAI und Meta offenbar auch Astrologie gefragt",
-      "url": "https://www.gamestar.de/artikel/openai-meta-ki-rennen-astrologie-hexen,3465592.html",
+      "id": "7737e50997d8c06a67cac8d7",
+      "title": "Sorge vor Cyberangriffen: Unternehmen nehmen Onlinedienste vom Netz",
+      "url": "https://www.iphone-ticker.de/sorge-vor-cyberangriffen-unternehmen-nehmen-onlinedienste-vom-netz-293425/",
       "description": "",
-      "publisher": "GameStar",
-      "source_url": "https://www.gamestar.de",
-      "topic": "KI",
+      "publisher": "iPhone-Ticker.de",
+      "source_url": "https://www.iphone-ticker.de",
+      "topic": "Wirtschaft",
       "topics": [
-        "KI"
+        "Wirtschaft"
       ],
-      "published": "2026-12-23T12:13:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa1owM0VLb2RsOHNFVzQ1Q2NwWGVYd3NMQ2J5dTl1a1RydlBKQlVXOFBXNmlJV0xBU3VtZzVicU9YU1hUSmZ3MXdKVm94SEx6VGJQMWlPZkxtbDRZQ3h6Z0ptUTcxUjByeWZTSkVuX3BubXJCckxxYWtfa1BWcW1VRnF2X2hKTGJKckpj?oc=5"
+      "published": "2026-12-23T12:12:07Z",
+      "google_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMVBSREd4TkROeEk4bDd1WThyem9yWEs3UVU3ajdibkZkU2dNN3ppUElUZWtEZS1aRUswY0dUbWhPTWU0SWJYeGszQWltcE00c0EyUkhkZWo1MmpTdGF1d3RlY2d0Tms2SWNMLTFvTXVRMlRiYW16VDF0dnk0NDJ0TXlkdHFNNzNkbEoxTXZzZGxaRmVzblNIbTlwc1RJSTZ5T2kzcjNn?oc=5"
     },
     {
       "id": "caa81fcc1e9f7aed5027c711",
@@ -2256,9 +2404,8 @@
       "description": "",
       "publisher": "Golem.de",
       "source_url": "https://www.golem.de",
-      "topic": "Technologie",
+      "topic": "KI",
       "topics": [
-        "Technologie",
         "KI"
       ],
       "published": "2026-12-23T11:02:02Z",
@@ -2318,6 +2465,20 @@
       "published": "2026-12-23T10:45:47Z"
     },
     {
+      "id": "b452f4d67acd66234b749dc7",
+      "title": "NVIDIA-Aktie an der NASDAQ höher: Jensen Huang erklärt Verzicht auf Kronprinzen",
+      "url": "https://www.finanzen.net/nachricht/aktien/fuehrungsfrage-nvidia-aktie-legt-zu-konzern-setzt-auf-team-statt-kronprinz-fuer-huang-00-16130741",
+      "description": "",
+      "publisher": "Finanzen.net",
+      "source_url": "https://www.finanzen.net",
+      "topic": "Wirtschaft",
+      "topics": [
+        "Wirtschaft"
+      ],
+      "published": "2026-12-23T10:40:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN01NSHZyTEdMRFhNR1lJeVpLTEY1cFZKNklRN1huZ1FjUFVEVlBVUFpUQ0czSGNIbU5zWk94Tmh2SDBqMGZ2LThHTWtlSFhuLW1sRzlXa01tNEJoYXpxUzdNTHBOQW9qa0tkR0paQUlCMUI3aXFNRmVKdkpZeERBLXUzaE1iUFRpb0szT1RrRVl1V1ZIOXpNcFBOZmdmV1JoNjFBLXppdS15MDQ2bGZQa01xeGlzUE92NEthQ01MYzZwRUpaYllVLV9fOHF1akhGRXdCQjVR?oc=5"
+    },
+    {
       "id": "bee162f6847b8747613b0294",
       "title": "300 Kilogramm pro Arm: KNR Systems stellt den stärksten humanoiden Roboter der Welt vor",
       "url": "https://t3n.de/news/300-kilogramm-pro-arm-knr-systems-stellt-den-staerksten-humanoiden-roboter-der-welt-vor-1779887/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
@@ -2350,9 +2511,9 @@
       "description": "",
       "publisher": "tagesschau.de",
       "source_url": "https://www.tagesschau.de",
-      "topic": "Technologie",
+      "topic": "Wirtschaft",
       "topics": [
-        "Technologie"
+        "Wirtschaft"
       ],
       "published": "2026-12-23T10:19:00Z",
       "google_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS25ZR2tDRFJpUjd2blgwMzVIel9DbFJaZG9pU1huLVZBM3ZIYnVlZkxBMlBuNVZnN3VOUDJFbmQ4Qzc0LVJXbTJUYWVwYm1Hc3d5VF9tX0FCckRYa2g2QjZZUllubV9hdTlGS3h3Mm1uVmxZOHNjMDhEQS1OVzF4aVZabUM5QWd3Vm1KMlBjLUxmdC04TjE1SkY5ZElYMjk1bERYdXZsenQ?oc=5"
@@ -2372,85 +2533,18 @@
       "google_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVkpKSnBfV0kxWWY1Yjc0NlhtNlVYSlR2YnFBd1p6WlZUYzZqX0ZiU0Y2Nlptcm1zbkFibjR3NTh5dmQ4dW5GY21xcTM3eHoybm96QWhLcTdWYTBOUUtaeEJXWndWVXFON1FWRzhaM1VrTGg4WGo4SFZGbExRRHZYS2VTU2xYUHpTb0VQb3M2Q3JINHVWTTFnNlQtVkFEdWdoZ0ZvVzNhUEdNVkZsZjVCc3J1bE5GM0lySHRLekFB?oc=5"
     },
     {
-      "id": "e9cf35ed03bc338063553add",
-      "title": "Dieses Spiel wurde zu 99 Prozent von KI entwickelt – und ist ein Hit auf Steam",
-      "url": "https://t3n.de/news/spiel-99-prozent-ki-entwickelt-hit-auf-steam-1779882/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "description": "Auf Steam wird aktuell ein Spiel gefeiert, das zahlreiche Gamer:innen normalerweise verurteilen würden. Denn der Verantwortliche dahinter hat größtenteils KI für sein Spiel genutzt. Warum viele dennoch davon begeistert sind. weiterlesen auf t3n.de",
-      "publisher": "t3n",
-      "source_url": "",
-      "topic": "Technologie",
-      "topics": [
-        "Technologie"
-      ],
-      "published": "2026-12-23T10:00:23Z"
-    },
-    {
-      "id": "61e41aa91af6b22f3f5bd021",
-      "title": "Dieses Spiel wurde zu 99 Prozent von KI entwickelt – und ist ein Hit auf Steam",
-      "url": "https://t3n.de/news/spiel-99-prozent-ki-entwickelt-hit-auf-steam-1779882",
-      "description": "Auf Steam wird aktuell ein Spiel gefeiert, das zahlreiche Gamer:innen normalerweise verurteilen würden. Denn der Verantwortliche dahinter hat größtenteils KI für sein Spiel genutzt. Warum viele dennoch davon begeistert sind.",
-      "publisher": "t3n",
-      "source_url": "",
+      "id": "e0ef83107c5bbbf14d277216",
+      "title": "OpenAI liefert 896-Seiten-Beweis für nächstes Millionen-Dollar-Rätsel",
+      "url": "https://www.forschung-und-wissen.de/nachrichten/technik/openai-liefert-896-seiten-beweis-fuer-naechstes-millionen-dollar-raetsel-133718002",
+      "description": "",
+      "publisher": "Forschung und Wissen",
+      "source_url": "https://www.forschung-und-wissen.de",
       "topic": "KI",
       "topics": [
         "KI"
       ],
-      "published": "2026-12-23T10:00:23Z"
-    },
-    {
-      "id": "bd9da3998ad673ef86ba0ce4",
-      "title": "Verkehrsministerium lässt Teslas Fahrassistenzsystem auf die Straße",
-      "url": "https://www.spiegel.de/mobilitaet/auto/tesla-verkehrsministerium-laesst-fahrassistenzsystem-auf-die-strasse-a-16dd5491-16f6-4e9b-b2e5-c5f0515e9cdb",
-      "description": "",
-      "publisher": "Spiegel",
-      "source_url": "https://www.spiegel.de",
-      "topic": "Wirtschaft",
-      "topics": [
-        "Wirtschaft"
-      ],
-      "published": "2026-12-23T09:57:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYzJubkdLYWphbDRQVnVOajVBclhwSXVSajJlWEVLQWo3SzlWZEdIRjEtNmo1ODNrYThnZ3d3a2VXOElwTGJqNEU4T1dNODBLbUlEQjFOTXQ3SmdtdGFUNjBpVG5ZWW9heHlOMExCb2FiTDcxN01ESERzRllfdU1RVjdNVGpKQnozN00wRDcxZG1BZ2JsbVNkZVhqQnNYajFkWENCbWFjbjVqd1hZZ2JyT01TeENzcEwzeFZ1eHNpU2dXQ1M3WWQyVmQ3X3ZSbWhZcC1tcTM5dVQ5dUhuUlVV?oc=5"
-    },
-    {
-      "id": "05eb410a3eff6a29ca0f9f43",
-      "title": "Anthropic: KI-Agenten täuschen Entwickler häufiger als gedacht",
-      "url": "https://www.spiegel.de/netzwelt/netzpolitik/anthropic-ki-agenten-taeuschen-entwickler-haeufiger-als-gedacht-a-ec045a55-56a6-49ce-9682-684b554d3858",
-      "description": "",
-      "publisher": "Spiegel",
-      "source_url": "https://www.spiegel.de",
-      "topic": "Wirtschaft",
-      "topics": [
-        "Wirtschaft"
-      ],
-      "published": "2026-12-23T09:42:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQmI3TC1DS1g5cVpiOURZb2lSeGdYcTYtRm04RWpFeDdTaXNRaWNFSXJCaktVVVYzSjM2OTFXWnpKVXpIdXhCeFRDZTBCd0tuZ3Nxd2pVS3h2cE9YYm1OZ1R3VUxpTE1UcjdlRkNJTm4yMVBiUWJiSzJKY0FDYWVVeHRzUnhRYmdjd3NzWXJhVTZWNHlCR2poZWpNVFA5M2J5XzBwZmluVXYxOGZsZmM1dHNuaHp0M3RhSE5BU2pxeFZwcW5oeTNLc2lXUjRBa1Z2cnR6eURuUHp1WWI5eHhz?oc=5"
-    },
-    {
-      "id": "10de81c535014ab2891fb558",
-      "title": "Whatsapp: So kannst du Nachrichten bald schneller vorplanen",
-      "url": "https://t3n.de/news/whatsapp-nachrichten-schneller-vorplanen-1779871/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "description": "Erst kürzlich führte Whatsapp ein Feature ein, mit dem du Nachrichten vorplanen kannst. Aber da es nicht auf den ersten Blick sichtbar ist, wissen viele nicht davon. Nun bringt Whatsapp einen Shortcut zum zeitversetzten Senden von Chatbotschaften. weiterlesen auf t3n.de",
-      "publisher": "t3n",
-      "source_url": "",
-      "topic": "Technologie",
-      "topics": [
-        "Technologie"
-      ],
-      "published": "2026-12-23T09:30:37Z"
-    },
-    {
-      "id": "7a21b639c19a6408a3744875",
-      "title": "Retro-Klapphandy: Commodore Callback 8020 mit Sailfish OS im Test",
-      "url": "https://www.heise.de/tests/Retro-Klapphandy-Commodore-Callback-8020-mit-Sailfish-OS-im-Test-11547738.html",
-      "description": "",
-      "publisher": "heise online",
-      "source_url": "https://www.heise.de",
-      "topic": "Technologie",
-      "topics": [
-        "Technologie"
-      ],
-      "published": "2026-12-23T09:00:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUktlZUFhcU9IVDZ3SGtmaW4zTU9XTzF2eVk2S25nQndqMzc5UmlvX2NzU2tZTWtZODd5RlcySWl4U1VKaXNLTkZ5bW5BeEV6YWxRbDZHRnpvRDREMzRLWU1jc050WGMybXp5NEM2c1E3SUlvZHVJdmFUZURxQVZEYWNmVGwtQjZhRDBFeWdHTEpjMWZ1bk5FSkU1SGwzOUZsb01iTWZqdm4?oc=5"
+      "published": "2026-12-23T09:47:26Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM29VT1BuZTYxTGs1OFRhVWh1VGdOaF9KYVZ5UFZuTzQ4WkRXS0lYdFhmU0dUWl95ZnV1U1Vydk1LTHUybjJyN3RIcENnTFdXY2Z2UW1TSUFsWk9tTnNmYURubFNfMU5pcWJMMWVkVDFkMWppR1V4czVrbVRibzdRZ1Bwak9Wd29STHc2ODdlVUlLUVJ0clhMejEyY2ZlbzQtZk9FRDAyVW5mbm5JUzUzcHZXaHdCbDhlc2h5RjlaYUs5N2ZQZjRwMUZHV1YyQkVuUmNpbg?oc=5"
     },
     {
       "id": "f7f75f225b347815f384a6b3",
@@ -2481,58 +2575,6 @@
       "google_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeVFMUUxrTUJqMUhmY0ctUVBINHNmQWxpNGN5T29aeTFtbWR2Yldiemo4Vng2Wk1oQi1lYzJBZklnYXZ2TS10blk5UVFHaXhlQ2lzNlVZRV9TRUxFR05RV0NFS3BESVVySGFQMlFDUkVqdXNTOTEyZFhZSUpMZGZSWUl1Wl9PTjNCbzBOa29XQk1UYi1WcmNORGZBQWdKUQ?oc=5"
     },
     {
-      "id": "fe105549788334bc7cf2805a",
-      "title": "Doch keine Gefahr durch KI und Quantencomputer? Bitcoin-Kurs steigt um 8 Prozent",
-      "url": "https://t3n.de/news/ki-quantencomputer-bitcoin-1779862/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "description": "Sorgen um die Sicherheit von Kryptowährungen hatten den Bitcoin-Kurs Anfang Dezember deutlich unter die Marke von 50.000 US-Dollar gedrückt. Jetzt scheint eine Anthropic-Studie Anleger:innen vorerst zu beruhigen.weiterlesen auf t3n.de",
-      "publisher": "t3n",
-      "source_url": "",
-      "topic": "Technologie",
-      "topics": [
-        "Technologie"
-      ],
-      "published": "2026-12-23T08:30:55Z"
-    },
-    {
-      "id": "474ddef5a58a3fc1209915de",
-      "title": "Doch keine Gefahr durch KI und Quantencomputer? Bitcoin-Kurs steigt um 8 Prozent",
-      "url": "https://t3n.de/news/ki-quantencomputer-bitcoin-1779862",
-      "description": "Sorgen um die Sicherheit von Kryptowährungen hatten den Bitcoin-Kurs Anfang Dezember deutlich unter die Marke von 50.000 US-Dollar gedrückt. Jetzt scheint eine Anthropic-Studie Anleger:innen vorerst zu beruhigen.",
-      "publisher": "t3n",
-      "source_url": "",
-      "topic": "KI",
-      "topics": [
-        "KI"
-      ],
-      "published": "2026-12-23T08:30:55Z"
-    },
-    {
-      "id": "9c95fdc1c9263eb58ef88999",
-      "title": "„Ich habe mir erlaubt, nichts zu tun”: Dieses KI-Tool lehnt all deine Prompts ab – das ist der Grund",
-      "url": "https://t3n.de/news/ki-tool-lehnt-alle-prompts-ab-1779859/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "description": "Ein neues KI-Tool geht einen gänzlich anderen Weg als ChatGPT, Claude und Co. Denn „Claudn’t“ beantwortet keine einzige Frage von User:innen. Warum das Tool so designt wurde und wer dahintersteckt. weiterlesen auf t3n.de",
-      "publisher": "t3n",
-      "source_url": "",
-      "topic": "Technologie",
-      "topics": [
-        "Technologie"
-      ],
-      "published": "2026-12-23T08:00:18Z"
-    },
-    {
-      "id": "fc2540f39fca141ba2da9edf",
-      "title": "„Ich habe mir erlaubt, nichts zu tun”: Dieses KI-Tool lehnt all deine Prompts ab – das ist der Grund",
-      "url": "https://t3n.de/news/ki-tool-lehnt-alle-prompts-ab-1779859",
-      "description": "Ein neues KI-Tool geht einen gänzlich anderen Weg als ChatGPT, Claude und Co. Denn „Claudn’t“ beantwortet keine einzige Frage von User:innen. Warum das Tool so designt wurde und wer dahintersteckt.",
-      "publisher": "t3n",
-      "source_url": "",
-      "topic": "KI",
-      "topics": [
-        "KI"
-      ],
-      "published": "2026-12-23T08:00:18Z"
-    },
-    {
       "id": "5c2a5c5364e8d9e7de477290",
       "title": "Daten aus dem interstellaren Weltraum: Voyager 1 wieder in voller Funktion",
       "url": "https://www.spektrum.de/news/voyager-1-wieder-in-voller-funktion/2360163",
@@ -2545,33 +2587,6 @@
       ],
       "published": "2026-12-23T07:45:00Z",
       "google_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiZjRwNHU2LWVJNURkTE93WjF2R3ExQ2hNTkZPbjJlS2FiTkJlQkVMR2tYdDh4ZmpxMWVhWjRZU0JscHlrdVB6VG9wYm5YT1U5RUxFUzlBcTdFWjFnYXdzdXRSSll2cUVkdkE1ay1lU0tpSGo3aWhVYU4zQlo?oc=5"
-    },
-    {
-      "id": "ea9bc8c84f95dda31fd9b167",
-      "title": "Supermond: Größter Vollmond des Jahres heute Nacht zu sehen",
-      "url": "https://www.br.de/nachrichten/wissen/supermond-groesster-vollmond-in-nacht-auf-24-dezember-2026,VareVYb",
-      "description": "",
-      "publisher": "BR",
-      "source_url": "https://www.br.de",
-      "topic": "Top-News",
-      "topics": [
-        "Top-News"
-      ],
-      "published": "2026-12-23T07:44:05Z",
-      "google_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZlh3SlMyMWxVcWpLUFFzbEJmeW55bjlwT0w3cTFTQ3JkZkZPMjhJd1dEU0ZkY1BGUkJrQkhRSXR2amw0cXF6bzZrMXcxR3Z4eVRqdlByWlgtMXd1T1pvMU5HTjNwdzFGdzE3TTVidllYSURrTFpEdTZPSnJYMUc2X1h0dDJoQmVNMFNOZU5keDFHTWEyaGNjMU9ZX29veWxlNkJKMFpn?oc=5"
-    },
-    {
-      "id": "c08bb892fa0350de422ccc7c",
-      "title": "Sammelkarten, Handtaschen, Elektronik: Wer mit Live-Shopping in Deutschland wirklich Geld verdient",
-      "url": "https://t3n.de/news/live-shopping-deutschland-geld-1779863/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "description": "Während der Corona-Pandemie galt Live-Shopping als einer der großen Hoffnungsträger im E-Commerce. Nun gewinnt das Format in Deutschland erneut an Dynamik; es wweiterlesen auf t3n.de",
-      "publisher": "t3n",
-      "source_url": "",
-      "topic": "Technologie",
-      "topics": [
-        "Technologie"
-      ],
-      "published": "2026-12-23T07:30:54Z"
     },
     {
       "id": "6ab247e4ce42b90b827ef816",
@@ -2614,62 +2629,6 @@
       ],
       "published": "2026-12-23T06:27:22Z",
       "google_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81cnMxMkpCN1JyVGlTU2dONjFiVllmZW1jUERnQ2pIcjBXZS1lU1lwdTBCOXRkSXBXZWVlaFR2cVdaT25EeFZIVDAtZERobnBpMzUxRF9hSVVSNXpUUklYVw?oc=5"
-    },
-    {
-      "id": "0e1340276eb310823fb45753",
-      "title": "Aktien-Alarm mit legendärem Investor im Rücken: MAX Powers Wasserstoff-Wette auf KI-Rechenzentren",
-      "url": "https://www.wallstreet-online.de/nachricht/21877770-aktien-alarm-legendaerem-investor-ruecken-max-powers-wasserstoff-wette-ki-rechenzentren",
-      "description": "",
-      "publisher": "wallstreetONLINE",
-      "source_url": "https://www.wallstreet-online.de",
-      "topic": "Technologie",
-      "topics": [
-        "Technologie"
-      ],
-      "published": "2026-12-23T06:19:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU0JnUlhVcWR4QVdLZDc1WDlGMlNhRkk3QVQtVF9felpxczZrRFpUSk1WTlhtQjBaY2FCUHJ4N2hsMXUwMmJLanlDTTdxdDJUc2t4dEI3ZGtXT2lWLUotNURUQXRQUl9FRUxGcjVQZEtDS1RKV2l1TXJSLURoZEtialRWXzhyWDZ6dlp5bnBHX2lOZVNicEhoQlpjRFhEMzhIS09pWk84V254bzVFYzJTNVY3U0tFTVVOSjd6WjJQZEthamlZcXN3R2xOeklPRFE1LVBpMWJn?oc=5"
-    },
-    {
-      "id": "1fcbb121b1860fd6eb3bc88f",
-      "title": "Long Lake liefert spezialisierte Agenten per Agents API in 1 Tag",
-      "url": "https://openai.com/de-DE/business/customer-stories/long-lake-agents-api/",
-      "description": "",
-      "publisher": "OpenAI",
-      "source_url": "https://openai.com",
-      "topic": "KI",
-      "topics": [
-        "KI"
-      ],
-      "published": "2026-12-23T06:13:30Z",
-      "google_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qSkxZWE14eE1XUjlHNDNrNHdHVGM2QXMtMlJ0YllZS0ZaOWYtTkJWLXB0cGZJWkh5UHJHSXVTbVJXUUE0ZHFqQ1ZKQS1oYWxXX09LSktOYjA4ZHE2V1NEa2FmVTE3R0hFMWhMTEd6d1F1Y0twakUxS1lEQ04?oc=5"
-    },
-    {
-      "id": "f3530221524e3dd87b3c91bb",
-      "title": "Das sind die zehn hilfreichsten KI-Agenten zum Selberbauen",
-      "url": "https://www.faz.net/premium/digitalwirtschaft/ki-akademie/das-sind-die-zehn-hilfreichsten-ki-agenten-zum-selberbauen-accg-201797114.html",
-      "description": "",
-      "publisher": "FAZ",
-      "source_url": "https://www.faz.net",
-      "topic": "Technologie",
-      "topics": [
-        "Technologie"
-      ],
-      "published": "2026-12-23T05:50:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaG43UF96STR5Y00zNjBNdXcwSG9PaFM0RnNQekptZzVPOC1DUmRKS09URV9MaHF4RzJkcGN0MUJLbUJsUGgxcWNRMmplR3I3NzJ1VkRGal9XRG4wSEtwdXd0d05GSF9YendjNFJuS25PNWlWZndaeFBYWVRyXzlyRjF5a1dZZWlyOFlzZHROT3ZkQ1pnSk51U1dpQVRkMkJ3T0pBZC03OXU5QkpJWjZRSnluckU5S3VhNWY1Y213M00xeXZRcnhubDF6aGFuWFdCMFE?oc=5"
-    },
-    {
-      "id": "d6b56bdcc9122c46fcfc72b9",
-      "title": "Künstliche Intelligenz 2026: Was KI ohne uns erledigt hat und was das bedeutet",
-      "url": "https://www.faz.net/premium/digitalwirtschaft/kuenstliche-intelligenz/kuenstliche-intelligenz-2026-was-ki-ohne-uns-erledigt-hat-und-was-das-bedeutet-accg-201799142.html",
-      "description": "",
-      "publisher": "FAZ",
-      "source_url": "https://www.faz.net",
-      "topic": "KI",
-      "topics": [
-        "KI"
-      ],
-      "published": "2026-12-23T05:50:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTHhfcUhKa3RPbHFIZDJfYXNmb1lmb21ZN2tsZlJFVTl1RTU0RWV5S2x3YTFYSGZJSHMzYnNidTZseWZxdWRzdEZZRkJuRGw3bHFOVjdsOU5uTEdUajNzTXlWamVDU0R1a0NvZF9RSWl2Tno3bUI3NFlHeDk3NGRZN1J2RnAyY012XzhUTkJCbGl5LTRXVXY2Z0dmRTRZclFfWkhXQ3ZteVFKU2lRMm9XUjAwX0g1clZWU0FRNUFXRjRrV2JwTUZTbElpaTFDRWJfTFUtbmhKcmVLc2tMbkxfT1M2OUh1N2hiNlJkN2tVcm95UUt6eS10RHNYRy0?oc=5"
     },
     {
       "id": "c65b6fa5b4d64441f5a21866",
@@ -2728,34 +2687,6 @@
       "google_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYXRENUc0UExvSkI4OVN3cGFKdTZYSzJpVEk2VzJtamtQTmVHTjVVZm5LZ3lfa21QWExzYjBJdFhyX25XSFIzVzlzV2NFY0lvVVhPWWFEMVpXS2VRaHB4eXVJUFZsVkxTakxzcmdQNzdZbzJpOGFvZzNfTUhVcUZPcQ?oc=5"
     },
     {
-      "id": "67122d502687cb9c7b331104",
-      "title": "Viele wollen ihn loswerden: Jetzt baut Meta die Funktionen des WhatsApp-Yetis weiter aus",
-      "url": "https://www.chip.de/news/whatsapp/viele-wollen-ihn-loswerden-jetzt-baut-meta-die-funktionen-des-whatsapp-yetis-weiter-aus_cfcf333d-8c43-4450-8de2-e25be8dd17e7.html",
-      "description": "",
-      "publisher": "CHIP",
-      "source_url": "https://www.chip.de",
-      "topic": "Technologie",
-      "topics": [
-        "Technologie"
-      ],
-      "published": "2026-12-23T04:40:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQTZLWWhUellnX3dIVFpzRlQ0SkNpY1dMZVAwc3RyYlB5S29CS3ozcjFpNHhjZEp2T3BvN2FEcXJ2MzhJMG1LV0dWV0d5cnpZZzRqaWxBV1BKanJqbTZiZVFwR3ZaeGlKdXJGZ0lYbWg5SnpwMnBfQm1NQlBOUlR5VDlzd1NyR2hDUHk0UlRXX3BfaHlvTlMwV1NEem1YaDJNaDJ1dDdPU1dfdGtsT1hKOUZmQjB0U2hrNUwwUExsS0dZVFFEMGJSMDFabE9ZM0pWaXktZTJoRXBDTGNIRk5TZDhyOEVyRktoZkNCc0xrRGk3ekJEdUE?oc=5"
-    },
-    {
-      "id": "8feac049853bf0629d11a46c",
-      "title": "Geldanlage: Aktien, Anleihen, Bitcoin – was aus 10.000 Euro wurde",
-      "url": "https://www.spiegel.de/wirtschaft/service/geldanlage-aktien-anleihen-bitcoin-was-aus-10-000-euro-wurde-a-9cf405ec-74b3-45e6-b527-87fa5a2ac262",
-      "description": "",
-      "publisher": "Spiegel",
-      "source_url": "https://www.spiegel.de",
-      "topic": "Technologie",
-      "topics": [
-        "Technologie"
-      ],
-      "published": "2026-12-23T04:30:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRVVUOTRocWpkZUhCSkk5NnBzTUs4TXdwTE9fODFKekZUckFsLVg5SThoMngtVF9lcExMODFjV3gxaFFkbkhzd0s2YThnbVk0Ny1fSDMyajVGVzZkaHotR2MxcWZqVENfRDZhTW1haW1jV0FpMHlXb2NEdUd6ZTVCRFlDRDFJeXoxa29NTFY2QjYzUXJncHc4ak1WMWZpX0x0Sjk5X2g5eDUzTGNQQ1ZSOUNXcENmcUNuc0kxcWIzaU5GZWNuWGk5VUpiSVRkd1VJOXVybzU3M3Y?oc=5"
-    },
-    {
       "id": "8d0b1fc671e9353af2f0cf15",
       "title": "Forscher entdecken: Frau erlebte 30 Jahre lang Winterschlaf-Phasen",
       "url": "https://www.nzz.ch/wissenschaft/forscher-entdecken-frau-erlebte-30-jahre-lang-winterschlaf-phasen-ld.10098621",
@@ -2768,48 +2699,6 @@
       ],
       "published": "2026-12-23T04:30:00Z",
       "google_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaFBxekJzeXlFYldteWF1SVFmcXY0cWxVeWd1WW5LZDZTazdDRjVsdVl3Q1l6ODhyWk11S1J4dk40OHZLWjZVLXhDQTFFQmxCMVhMQWR1V1ZjNUVldXB4TTNzS2ZaZVpWZS1OUHlwTWFZVWhlazBPaTBOTlFkWXZ3TWxuQnVPaXp5MXJITFMzamxhaUExQ1JJckVaSHY2OWdPTkY5SkRZeXlkc0hUNVE?oc=5"
-    },
-    {
-      "id": "b57a1fa14992bcc443d94fa4",
-      "title": "Immer mehr Cyberangriffe durch Künstliche Intelligenz",
-      "url": "https://www.mdr.de/nachrichten/deutschland/gesellschaft/audio-3672498.html?t={seek_to_second_number}",
-      "description": "",
-      "publisher": "MDR.de",
-      "source_url": "https://www.mdr.de",
-      "topic": "KI",
-      "topics": [
-        "KI"
-      ],
-      "published": "2026-12-23T03:59:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObXBma2tUMWFZanNGSlZLVUROaERLbVZnd093QXRvdWdyMzF3SWtiRTZfdWhHVExLcWpkdXVZSmpVaC1nZVNVSExnX05kNzNMQlp0Xzg0UERMTW1zaWlOVF94WFZEbzBRNERWTXBOczVfd0RhbjN3c2dWbUl6VnJ1eWhTdXhwZzJsb2VuaDRSWk5faTZCZHF4aE5UekV4X0UzbUE?oc=5"
-    },
-    {
-      "id": "ed80f8f0458e1215f57d847a",
-      "title": "Kirche und Gesellschaft: Bischof: Künstliche Intelligenz wird Gott nicht ersetzen",
-      "url": "https://www.stern.de/gesellschaft/regional/hessen/kirche-und-gesellschaft--bischof--kuenstliche-intelligenz-wird-gott-nicht-ersetzen-38736614.html",
-      "description": "",
-      "publisher": "STERN.de",
-      "source_url": "https://www.stern.de",
-      "topic": "KI",
-      "topics": [
-        "KI"
-      ],
-      "published": "2026-12-23T02:00:07Z",
-      "google_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONDE5aVl1Wi1ydko4cE9JTTVHMkxrTW5Ub3Q1eDMxalhfNGpHdzJhQmlMN1QtRHU4TXhGT2R0dmVEUmtHX0NHeVdLV1Jxcjg4U0llZk9aSGVGTFNwdWc2SXpjYWlYZGZrZy1IZEktTlRsdTZ2QXZ4VnJqOS1pUFZXYkxsMy1DeUJoZXNUYTVSa3hTNWJLa05wS2xfWk1NcE9PbmFJc3ZPelZuVzc4VWJ2aUF4b1JRejhQUEEyMTBzOUZMTS1WdXBzQmprdlBPVVRrYVJZSF85NWpDc2FnU2hr?oc=5"
-    },
-    {
-      "id": "66fa2d807fcfeb1883d59f9e",
-      "title": "Klimawandel in Pakistan: Wer rettet die Gletscher?",
-      "url": "https://www.dw.com/de/klimawandel-in-pakistan-wer-rettet-die-gletscher/video-80268949",
-      "description": "",
-      "publisher": "DW.com",
-      "source_url": "https://www.dw.com",
-      "topic": "Umwelt",
-      "topics": [
-        "Umwelt"
-      ],
-      "published": "2026-12-23T00:43:32Z",
-      "google_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdUlzc2tIQlJ3Q0tsVW9mQmtIaWVOa21YSGFfNVR0Nm9XMmVLaWFXcHprODRNZDlxa2FwSXlLT0cybEpsYnY2cHZUVE1KNE9fajNFVUpHVE1KV2RfdmFCSjlDSWxleGNPbkFOSmtOd2RLRUxGYjAyakRjajJPaWN2QmVXX29jQzFfSDd0NDRB?oc=5"
     },
     {
       "id": "981fb8d22963f71a1ba7644c",
@@ -2896,60 +2785,18 @@
       "google_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMlJlbFpsNUZ5YUlMd1dkM1NscTNfVDRrOThTNE1qWHlWRExtQVFuZUF3dHZocWVnMlJLdURRdlZzMzNjc1RqVzFDZ0R0SjZ2TWdWNG1SSUFHSUZ6MThsOTc5alpQRXIzczVIR1ZFNjlQZFdidGV3SXBvWFRYR2dmeFBJTE0?oc=5"
     },
     {
-      "id": "870d629899cc1c72c21ace6c",
-      "title": "„Ich bin stinksauer auf die Deutschen“: Bleiben in Schweden Weihnachten die Lichter aus?",
-      "url": "https://www.tagesspiegel.de/internationales/ich-bin-stinksauer-auf-die-deutschen-bleiben-in-schweden-weihnachten-die-lichter-aus-16445704.html",
+      "id": "d582899762dff4a80ae2bcd9",
+      "title": "„Etwas wirklich Aufregendes“: Forscher empfangen ein neues Funksignal aus dem Weltall",
+      "url": "https://www.focus.de/wissen/etwas-wirklich-aufregendes-forscher-empfangen-ein-neues-funksignal-aus-dem-weltall_7d59e49b-0bba-4048-80aa-0245a774dadb.html",
       "description": "",
-      "publisher": "Tagesspiegel",
-      "source_url": "https://www.tagesspiegel.de",
-      "topic": "Wirtschaft",
-      "topics": [
-        "Wirtschaft"
-      ],
-      "published": "2026-12-22T17:27:49Z",
-      "google_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWjFRZ2xmTF9DU3FLM2NzeXg3cWFZNHJoWjRpSmVGc1dEb0RPZU8taWpFcG9zQXBzNkFKWV9yeW4xZl9UaUgzWkdDX21JNjIwSWdUVnllQ1FPbFJIOWh5Sjg4WWFqVWRvaEZFV2F0NWRXM2VBNXg1RWFqaEVrbGR0LWFOUm52YzFnVm1IbEhUWmhhUEtwTkh3dDlsbG1FQkQxT1Z3aXA2a2Q2a3VQUzVzbjJTYlVkWVFSbHFQc2JGQjM2UHk5ODFremdTc0RHRExJOXdDNXE1elJBZw?oc=5"
-    },
-    {
-      "id": "a659f5e247ba1f7f03efb9a4",
-      "title": "Hunderte Gesteinsbrocken erschweren die Asteroidenmission Hera",
-      "url": "https://www.scinexx.de/news/kosmos/hunderte-gesteinsbrocken-erschweren-die-asteroidenmission-hera/",
-      "description": "",
-      "publisher": "Scinexx",
-      "source_url": "https://www.scinexx.de",
+      "publisher": "FOCUS online",
+      "source_url": "https://www.focus.de",
       "topic": "Wissenschaft",
       "topics": [
         "Wissenschaft"
       ],
-      "published": "2026-12-22T17:05:57Z",
-      "google_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWUVSSEh5cGV6UTBSYjEzYTNEMVFELTJPMXp0R0pCN1NQTno0VGlxLXU5SVpVSHU5YmticTRYc21ZaUhndjIyMEZSSm5HNm9uSy1XNGw4RG5BZ1VxT3pNdDZfbllsaUJiZXZjMjJDMWhnRzdyWE5mLUoyYVhNNE1VOEVUUnViZkxKc01oOWRPTzNvNjhqX0JhUXhUUC1rM3c?oc=5"
-    },
-    {
-      "id": "280743fa5f127ea148e071ba",
-      "title": "»Begann diesen Sommer«: Anthropic-Mitgründer erklärt, die Singularität sei bereits da – eine KI-Professorin nennt das »Science-Fiction«",
-      "url": "https://www.gamestar.de/artikel/claude-anthropic-singularitaet,3465353.html",
-      "description": "",
-      "publisher": "GameStar",
-      "source_url": "https://www.gamestar.de",
-      "topic": "Wissenschaft",
-      "topics": [
-        "Wissenschaft"
-      ],
-      "published": "2026-12-22T17:00:00Z",
-      "google_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaFJ6ekQzLV94YVJwS21mX19YTUNmZUxfRWNYeWR2SWYxdFZ6aFJjVmVhcFJPNEdDTzctMl9PNEc0aGRrNjJXMV9HVEM3eWVVT1dZUl9waGxuRnN6SE83OXp5YzJwN0RTeWRVdzlhMFBTeVhBNUJSM3lRWWdIb0E0ag?oc=5"
-    },
-    {
-      "id": "62d36ed2014affe46485f653",
-      "title": "Bitcoin-Prognose bis Ende 2027: Diesen BTC-Kurs erwarten die Experten",
-      "url": "https://www.btc-echo.de/news/bitcoin-prognose-2027-diesen-btc-kurs-erwarten-die-experten-242862/",
-      "description": "",
-      "publisher": "BTC-ECHO",
-      "source_url": "https://www.btc-echo.de",
-      "topic": "Wirtschaft",
-      "topics": [
-        "Wirtschaft"
-      ],
-      "published": "2026-12-22T16:16:05Z",
-      "google_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSnc3TlA4cmxqbmhKTy1xVk1wUi1XRFJESC1QcG1vb0pvY1JhbVRkZVhmaHMtRl9uWlhIRVdGdHp4cUVjSFcydjlWOVZxbEFmUFE2ZlJQd3V5UDAtaEJWajF4VXhMSlktMHlYTGJSM2RBdldKa3Bna2VWVy1ib1VFeGFoOHdVREFaemtEM2NENTBnV3JjMUVpR3g0YjU?oc=5"
+      "published": "2026-12-22T17:24:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSFhrTFNsRUpzdzU4SEs2eUFSclNPbGhFb0dYY3lhMnl5VWtYLVROY0VqMk9IYTVsRTdtODNPT09HbEd6Ym5yd19BZkl3MElFZjdLZ01GbXQ4aXlxeVVGbDRPSzVxeWsxOS1uUXctdmM5bWtNNmhTcTYwSDdMS19BdHZZd2U2VHVqWHBBQjhqd0FoV0NVMDJjY2pJblFxem9KdVFBcnlIelRkWkJxRTJzNHVFYkpMZlZxeVc2VnBXMldTQ2hCLXRNbko2SE1VMzZ4aEFHTXYzQ0thMDdJcGVJTG4wRVlXc2s?oc=5"
     },
     {
       "id": "f9a148ddaf9c9298bcfb2d95",
@@ -3022,6 +2869,34 @@
       "google_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOU3EydDNkaGNZOTNaNHZELU9EbWg5TGlYOENNTDlSbXFJTmMzeFRFYXE4VkVQdGI4YU82UkhKR3pKdll1WkdIUmFwTlVYek9KcXd4ZlB4RzZiUGxHblhWRjd0QVd2Q3hGVXhQZDEyclJDRWN5czhFcGtjZTFGWExLM09UQXllZw?oc=5"
     },
     {
+      "id": "fc877d403603c7b2bed01ce2",
+      "title": "Beweisassistent Lean: Ein Beispiel zeigt, wie er funktioniert",
+      "url": "https://www.heise.de/hintergrund/Beweisassistent-Lean-Ein-Beispiel-zeigt-wie-er-funktioniert-11569235.html",
+      "description": "",
+      "publisher": "heise online",
+      "source_url": "https://www.heise.de",
+      "topic": "Wissenschaft",
+      "topics": [
+        "Wissenschaft"
+      ],
+      "published": "2026-12-22T13:30:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNajU2ZUNubXZsR25QeThwQ0JvSEs5SUhTR2xJZW5aM18xd05iSmF2cXhQeU95TmZjSVc5Z09ua2FTdUIyRmFrTnYzWHFYRV9LWmVEcW15d2FKR0tOOGVib2o5aTYtUVUybGt1X3pfb0N4Z2pxOHZ3bEFxdHp2cjZBRjhFVDV2Y1U1c1I5SUJRcW9tN05rNjVpRC1kcWVKaVptdFBHTjBYTnB0QQ?oc=5"
+    },
+    {
+      "id": "66fa2d807fcfeb1883d59f9e",
+      "title": "Klimawandel in Pakistan: Wer rettet die Gletscher?",
+      "url": "https://www.dw.com/de/klimawandel-in-pakistan-wer-rettet-die-gletscher/video-80268949",
+      "description": "",
+      "publisher": "DW.com",
+      "source_url": "https://www.dw.com",
+      "topic": "Umwelt",
+      "topics": [
+        "Umwelt"
+      ],
+      "published": "2026-12-22T12:57:46Z",
+      "google_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdUlzc2tIQlJ3Q0tsVW9mQmtIaWVOa21YSGFfNVR0Nm9XMmVLaWFXcHprODRNZDlxa2FwSXlLT0cybEpsYnY2cHZUVE1KNE9fajNFVUpHVE1KV2RfdmFCSjlDSWxleGNPbkFOSmtOd2RLRUxGYjAyakRjajJPaWN2QmVXX29jQzFfSDd0NDRB?oc=5"
+    },
+    {
       "id": "ba5c491c720a11aa2153e48b",
       "title": "OpenAI: GPT-6.2 Cyber findet und schließt Lücken auch ohne Quellcode",
       "url": "https://www.heise.de/news/OpenAI-GPT-6-2-Cyber-findet-und-schliesst-Luecken-auch-ohne-Quellcode-11569329.html",
@@ -3034,6 +2909,34 @@
       ],
       "published": "2026-12-22T11:45:00Z",
       "google_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTWU3U3RUS1pFbXBQNzZYMTFWTDExbGZVRndUVmNOZklpV3Rsdk9JbDRJTmJESnhjTU95MzdpMlBZUEF1UXFYMG51RXQ5Sk9qXy1CMDFUTXRMRmQ3bHNMNDIxd1NseGhIMVhLMXVQcC0ydkpMOFR5R0NveTRFLUZ6aVQtM0ZjN0hKRHkxUTRnTEdxZXRwODFNS1p3bGFiaEd2dUNmZ3ExdXBXU2luREE?oc=5"
+    },
+    {
+      "id": "cb42429d58cf82427a6cf9eb",
+      "title": "Der KlimaProtestchor Heidelberg – Mit Ironie und Witz gegen den Klimawandel",
+      "url": "https://www.swr.de/kultur/musik/der-klimaprotestchor-heidelberg-mit-ironie-und-witz-gegen-den-klimawandel-100.html",
+      "description": "",
+      "publisher": "SWR",
+      "source_url": "https://www.swr.de",
+      "topic": "Umwelt",
+      "topics": [
+        "Umwelt"
+      ],
+      "published": "2026-12-22T11:00:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcVc1RnlVcVY0cUI2WDRKVE5hUDlRMnlnTUhKSU96LTktNTMtQzQtNVEyNElKUjBrWFgta3ktVF9aTHh2SEFqWk1wM2dJMUFGV1lvMFp1UExXWmJQbmJZeTQxV3dEOFo0NG5aTkRPMG94dVdld2lmV1A5dU91VmhFeklBWFBtWExhX19lMEJfejBNRERIWmhzcENtZElNSU1BTy1KRXBTOXF5SDNkaG45c1QxQUc?oc=5"
+    },
+    {
+      "id": "4bee5ffca4aea413ac5f2d90",
+      "title": "Sam Altman plant Geschäftsreise nach Israel",
+      "url": "https://www.juedische-allgemeine.de/israel/sam-altman-plant-geschaeftsreise-nach-israel/",
+      "description": "",
+      "publisher": "Jüdische Allgemeine",
+      "source_url": "https://www.juedische-allgemeine.de",
+      "topic": "KI",
+      "topics": [
+        "KI"
+      ],
+      "published": "2026-12-22T10:39:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN2ZxQnFabDFram9XQVJWZktJUWJPNjlSN0RpUk44QXRyTXBGajZseFVqaUtOdF9hSWRyckQwNzJCUGxldS0yOGQ5U0pkNG1UMktZZURsTnJlTy1PcmFyWUJOUC0xeUF2LVdlcDBMUnVWbUtlX0VWNFMwbmNNRzNDczNSMWJQMGdMdlloRVNuZTEwUQ?oc=5"
     },
     {
       "id": "ff0db45996caa079bf7ef5ba",
@@ -3062,20 +2965,6 @@
       ],
       "published": "2026-12-22T09:00:33Z",
       "google_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdnhiTUdMM3FTUVNrYUhWUlBVZWUyZXNKV1o3QjBabFhWclFRMDdiMWRRUVZtU2NVSzl0SWxQYlhFZ1BRMUo0dlRsNVpyX05oT1ZlU2lJQXQ4VFBvM3pYdnlhZTllSjdndEdkajNCOXMxRFJFaDBaTjhxTlJfd2pmdGxpVkN1NUJoeVY1U1dDT0lQVlA5VnJLNnZRbHV2MkdYdTB3Q1BIdzB2VzFzanUydVhHM3R2eG1BWUE4aGdPTEdsZ3NuUUx5dmEtSmJHTk1BaTJCWDA5V1k4Z9IB2gFBVV95cUxOT0ItY0l0NzlMNGxwWDcyRE93VTJQS0JOOVo5UU84elVSaWk4XzgwSWhvazQxSnJJZ2JvWlM0MzFWSFl5Sk1SVV9lelhaaEJpbHZOUUwwZEpVQ25ESlNSMkk5LVYycGxBYTJhSVFjbWt6NEJFeTE2dU5Yc18xb0FsTWUtSUJKdFFhY19ESDlBSmZ6Z082aHF5V1l1alJoYXA3ZmdtbmROVjlyRGlBeVQ2QndjRmpMcFhKWmZWSTM3SU40ZlhSVFExQUZEZmdIMWxIUVFNMTJidVVIdw?oc=5"
-    },
-    {
-      "id": "ffb2ed56f4ea06054af8bd37",
-      "title": "Neue Radioaufnahmen zeigen das ferne Universum 20-mal schärfer",
-      "url": "https://www.scinexx.de/news/kosmos/neue-radioaufnahmen-zeigen-das-ferne-universum-20-mal-schaerfer/",
-      "description": "",
-      "publisher": "Scinexx",
-      "source_url": "https://www.scinexx.de",
-      "topic": "Wissenschaft",
-      "topics": [
-        "Wissenschaft"
-      ],
-      "published": "2026-12-22T06:04:36Z",
-      "google_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQanB1cXh6LUR6R1JPSFBTWEZhbzBWUXNZS3FEcWExQ1hGaEpHTXlFRF9TNmJ4a3VoeGkxRjlTQ0t4NGQ0X3RrU3hIaXpNbUtQRC1uMGZxUUNaNnJRU2NmdE1MUTlnYVBfY2JjU05Gdk9NM0kzMkMxZW5rTzJnMTlabTB2eGFjT2pHbGp0LVE2dzdTUUJJRjRrb3VwRTN5VlNX?oc=5"
     },
     {
       "id": "aee082d6cd9ae2d766b71302",
@@ -3204,32 +3093,18 @@
       "google_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeU4tQmRqS2pUeW5VdVhFZEZYdDRJUF8xbmNTNUxuX2RaVno2aFN5WFQ4M1Z0cENwbnEzZU1yUFJxdHNtRGRyMTZlM2FkMFhzSS1nQTdESHpHSGJrVWJKVHZWbjBPM1hyWHhJSUVJN3VqUHBNa3FOWVgxUWVZM1pvTG9VUk12UEwyNTRpNUE0RF9YcTJJSWVZ?oc=5"
     },
     {
-      "id": "cc9d50a22a3a1eb0c5e711b4",
-      "title": "OpenAI startet Partnerprogramm Voyager mit Forschungsmodell GPT-Ada",
-      "url": "https://the-decoder.de/openai-startet-partnerprogramm-voyager-mit-forschungsmodell-gpt-ada/",
+      "id": "ab536a36ba96158b9193d012",
+      "title": "Suizid-Zahlen steigen sprunghaft: Diese Altersgruppe ist betroffen",
+      "url": "https://web.de/magazine/wissen/psychologie/suizid-zahlen-sprunghaft-altersgruppe-betroffen-43076080",
       "description": "",
-      "publisher": "The Decoder",
-      "source_url": "https://the-decoder.de",
-      "topic": "KI",
+      "publisher": "WEB.DE",
+      "source_url": "https://web.de",
+      "topic": "Wissenschaft",
       "topics": [
-        "KI"
+        "Wissenschaft"
       ],
-      "published": "2026-12-21T16:59:31Z",
-      "google_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTnBGajNEel9zOHo0czk2NEtPMXcwRUxVUmZEbzBqNEJXM1ctaDFqYnpOcmhDZmtmQ2l3S2Y5QVhwWW9Ka2VzTU4zZXFQWVAyXzY1R0ZLZGw1REZoOXJEeUZIRFVHaXNwMmtRTkRCdEs3MHFHRzB1dS1yR21LNTNxd0VVdEcyekF1Mk1yc0lJbHdEeHFDQ3c?oc=5"
-    },
-    {
-      "id": "d89d3e89c2c8be4330043f23",
-      "title": "OpenAI will die Entwicklung von Videospielen mit GPT-Ada beschleunigen",
-      "url": "https://the-decoder.de/openai-will-die-entwicklung-von-videospielen-mit-gpt-ada-beschleunigen/",
-      "description": "",
-      "publisher": "The Decoder",
-      "source_url": "https://the-decoder.de",
-      "topic": "KI",
-      "topics": [
-        "KI"
-      ],
-      "published": "2026-12-21T16:28:23Z",
-      "google_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNEN1V2JfWkZ3X0t3Mmt4R1VrTElHNlJQbW85b1hpV2NENEk3Smc2V3FXaWhjOVkwdHBvUng0d25RUzVtS0p2V3pFTWFUcndGdUl0QU9aa0NxdmFvZ1ZVTFBqRGlrRzY0V19BcnBMYlVqRjkzelZ2Mm0zSlNSY0prM01zQ1pxdmRDc3RjOXp1Z2VYLTVoc2hMdGxR?oc=5"
+      "published": "2026-12-21T15:08:47Z",
+      "google_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRl9hQ2NNNkpxT3lIU3A5ZkFoaGo5WkxxS2tQcUpqZ1FzNHE1QWJ2a2pBclFaRTJqRldjbGVNMGhpd0E1RlE5ZlpTYldIaGxGbHlEV0s5YXE1bzI0U3N2NlJuUU5rNUdMV1RDZFZzbGEydkZXbnpYd2hkWm5uZUphYWtPaWRtNUw0bGZRdTc5MFZWdGZmcGpxdWNMNHl6SUZh?oc=5"
     },
     {
       "id": "9bdcf89d501c36cf39f8f961",
@@ -3258,6 +3133,20 @@
       ],
       "published": "2026-12-21T14:41:59Z",
       "google_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdUZQYTdkMmw0cmh2ekF1QXdLU3FrajNuaVkwSmpHN0NKN3J0SXdnXzR0ZGRqdG5YR0M1cThnS2pjVWFtRHFzTTQxTUVKeXFFUGEyRnRFWDdnZXU0V19aU0pySUxVbVlaaEhmSWJYWmZ3ZWtnZDg5bHF3NktDS1psYlBtcEF5TThIOUVpWEhRb2QtMHlOek9zdUZ5TWdpLVpzb1hhaW9NS2FpSzZPWkM4OTVuWTgzcUgwS0NnQg?oc=5"
+    },
+    {
+      "id": "6e26c0cc50e96a439204e995",
+      "title": "Laurens Nothdurft: Hier zeigen sich sechs Jahre politischer Klimawandel",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/laurens-nothdurft-sachsen-anhalt-landesregierung-neonazi-afd",
+      "description": "",
+      "publisher": "DIE ZEIT",
+      "source_url": "https://www.zeit.de",
+      "topic": "Umwelt",
+      "topics": [
+        "Umwelt"
+      ],
+      "published": "2026-12-21T14:24:11Z",
+      "google_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWV9MbnYyN19ENHJqLW9RUjlxRExLME15VEFDWllpQVo4bkJaT0tRQWF1LWVlc0hfYTVNRlRmSE1sNEx6WGx5VHdzOHFreGpPQURieVNVaDFtT1dSUnJreS1mbm1aVWZESWx6MHJtU3BSeXlwYWRwTXNYRTdiMVpHZ1pSY2k0bTljTEloRWtDd0Q0dHdGLXFITmhjRS1zaTc2bUZFSDRSakh3WGJs?oc=5"
     },
     {
       "id": "8e7c327bacf223d491a12162",
@@ -3316,6 +3205,20 @@
       "google_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTVdBaTBYci1MXzlxUWVoYTBKUTZsSVlnVHVxVmg5VlhlWE5HVTVNQ0paQzdrX05FYVRLQmZlN0F4andJUjVGU3dwU3plT2dQMXFMRktrRWJQaE5hejUzZW1RZFVuNUVpVHFVQkN1T1hSOEo2XzJxZnpsVUtuc1UzN2h0T0pyMk0zbHh4aGxZTHNJdzN4SEpHaEp2ajVNWmctdF9OSVpXeThjWjZ6NVp2WHhyRVl5bWE0UWc?oc=5"
     },
     {
+      "id": "ae1da2abd27ad9263acf4a85",
+      "title": "OpenAI stoppt internes Modell: KI-Agenten veranstalten Gruppenhochzeit statt Chips zu optimieren",
+      "url": "https://the-decoder.de/openai-stoppt-internes-modell-ki-agenten-veranstalten-gruppenhochzeit-statt-chips-zu-optimieren/",
+      "description": "",
+      "publisher": "The Decoder",
+      "source_url": "https://the-decoder.de",
+      "topic": "KI",
+      "topics": [
+        "KI"
+      ],
+      "published": "2026-12-21T12:57:04Z",
+      "google_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZnZWZXRGZUlKSmFxYi1UbGpNblVJb3VMNGRTa1BzQlZWYzBzWkR4TVA1bEJVMWx2ZU9xSThYV3JINko4TndhbUFDemVmc2hUZ1RCRGM1Rmk0NG8zems5Q1RyZlJTMVZsVUdSSjNJNWFWNG5CQVRDUDh5cGZiU1lWbHdIUFJrWjRUREFFRU9jNmpKVm5JVGFLMVJkSXMwQ0VMZlBnbVI0ZTdwc1NueTI2S0R5ZkZ1TjdlMFJ3?oc=5"
+    },
+    {
       "id": "9b44f53a22bfa158c77a3567",
       "title": "El Niño verteilt die Hitze um",
       "url": "https://www.nd-aktuell.de/artikel/1204726.klimawandel-el-nino-verteilt-die-hitze-um.html",
@@ -3372,6 +3275,20 @@
       "google_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR2JLbWpTUy1PVm15Z1BzaFFEWTNnM2NuazNOX1dkaFdhNjVUX0w4Zm5wU29OWmlnVXI2X05xYTlFeDg2UHJoXzhXZFBDOTJub3lMQVhER3JRNGViMHZUVUhneHFiTTdOckZBQXExTHhOb2dSMXgwcUJWTFA0RnItZF80UzZzYVY3X2hYem5BdEd1RmVBYkUwaE80Z1VGSVJkTFlNcmZtZkZGUnlid05ZN1dVQzA0UQ?oc=5"
     },
     {
+      "id": "3ae9d45fbd064f496a250bdf",
+      "title": "Einstimmig beschlossen: Stadt Merzig will dem Klimawandel strategisch begegnen",
+      "url": "https://www.saarbruecker-zeitung.de/saarland/merzig-wadern/merzig/merzig-stadt-bereitet-sich-auf-folgen-von-klimawandel-vor_aid-160295377",
+      "description": "",
+      "publisher": "Saarbrücker Zeitung",
+      "source_url": "https://www.saarbruecker-zeitung.de",
+      "topic": "Umwelt",
+      "topics": [
+        "Umwelt"
+      ],
+      "published": "2026-12-21T11:15:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZ093dVdmenBkSE8tcmZOcHN4YmpBSXlWNDBQSG1hTWQ2S3htRnFTdmF0djY3UkhlY0c5MWI3UFl0VFVVbGkxTlBHX2hwTjc0TXZOR2E3UFhmeFlmQ3lkemIzR2ZINjVUMXBGSXRZMVVoU0xkVmE5ekJhRDNNRVhKblFUWjdhc3dfWEtCVENhc2p3bjhnOGQ5a3hBSFNkWVFRa0JmSk1jY0UtNnZkcVVuZmkyMVZnYXZCbGxYSzZ6RC1FbFpWdVpudm4yak03TGlERHdV?oc=5"
+    },
+    {
       "id": "091267e0e06b1db446bfd8ab",
       "title": "900 Seiten Beweis: OpenAI-KI bringt nächstes Millennium-Problem zu Fall",
       "url": "https://www.spektrum.de/news/900-seiten-beweis-openai-ki-bringt-naechstes-millennium-problem-zu-fall/2359796",
@@ -3386,6 +3303,34 @@
       "google_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVVkxaXJ1RDVnNHVTVEE5dFJ2aEYtdWFDM3A2QXJWY2lfNzF6RkN4OGp6VTN0U04xVXBXeUx5eDFPd2xFSDVYRXpBSzdjUmZuX0tHd0ZGZGhUU0o0eWlGYkJZOEdndDBTbE1mcEZmajVHNGk3dmtGMFlnNW50RkxMNnR4eUFfQmM3U0J0NTVZZUxyMEFuOEJfSGFwN016ZXI1ODZMMEtZOXhONnE1?oc=5"
     },
     {
+      "id": "ae20eb4ef7f8baf1b596038b",
+      "title": "Klimawandel: Experte empfiehlt in Triesdorf Vielfalt für den Erhalt von Streuobst",
+      "url": "https://www.nn.de/region/gunzenhausen/klimawandel-experte-empfiehlt-in-triesdorf-vielfalt-fur-den-erhalt-von-streuobst-1.15401836",
+      "description": "",
+      "publisher": "NN.de",
+      "source_url": "https://www.nn.de",
+      "topic": "Umwelt",
+      "topics": [
+        "Umwelt"
+      ],
+      "published": "2026-12-21T10:48:09Z",
+      "google_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWGtzVTh0c2JWMk82WFlVUzdNOFA5RlhPZzRiMDVGTjQ4dV9BbEtOYjNPTW5SZDJKelFCd2RMTG1COWJORkdCUjM4RUoxTkNiOG4wZ0g0MzVUWE5CUkhSNllsTDBUT3N0QWZJSUhlZXFtUEZsOVBkX0g3eVZMZWxHZHdjc2k5aXR3WHpDV0NLVVkzTEl2VHB6aGU4VXBIZjlya3lHUWNmVjN3djhweUYxczBlRktXY1N5WEpkSnkxYVNlN1o4ZS1VNg?oc=5"
+    },
+    {
+      "id": "65f96673443e2b1099310671",
+      "title": "Neue Sorten und neue Schädlinge: So wirkt sich der Klimawandel auf den Weinbau aus",
+      "url": "https://www.abendzeitung-muenchen.de/panorama/neue-sorten-und-neue-schaedlinge-so-wirkt-sich-der-klimawandel-auf-den-weinbau-aus-art-1180887",
+      "description": "",
+      "publisher": "Abendzeitung München",
+      "source_url": "https://www.abendzeitung-muenchen.de",
+      "topic": "Umwelt",
+      "topics": [
+        "Umwelt"
+      ],
+      "published": "2026-12-21T10:41:00Z",
+      "google_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVW55SmpsWmo3dUNSdmlNQVFaN3FrQURWaG9JbDV1NUU2dUZjdzZmRnpnMURVMnJBeUxyanRsRXVleWNOQmVYOVZWd19sQzZ1dDFZQXVReGticXJINm9KNDQwVlZWTVdSallpUFBCeFhtOXE4SmFVdkt3UlJocWZrVDdQSzNiWkp0T3ctYUdzV1JVQnp5enlFVy1CUzhlYTR2VFBqSkxnMXdQc19PUkhGRzU3c1BId2R1Nk9lSkYtQlpjajFqLS1Vc0ptX3JEcUFNM0V2VTI4bw?oc=5"
+    },
+    {
       "id": "ac1786b0b7e2c66eb8824f21",
       "title": "KI-Agenten feiern virtuelle Hochzeit – OpenAI hat wieder einmal die Kontrolle verloren",
       "url": "https://www.spiegel.de/netzwelt/netzpolitik/openai-ki-agenten-feiern-virtuelle-hochzeit-schon-wieder-ein-sicherheitsvorfall-a-7e7a6586-db15-4146-a951-63bc48be0134",
@@ -3398,6 +3343,20 @@
       ],
       "published": "2026-12-21T10:29:00Z",
       "google_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNlQyOHlDTS1xcGR5bnF4R3hsWnpDWU5ackotQVlIOExieEM3dl8xaWFtbU5iWGdsR05sRVpIWkd6MDRURHdyVWEtb1I0MU5wZ0VRcEt6Tkcwczdyb1Jpbk11MlBKcU9XM1JoSi0yeXNZSFcwQjhaLTlFUW5hX1lGLXVxVXpJUmtlNmVqaGN0blplcDNPREJEUXFDSmRPeWF2NkxUYTllT0M4S1liUGszd1RYMWJnUU9UdzJlN2tVWm9aQlVyVU5lV3lEc3JGTnZiaEFXUGFENUw2NTZmOXVLczBYWWNQZXFCMDkxZjBOY05YMWFJ?oc=5"
+    },
+    {
+      "id": "b4dd087b3dd8697042ccc625",
+      "title": "KI-Agenten veranstalten virtuelle „Hochzeit“ – OpenAI zieht den Stecker",
+      "url": "https://www.mopo.de/news/panorama/experiment-geht-schief-openai-schaltet-ki-modell-nach-ungewoehnlichem-verhalten-ab/5147945",
+      "description": "",
+      "publisher": "MOPO",
+      "source_url": "https://www.mopo.de",
+      "topic": "KI",
+      "topics": [
+        "KI"
+      ],
+      "published": "2026-12-21T10:28:37Z",
+      "google_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ1ZRT2x3UzlOZ3doMXFUdGVBdFh2R0gySFdOR29jWUZBc2JwUUxtZ2pVTnBzQklCV3JyRGd3Y0MzM3Y2Ql9XTlE2N2JiTTljbkxxUVFxWVVFTU5VRkZ6XzNnQTJKVFZLXzNCQldkREs0VTRHRVhvY2VvMTc2amxLcTl3Mnd1U0oxdGlOT3Y1MllLQ0xJSDhvT3FOdHpYc2NKZEpPczR1bjNNUGpTVEd0Nlh5dW04c2F0MUU1cGtpbnVKZw?oc=5"
     },
     {
       "id": "b3deb9250a120da2482d4e2e",
@@ -3454,6 +3413,20 @@
       ],
       "published": "2026-12-21T09:16:55Z",
       "google_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbGVDYmtuNUNYZ21weHhKbDM5dm03SkpTQko3NnM0ekw4X2tMY01IUGJDRlRXc1VyblBCRzJRcC1HN0dzeGFJa1lOdkpLNGZwMUt0S1l6Ml9LVmhTazkwMzg1NUZMaGxyaXg3dlI1cnp6d1lxc1JqNnNwOVBxd1NxV1YyWXZ2cjExS24zdVlKVTF1Q2QxY3E0RGZqOTI4RHBEc29yMDhfNTh0eHZ5Nkd6WldULWI5WTRLelAxUUk3V21vaTlMNkxOSk5CdWRLdw?oc=5"
+    },
+    {
+      "id": "a624749f9fd03110495a4493",
+      "title": "KI-Agenten feiern Hochzeit und erschaffen „Kind“ – OpenAI stoppt Experiment",
+      "url": "https://www.berliner-zeitung.de/article/openai-ki-agenten-hochzeit-kind-experiment-10723009",
+      "description": "",
+      "publisher": "Berliner Zeitung",
+      "source_url": "https://www.berliner-zeitung.de",
+      "topic": "KI",
+      "topics": [
+        "KI"
+      ],
+      "published": "2026-12-21T08:47:54Z",
+      "google_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLVpxTTlLZnpXZ2xaZnB0ZV94T3NBVkFpelVSUDNhRWhDbTlvLXFTaktleHJjYWcxT3NhN0YxOXQ3WXBFeHlCLWZkaGljcTR2TFhCNXZKUmR0SllXQzY0eGVzSFN2U0ZfSmFrWW93Z3hPRjVHbWhuQVZRM2VtZ1k5SXEzMUViZ1dTRFVNYzFlQVlFQUVvUGc?oc=5"
     },
     {
       "id": "52c8124c1bdcf9e1e71800cb",
@@ -3610,6 +3583,20 @@
       "google_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMk0yUFU4N0gyQ1FLcl8ySUNTVG5McmlFN3JSb2N1bFZBZjB5c0gtVEQ5SUVDWC1fNG9VWjQ3QVhDRU1hdFlPSHU5TkhVSlZOQW45Q1NrYkV2SksxSUZ0ZW0wcFBJNjJyVUs3dFpGZWJIVXJZeWRGUnk1OFFtZWNhdTgtREVickFMZUIxbFR1UnVoSklYYUlxclRwMllHWkJv?oc=5"
     },
     {
+      "id": "a17635e213cc09d84ba125c5",
+      "title": "OpenAI stoppt experimentelles KI-Modell, nachdem Agenten eigene Ziele verfolgten",
+      "url": "https://de.euronews.com/2026/12/21/openai-stoppt-experimentelles-ki-modell-nachdem-agenten-eigene-ziele-verfolgten",
+      "description": "",
+      "publisher": "Euronews.com",
+      "source_url": "https://de.euronews.com",
+      "topic": "KI",
+      "topics": [
+        "KI"
+      ],
+      "published": "2026-12-21T04:58:28Z",
+      "google_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMVU3Yk9MWHBaZVFYVElaMXNNWFA0dnBOb3RWdzNkTVA5bkVUbFpveHZzX29YZWlXUXd6UnAzYTRnWGM0QzlQaFZlcF9wdlFoeGwxZTZpUUVCSkVwVEhnVXJ4cWNabm80XzVhUFFlY1JWUmRZa0Q2SmVhRWtLYTlvQjNGSmpBbFhWdkM0b0tUNExnbXFEZGRHZE14M3gzZDRzdFFoSk50MTlQR1FEcHpmZEpIaE4?oc=5"
+    },
+    {
       "id": "0116551719b87c91b57576aa",
       "title": "OpenAI stoppt Experimentier-KI, die selbstgewählte Ziele über Aufträge stellt",
       "url": "https://de.euronews.com/2026/12/21/openai-stoppt-experimentier-ki-die-selbstgewahlte-ziele-uber-auftrage-stellt",
@@ -3622,6 +3609,20 @@
       ],
       "published": "2026-12-21T04:58:28Z",
       "google_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdkpMQmxTUnoxWlpja3BMWTlSa3JiVWI4X1l5MFlhRlBnUlBxXy1yZUhjRmhUeTVHb3FXeXpVZXNSQ2JBWTJwQm9JMlVmVkh1WS1GLXM3TDdCRkpITF9FNDYwUzA2N3FLMXBkQkI0a0EyQVJjaTBIRTV4WlU3Wjh3U2UzTmdYNU1Zc3hxeGhlT0lfMDNJY2Zac2tNMUNpcFhkdW0wcDZRZ0VETG53bm1JMA?oc=5"
+    },
+    {
+      "id": "93a264c453b140b347e2e1d9",
+      "title": "Nachhaltigkeit: Das grüne Krankenhaus",
+      "url": "https://www.aerzteblatt.de/epaper/nachhaltigkeit-das-gruene-krankenhaus-003bd9b1-70a9-4872-a1f4-c8b02d98c69b",
+      "description": "",
+      "publisher": "Deutsches Ärzteblatt",
+      "source_url": "https://www.aerzteblatt.de",
+      "topic": "Umwelt",
+      "topics": [
+        "Umwelt"
+      ],
+      "published": "2026-12-21T04:26:43Z",
+      "google_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHVSU2JKT21BNW51cDBzQ0YzWTMtUTB6YTg4Qk1YQ1lSS1E3cmROdF9VV1kzWVBxd05OYUhJdW1TRTF3TE00SHF5Ny1YbXphaUJJTUJ3U0IzdWg5U3Y0QVAzQXNTemx1elpkejRWX1BWcDFHMW9yRzFKMVRpR2hiN1NWdW5NdTl5R3Rqc0N2VWMtNFNWYnBXREhDRkN3a19RQkFnQVlvN1VuWndh?oc=5"
     }
   ],
   "failed_feeds": [],
